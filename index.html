@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İngilizce Kelime Kartları - Cyberpunk</title>
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        cyber: {
+                            dark: '#0f172a',
+                            panel: '#1e293b',
+                            cyan: '#06b6d4',
+                            magenta: '#d946ef',
+                        }
+                    },
+                    boxShadow: {
+                        'neon-cyan': '0 0 15px rgba(6, 182, 212, 0.5), inset 0 0 10px rgba(6, 182, 212, 0.2)',
+                        'neon-magenta': '0 0 15px rgba(217, 70, 239, 0.5), inset 0 0 10px rgba(217, 70, 239, 0.2)',
+                        'glow-cyan': '0 0 20px rgba(6, 182, 212, 0.8)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* 3D Kart Döndürme Efektleri İçin Özel CSS Sınıfları */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        
+        .transform-style-3d {
+            transform-style: preserve-3d;
+        }
+        
+        .backface-hidden {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+        
+        /* Kartın dönme hızı ve ivmesi */
+        .card-transition {
+            transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+        }
+
+        /* Kaydırma çubuğu gizleme (opsiyonel temiz görünüm için) */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #06b6d4; 
+            border-radius: 4px;
+        }
+        
+        body {
+            background-color: #0f172a;
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(6, 182, 212, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 85% 30%, rgba(217, 70, 239, 0.08) 0%, transparent 50%);
+        }
+    </style>
+</head>
+<body class="text-slate-200 min-h-screen flex flex-col font-sans overflow-x-hidden">
+
+    <!-- Üst Menü / Arama ve Sayaç -->
+    <header class="w-full max-w-4xl mx-auto p-4 md:p-6 flex flex-col md:flex-row items-center justify-between gap-4 z-10">
+        <h1 class="text-2xl md:text-3xl font-extrabold tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-cyber-cyan to-cyber-magenta drop-shadow-md">
+            LİNGUA<span class="text-white">PUNK</span>
+        </h1>
+        
+        <div class="flex items-center w-full md:w-auto gap-3">
+            <div class="relative w-full md:w-64">
+                <i class="ph ph-magnifying-glass absolute left-3 top-1/2 transform -translate-y-1/2 text-cyber-cyan text-lg"></i>
+                <input type="text" id="searchInput" placeholder="Kelime ara (EN)..." 
+                    class="w-full bg-cyber-panel border border-slate-700 focus:border-cyber-cyan rounded-full py-2 pl-10 pr-4 outline-none transition-all focus:shadow-neon-cyan text-sm md:text-base">
+            </div>
+            <button id="searchBtn" class="hidden md:flex bg-cyber-panel border border-cyber-cyan text-cyber-cyan hover:bg-cyber-cyan hover:text-cyber-dark p-2 rounded-full transition-all duration-300">
+                <i class="ph ph-magnifying-glass text-xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Ana İçerik Alanı -->
+    <main class="flex-grow flex flex-col items-center justify-center p-4 z-10 w-full max-w-2xl mx-auto">
+        
+        <!-- Sayaç -->
+        <div class="mb-6 bg-cyber-panel px-6 py-2 rounded-full border border-slate-700 text-cyber-cyan font-bold tracking-widest shadow-neon-cyan text-sm md:text-base">
+            <span id="counter">0 / 0</span>
+        </div>
+
+        <!-- Kart Alanı (Perspective Container) -->
+        <div class="perspective-1000 w-full aspect-[4/3] sm:aspect-video md:aspect-[4/3] lg:aspect-[3/2] cursor-pointer group" id="flashcard">
+            <!-- Kartın İçi (3D Transform uygulanan ana kapsayıcı) -->
+            <div id="cardInner" class="relative w-full h-full transform-style-3d card-transition">
+                
+                <!-- ÖN YÜZ (İngilizce Kelime) -->
+                <div class="absolute w-full h-full backface-hidden bg-cyber-panel rounded-3xl border border-slate-700 group-hover:border-cyber-cyan shadow-lg flex items-center justify-center p-8 transition-colors duration-500">
+                    <div class="absolute inset-0 rounded-3xl opacity-20 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-cyber-cyan via-transparent to-transparent pointer-events-none"></div>
+                    <h2 id="frontWord" class="text-4xl md:text-6xl font-bold text-white tracking-wide text-center drop-shadow-[0_0_10px_rgba(255,255,255,0.3)]">
+                        Yükleniyor...
+                    </h2>
+                    <div class="absolute bottom-6 text-slate-500 text-sm flex items-center gap-2">
+                        <i class="ph ph-arrows-out-line-horizontal text-lg"></i>
+                        <span>Çevirmek için tıkla</span>
+                    </div>
+                </div>
+
+                <!-- ARKA YÜZ (Türkçe Anlam ve Okunuş) -->
+                <div class="absolute w-full h-full backface-hidden rotate-y-180 bg-cyber-panel rounded-3xl border border-cyber-magenta shadow-neon-magenta flex flex-col items-center justify-center p-8 text-center">
+                    <div class="absolute inset-0 rounded-3xl opacity-10 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-cyber-magenta via-transparent to-transparent pointer-events-none"></div>
+                    
+                    <h3 id="backMeaning" class="text-4xl md:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-br from-white to-slate-400 mb-4 drop-shadow-md">
+                        -
+                    </h3>
+                    
+                    <div class="bg-slate-900/50 px-4 py-2 rounded-xl border border-slate-700/50 backdrop-blur-sm mt-4">
+                        <p id="backPronunciation" class="text-cyber-cyan font-mono text-lg md:text-xl tracking-wider">
+                            /- /
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Kontrol Butonları -->
+        <div class="w-full grid grid-cols-4 gap-3 mt-8 md:mt-12">
+            <button id="prevBtn" class="col-span-1 bg-cyber-panel border border-slate-700 hover:border-cyber-cyan hover:text-cyber-cyan text-slate-300 rounded-xl py-4 flex flex-col items-center justify-center gap-1 transition-all duration-300 hover:shadow-neon-cyan active:scale-95">
+                <i class="ph ph-caret-left text-2xl"></i>
+                <span class="text-xs font-semibold hidden md:block">Önceki</span>
+            </button>
+            
+            <button id="flipBtn" class="col-span-2 bg-gradient-to-r from-cyber-cyan to-blue-600 hover:from-blue-500 hover:to-cyber-cyan text-white rounded-xl py-4 flex items-center justify-center gap-2 font-bold text-lg transition-all duration-300 shadow-[0_0_20px_rgba(6,182,212,0.4)] hover:shadow-glow-cyan active:scale-95">
+                <i class="ph ph-arrows-clockwise text-2xl"></i>
+                <span>ÇEVİR</span>
+            </button>
+            
+            <button id="nextBtn" class="col-span-1 bg-cyber-panel border border-slate-700 hover:border-cyber-cyan hover:text-cyber-cyan text-slate-300 rounded-xl py-4 flex flex-col items-center justify-center gap-1 transition-all duration-300 hover:shadow-neon-cyan active:scale-95">
+                <i class="ph ph-caret-right text-2xl"></i>
+                <span class="text-xs font-semibold hidden md:block">Sonraki</span>
+            </button>
+            
+            <!-- Rastgele butonu tam genişlik -->
+            <button id="randomBtn" class="col-span-4 mt-2 bg-cyber-panel border border-slate-700 hover:border-cyber-magenta hover:text-cyber-magenta text-slate-300 rounded-xl py-3 flex items-center justify-center gap-2 transition-all duration-300 hover:shadow-neon-magenta active:scale-95">
+                <i class="ph ph-shuffle text-xl"></i>
+                <span class="font-semibold tracking-wider">Rastgele Kelime</span>
+            </button>
+        </div>
+
+    </main>
+
+    <!-- Hata / Bildirim Mesajı İçin Toast -->
+    <div id="toast" class="fixed bottom-5 left-1/2 transform -translate-x-1/2 bg-red-900 border border-red-500 text-white px-6 py-3 rounded-full shadow-lg transition-all duration-300 opacity-0 pointer-events-none z-50 flex items-center gap-2">
+        <i class="ph ph-warning-circle text-xl"></i>
+        <span id="toastMsg">Hata mesajı</span>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // Veri Modeli ve Durum
+        let words = [];
+        let currentIndex = 0;
+        let isFlipped = false;
+
+        // Yedek Veri (veri.json bulunamazsa kullanılır)
+        const mockData = [
+            {"S.No": 1, "Kelime (EN)": "Developer", "Okunuş": "/dɪˈvel.ə.pər/", "Anlam (TR)": "Geliştirici"},
+            {"S.No": 2, "Kelime (EN)": "Cyberpunk", "Okunuş": "/ˈsaɪ.bɚ.pʌŋk/", "Anlam (TR)": "Siberpunk"},
+            {"S.No": 3, "Kelime (EN)": "Responsive", "Okunuş": "/rɪˈspɒn.sɪv/", "Anlam (TR)": "Duyarlı (Uyumluluk)"},
+            {"S.No": 4, "Kelime (EN)": "Artificial", "Okunuş": "/ˌɑː.tɪˈfɪʃ.əl/", "Anlam (TR)": "Yapay"},
+            {"S.No": 5, "Kelime (EN)": "Intelligence", "Okunuş": "/ɪnˈtel.ɪ.dʒəns/", "Anlam (TR)": "Zeka"},
+            {"S.No": 6, "Kelime (EN)": "Database", "Okunuş": "/ˈdeɪ.tə.beɪs/", "Anlam (TR)": "Veritabanı"},
+            {"S.No": 7, "Kelime (EN)": "Application", "Okunuş": "/ˌæp.lɪˈkeɪ.ʃən/", "Anlam (TR)": "Uygulama"}
+        ];
+
+        // DOM Elementleri
+        const elements = {
+            cardInner: document.getElementById('cardInner'),
+            flashcard: document.getElementById('flashcard'),
+            frontWord: document.getElementById('frontWord'),
+            backMeaning: document.getElementById('backMeaning'),
+            backPronunciation: document.getElementById('backPronunciation'),
+            counter: document.getElementById('counter'),
+            prevBtn: document.getElementById('prevBtn'),
+            nextBtn: document.getElementById('nextBtn'),
+            flipBtn: document.getElementById('flipBtn'),
+            randomBtn: document.getElementById('randomBtn'),
+            searchInput: document.getElementById('searchInput'),
+            searchBtn: document.getElementById('searchBtn'),
+            toast: document.getElementById('toast'),
+            toastMsg: document.getElementById('toastMsg')
+        };
+
+        // Verileri Getir (Fetch API)
+        async function fetchWords() {
+            try {
+                // Bracket notation uyumlu yapıyı simüle etmek için veri.json çekiyoruz.
+                const response = await fetch('veri.json');
+                if (!response.ok) {
+                    throw new Error('Dosya bulunamadı veya ağ hatası.');
+                }
+                const data = await response.json();
+                
+                if (data && data.length > 0) {
+                    words = data;
+                } else {
+                    throw new Error('JSON dosyası boş veya hatalı format.');
+                }
+            } catch (error) {
+                console.warn('veri.json yüklenemedi. Yedek liste kullanılıyor.', error);
+                words = mockData; // Fallback
+            }
+            
+            // İlk kelimeyi yükle
+            updateCardDisplay();
+        }
+
+        // Kart Arayüzünü Güncelle
+        function updateCardDisplay() {
+            if (words.length === 0) return;
+
+            // Eğer kart arka yüzündeyse, önce ön yüze çevir, bekleyip içeriği değiştir.
+            if (isFlipped) {
+                flipCard();
+                setTimeout(populateData, 300); // Dönüş animasyonu yarısındayken veriyi değiştir
+            } else {
+                populateData();
+            }
+
+            function populateData() {
+                const currentWord = words[currentIndex];
+                
+                // İstenilen Bracket Notation kullanımı
+                elements.frontWord.textContent = currentWord["Kelime (EN)"];
+                elements.backMeaning.textContent = currentWord["Anlam (TR)"];
+                elements.backPronunciation.textContent = currentWord["Okunuş"];
+                
+                // Sayacı Güncelle (Sıra numarası veya index tabanlı)
+                elements.counter.textContent = `${currentIndex + 1} / ${words.length}`;
+            }
+        }
+
+        // Kartı Çevir
+        function flipCard() {
+            isFlipped = !isFlipped;
+            if (isFlipped) {
+                elements.cardInner.classList.add('rotate-y-180');
+            } else {
+                elements.cardInner.classList.remove('rotate-y-180');
+            }
+        }
+
+        // Navigasyon Fonksiyonları
+        function nextWord() {
+            if (words.length === 0) return;
+            currentIndex = (currentIndex + 1) % words.length; // Sona gelirse başa döner
+            updateCardDisplay();
+        }
+
+        function prevWord() {
+            if (words.length === 0) return;
+            currentIndex = (currentIndex - 1 + words.length) % words.length; // Başta ise sona gider
+            updateCardDisplay();
+        }
+
+        function randomWord() {
+            if (words.length === 0) return;
+            let newIndex = currentIndex;
+            // Aynı kelimenin tekrar gelmesini engellemek için küçük bir döngü
+            while(newIndex === currentIndex && words.length > 1) {
+                newIndex = Math.floor(Math.random() * words.length);
+            }
+            currentIndex = newIndex;
+            updateCardDisplay();
+        }
+
+        // Arama Fonksiyonu
+        function searchWord() {
+            const term = elements.searchInput.value.trim().toLowerCase();
+            if (!term) return;
+
+            const foundIndex = words.findIndex(w => w["Kelime (EN)"].toLowerCase() === term);
+            
+            if (foundIndex !== -1) {
+                currentIndex = foundIndex;
+                updateCardDisplay();
+                elements.searchInput.value = ''; // Input'u temizle
+                elements.searchInput.blur(); // Mobilde klavyeyi kapatmak için
+            } else {
+                showToast(`"${term}" listende bulunamadı!`);
+            }
+        }
+
+        // Hata / Uyarı Mesajı Gösterme
+        let toastTimeout;
+        function showToast(message) {
+            elements.toastMsg.textContent = message;
+            elements.toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+            elements.toast.classList.add('opacity-100', 'translate-y-0');
+            
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                elements.toast.classList.remove('opacity-100', 'translate-y-0');
+                elements.toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+            }, 3000);
+        }
+
+        // Event Listeners (Etkileşimler)
+        elements.flashcard.addEventListener('click', flipCard);
+        elements.flipBtn.addEventListener('click', flipCard);
+        elements.nextBtn.addEventListener('click', nextWord);
+        elements.prevBtn.addEventListener('click', prevWord);
+        elements.randomBtn.addEventListener('click', randomWord);
+        
+        elements.searchBtn.addEventListener('click', searchWord);
+        elements.searchInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                searchWord();
+            }
+        });
+
+        // Klavye ile Kontrol (Opsiyonel Kullanıcı Deneyimi Geliştirmesi)
+        document.addEventListener('keydown', (e) => {
+            // Arama kutusu odaktayken klavye kısayollarını iptal et
+            if (document.activeElement === elements.searchInput) return;
+
+            if (e.key === 'ArrowRight') nextWord();
+            if (e.key === 'ArrowLeft') prevWord();
+            if (e.key === ' ' || e.key === 'ArrowUp' || e.key === 'ArrowDown') {
+                e.preventDefault(); // Sayfa kaymasını engelle
+                flipCard();
+            }
+        });
+
+        // Uygulamayı Başlat
+        window.addEventListener('DOMContentLoaded', fetchWords);
+
+    </script>
+</body>
+</html>
+
