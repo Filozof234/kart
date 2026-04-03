@@ -1,0 +1,9002 @@
+[
+ {
+  "S.No": 1,
+  "Kelime (EN)": "Abolish",
+  "Okunuş": "Ebolış",
+  "Anlam (TR)": "İptal Etmek"
+ },
+ {
+  "S.No": 2,
+  "Kelime (EN)": "Abolition",
+  "Okunuş": "Ebolışın",
+  "Anlam (TR)": "Kaldırmak"
+ },
+ {
+  "S.No": 3,
+  "Kelime (EN)": "Absorb",
+  "Okunuş": "Ibsorb",
+  "Anlam (TR)": "Emmek, Karşılamak, Dengelemek"
+ },
+ {
+  "S.No": 4,
+  "Kelime (EN)": "Abuse",
+  "Okunuş": "Ebyus",
+  "Anlam (TR)": "Kötüye Kullanma, Suistimal Etme, Kötü Söyleme"
+ },
+ {
+  "S.No": 5,
+  "Kelime (EN)": "Academic",
+  "Okunuş": "Ekıdemik",
+  "Anlam (TR)": "Akademik"
+ },
+ {
+  "S.No": 6,
+  "Kelime (EN)": "Accelerator",
+  "Okunuş": "Ekselıreytır",
+  "Anlam (TR)": "Gaz Pedalı"
+ },
+ {
+  "S.No": 7,
+  "Kelime (EN)": "Accent",
+  "Okunuş": "Eksınt",
+  "Anlam (TR)": "Şive, Aksan"
+ },
+ {
+  "S.No": 8,
+  "Kelime (EN)": "Access",
+  "Okunuş": "Ekses",
+  "Anlam (TR)": "Giriş, Yol"
+ },
+ {
+  "S.No": 9,
+  "Kelime (EN)": "Accessible",
+  "Okunuş": "Eksesıbıl",
+  "Anlam (TR)": "İçine Girilebilinir, Kolay Bulunur"
+ },
+ {
+  "S.No": 10,
+  "Kelime (EN)": "Accounting",
+  "Okunuş": "Ekaunting",
+  "Anlam (TR)": "Muhasebe"
+ },
+ {
+  "S.No": 11,
+  "Kelime (EN)": "Accumulate",
+  "Okunuş": "Ekyumyuleyt",
+  "Anlam (TR)": "Toplamak, Biriktirmek"
+ },
+ {
+  "S.No": 12,
+  "Kelime (EN)": "Accused",
+  "Okunuş": "Ekyuzıd",
+  "Anlam (TR)": "Sanık, Suçlamak"
+ },
+ {
+  "S.No": 13,
+  "Kelime (EN)": "Accustom",
+  "Okunuş": "Ekastım",
+  "Anlam (TR)": "Alıştırmak"
+ },
+ {
+  "S.No": 14,
+  "Kelime (EN)": "Accustomed",
+  "Okunuş": "Ekastımd",
+  "Anlam (TR)": "Alışık, Alışkın"
+ },
+ {
+  "S.No": 15,
+  "Kelime (EN)": "Achieve",
+  "Okunuş": "Eçiv",
+  "Anlam (TR)": "Erişmek, Başarmak"
+ },
+ {
+  "S.No": 16,
+  "Kelime (EN)": "Achievement",
+  "Okunuş": "Eçivmınt",
+  "Anlam (TR)": "Başarı"
+ },
+ {
+  "S.No": 17,
+  "Kelime (EN)": "Acid",
+  "Okunuş": "Esid",
+  "Anlam (TR)": "Asit"
+ },
+ {
+  "S.No": 18,
+  "Kelime (EN)": "Acknowledge",
+  "Okunuş": "Eknolıc",
+  "Anlam (TR)": "Doğrulamak"
+ },
+ {
+  "S.No": 19,
+  "Kelime (EN)": "Acquire",
+  "Okunuş": "İkwaır",
+  "Anlam (TR)": "Edinmek"
+ },
+ {
+  "S.No": 20,
+  "Kelime (EN)": "Acquisition",
+  "Okunuş": "Ekwızışın",
+  "Anlam (TR)": "Edinme, İstimlak, El Koyma"
+ },
+ {
+  "S.No": 21,
+  "Kelime (EN)": "Addict",
+  "Okunuş": "Edikt",
+  "Anlam (TR)": "Tiryaki, Müptela"
+ },
+ {
+  "S.No": 22,
+  "Kelime (EN)": "Admiral",
+  "Okunuş": "Edmirıl",
+  "Anlam (TR)": "Amiral"
+ },
+ {
+  "S.No": 23,
+  "Kelime (EN)": "Admission",
+  "Okunuş": "Edmişın",
+  "Anlam (TR)": "Kabul, İtiraf, Giriş"
+ },
+ {
+  "S.No": 24,
+  "Kelime (EN)": "Adopt",
+  "Okunuş": "Edopt",
+  "Anlam (TR)": "Kabul Etmek, Evlat Edinmek"
+ },
+ {
+  "S.No": 25,
+  "Kelime (EN)": "Adverse",
+  "Okunuş": "Edvörs",
+  "Anlam (TR)": "Zıt, Karşı"
+ },
+ {
+  "S.No": 26,
+  "Kelime (EN)": "Airport",
+  "Okunuş": "Eyirport",
+  "Anlam (TR)": "Hava Alanı"
+ },
+ {
+  "S.No": 27,
+  "Kelime (EN)": "Album",
+  "Okunuş": "Elbım",
+  "Anlam (TR)": "Albüm"
+ },
+ {
+  "S.No": 28,
+  "Kelime (EN)": "Alcohol",
+  "Okunuş": "Elkıhol",
+  "Anlam (TR)": "Alkol"
+ },
+ {
+  "S.No": 29,
+  "Kelime (EN)": "Allocate",
+  "Okunuş": "Elıkeyt",
+  "Anlam (TR)": "Tahsis Etmek, Dağıtmak, Bölüştürmek"
+ },
+ {
+  "S.No": 30,
+  "Kelime (EN)": "Allocations",
+  "Okunuş": "Elıkeyşın",
+  "Anlam (TR)": "Tahsisat"
+ },
+ {
+  "S.No": 31,
+  "Kelime (EN)": "Allowance",
+  "Okunuş": "Elauıns",
+  "Anlam (TR)": "Düzenli Sağlanan Para, Harçlık"
+ },
+ {
+  "S.No": 32,
+  "Kelime (EN)": "Ally",
+  "Okunuş": "Elay",
+  "Anlam (TR)": "Anlaşma, Birleşme"
+ },
+ {
+  "S.No": 33,
+  "Kelime (EN)": "Alphabet",
+  "Okunuş": "Elfıbit",
+  "Anlam (TR)": "Alfabe"
+ },
+ {
+  "S.No": 34,
+  "Kelime (EN)": "Alter",
+  "Okunuş": "Oltır",
+  "Anlam (TR)": "Değiştirmek"
+ },
+ {
+  "S.No": 35,
+  "Kelime (EN)": "Alternative",
+  "Okunuş": "Oltörnıtiv",
+  "Anlam (TR)": "Alternatif, Seçenek"
+ },
+ {
+  "S.No": 36,
+  "Kelime (EN)": "Amateur",
+  "Okunuş": "Emıtör",
+  "Anlam (TR)": "Amatör"
+ },
+ {
+  "S.No": 37,
+  "Kelime (EN)": "Ambulance",
+  "Okunuş": "Embyulıns",
+  "Anlam (TR)": "Ambulans"
+ },
+ {
+  "S.No": 38,
+  "Kelime (EN)": "Amend",
+  "Okunuş": "Emend",
+  "Anlam (TR)": "Düzelme, Ayarlama"
+ },
+ {
+  "S.No": 39,
+  "Kelime (EN)": "Ample",
+  "Okunuş": "Empıl",
+  "Anlam (TR)": "Geniş, Bol"
+ },
+ {
+  "S.No": 40,
+  "Kelime (EN)": "Anchor",
+  "Okunuş": "Enkır",
+  "Anlam (TR)": "Çapa, Demir Atmak (Gemi)"
+ },
+ {
+  "S.No": 41,
+  "Kelime (EN)": "Angel",
+  "Okunuş": "Eyncıl",
+  "Anlam (TR)": "Melek"
+ },
+ {
+  "S.No": 42,
+  "Kelime (EN)": "Anger",
+  "Okunuş": "Engır",
+  "Anlam (TR)": "Kızmak"
+ },
+ {
+  "S.No": 43,
+  "Kelime (EN)": "Angle",
+  "Okunuş": "Engıl",
+  "Anlam (TR)": "Açı, Köşe"
+ },
+ {
+  "S.No": 44,
+  "Kelime (EN)": "Anticipate",
+  "Okunuş": "Entisipeyt",
+  "Anlam (TR)": "Ön Görmek, Beklemek"
+ },
+ {
+  "S.No": 45,
+  "Kelime (EN)": "Antique",
+  "Okunuş": "Entik",
+  "Anlam (TR)": "Antika"
+ },
+ {
+  "S.No": 46,
+  "Kelime (EN)": "Anxiously",
+  "Okunuş": "Enkşıslıy",
+  "Anlam (TR)": "Endişeli Olmak"
+ },
+ {
+  "S.No": 47,
+  "Kelime (EN)": "Apartment",
+  "Okunuş": "Epartmınt",
+  "Anlam (TR)": "Apartman Dairesi"
+ },
+ {
+  "S.No": 48,
+  "Kelime (EN)": "Apparently",
+  "Okunuş": "Eparıntliy",
+  "Anlam (TR)": "Bariz Olmak, Görünmek"
+ },
+ {
+  "S.No": 49,
+  "Kelime (EN)": "Article",
+  "Okunuş": "Of",
+  "Anlam (TR)": "Association Artıkıl Iv Isosieyşın Ana Sözleşme"
+ },
+ {
+  "S.No": 50,
+  "Kelime (EN)": "Aspect",
+  "Okunuş": "Espekt",
+  "Anlam (TR)": "Görünüş, Görüş, Hal, Çehre, Durum"
+ },
+ {
+  "S.No": 51,
+  "Kelime (EN)": "Asset",
+  "Okunuş": "Eset",
+  "Anlam (TR)": "Varlık"
+ },
+ {
+  "S.No": 52,
+  "Kelime (EN)": "Association",
+  "Okunuş": "Esuşeytın",
+  "Anlam (TR)": "Cemiyet, Birlik, Aynı Şeyle İlgili Olan"
+ },
+ {
+  "S.No": 53,
+  "Kelime (EN)": "Assurance",
+  "Okunuş": "Eşurıns",
+  "Anlam (TR)": "Güven, İnanç, Söz"
+ },
+ {
+  "S.No": 54,
+  "Kelime (EN)": "Assure",
+  "Okunuş": "Eşuır",
+  "Anlam (TR)": "Temin Etmek, Söz Vermek, İkna Etmek"
+ },
+ {
+  "S.No": 55,
+  "Kelime (EN)": "Assured",
+  "Okunuş": "Eşurıd",
+  "Anlam (TR)": "Önceden Belli, Kendine Güvenen"
+ },
+ {
+  "S.No": 56,
+  "Kelime (EN)": "Attachment",
+  "Okunuş": "Etaçmınt",
+  "Anlam (TR)": "İlave, Ek"
+ },
+ {
+  "S.No": 57,
+  "Kelime (EN)": "Attendant",
+  "Okunuş": "Itendınt",
+  "Anlam (TR)": "Hizmetçi, Hizmetkar, Refakat Eden Kimse"
+ },
+ {
+  "S.No": 58,
+  "Kelime (EN)": "Auction",
+  "Okunuş": "Okşın",
+  "Anlam (TR)": "Müzayede, Mezat"
+ },
+ {
+  "S.No": 59,
+  "Kelime (EN)": "Audience",
+  "Okunuş": "Odyıns",
+  "Anlam (TR)": "İzleyici (Tv, Tiyatro Vb.)"
+ },
+ {
+  "S.No": 60,
+  "Kelime (EN)": "Augment",
+  "Okunuş": "Ogment",
+  "Anlam (TR)": "İlave Etmek, Arttırmak, Zam Yapmak"
+ },
+ {
+  "S.No": 61,
+  "Kelime (EN)": "Augmentation",
+  "Okunuş": "Ogmentetişın",
+  "Anlam (TR)": "Zam, Ekleme"
+ },
+ {
+  "S.No": 62,
+  "Kelime (EN)": "Author",
+  "Okunuş": "Othır",
+  "Anlam (TR)": "Yazar"
+ },
+ {
+  "S.No": 63,
+  "Kelime (EN)": "Authority",
+  "Okunuş": "Othoriti",
+  "Anlam (TR)": "Otorite"
+ },
+ {
+  "S.No": 64,
+  "Kelime (EN)": "Award",
+  "Okunuş": "İwood",
+  "Anlam (TR)": "Mükafat"
+ },
+ {
+  "S.No": 65,
+  "Kelime (EN)": "Awkward",
+  "Okunuş": "Okvırd",
+  "Anlam (TR)": "Acemi, Sakar, Kullanılması Anlaşılması Güç"
+ },
+ {
+  "S.No": 66,
+  "Kelime (EN)": "Babysitter",
+  "Okunuş": "Beybisitır",
+  "Anlam (TR)": "Çocuk Bakıcısı"
+ },
+ {
+  "S.No": 67,
+  "Kelime (EN)": "Bachelor",
+  "Okunuş": "Beçılır",
+  "Anlam (TR)": "Bekar, Üniversitenin İlk Derecesi"
+ },
+ {
+  "S.No": 68,
+  "Kelime (EN)": "Backbone",
+  "Okunuş": "Bekbon",
+  "Anlam (TR)": "Omurga, Temel Taşı, En Önemli Bölüm"
+ },
+ {
+  "S.No": 69,
+  "Kelime (EN)": "Bale",
+  "Okunuş": "Beyl",
+  "Anlam (TR)": "Balya (Halı, Tütün Vs.)"
+ },
+ {
+  "S.No": 70,
+  "Kelime (EN)": "Banal",
+  "Okunuş": "Bınaal",
+  "Anlam (TR)": "Banal, Adi"
+ },
+ {
+  "S.No": 71,
+  "Kelime (EN)": "Bandage",
+  "Okunuş": "Bendıç",
+  "Anlam (TR)": "Bandaj, Yara Bandı"
+ },
+ {
+  "S.No": 72,
+  "Kelime (EN)": "Baneful",
+  "Okunuş": "Beynful",
+  "Anlam (TR)": "Kötü, Kötü Şey"
+ },
+ {
+  "S.No": 73,
+  "Kelime (EN)": "Banish",
+  "Okunuş": "Beniş",
+  "Anlam (TR)": "Sürgüne Yollama, Düşünmekten Vazgeçme"
+ },
+ {
+  "S.No": 74,
+  "Kelime (EN)": "Barbarous",
+  "Okunuş": "Barbırıs",
+  "Anlam (TR)": "Barbar, Vahşi"
+ },
+ {
+  "S.No": 75,
+  "Kelime (EN)": "Barber",
+  "Okunuş": "Baabır",
+  "Anlam (TR)": "Berber"
+ },
+ {
+  "S.No": 76,
+  "Kelime (EN)": "Basin",
+  "Okunuş": "Beysın",
+  "Anlam (TR)": "Leğen, Leğen Dolusu, Havza"
+ },
+ {
+  "S.No": 77,
+  "Kelime (EN)": "Bastardize",
+  "Okunuş": "Bestırdayz",
+  "Anlam (TR)": "Değerini Düşürmek, Konunun Anlamını Değiştirmek"
+ },
+ {
+  "S.No": 78,
+  "Kelime (EN)": "Battery",
+  "Okunuş": "Betıri",
+  "Anlam (TR)": "Pil"
+ },
+ {
+  "S.No": 79,
+  "Kelime (EN)": "Bawl",
+  "Okunuş": "Bavıl",
+  "Anlam (TR)": "Bağırmak Veya Ağlamak (Seslice)"
+ },
+ {
+  "S.No": 80,
+  "Kelime (EN)": "Beforehand",
+  "Okunuş": "Bifor",
+  "Anlam (TR)": "Hend Önceden"
+ },
+ {
+  "S.No": 81,
+  "Kelime (EN)": "Bias",
+  "Okunuş": "Bays",
+  "Anlam (TR)": "Ön Yargı, Eğilim"
+ },
+ {
+  "S.No": 82,
+  "Kelime (EN)": "Birthday",
+  "Okunuş": "Börthdey",
+  "Anlam (TR)": "Doğumgünü"
+ },
+ {
+  "S.No": 83,
+  "Kelime (EN)": "Bladder",
+  "Okunuş": "Bledır",
+  "Anlam (TR)": "Mesane, Kese, Sidik Torbası, İç Lastik"
+ },
+ {
+  "S.No": 84,
+  "Kelime (EN)": "Blade",
+  "Okunuş": "Bleyd",
+  "Anlam (TR)": "Ustura, Bıçak"
+ },
+ {
+  "S.No": 85,
+  "Kelime (EN)": "Blister",
+  "Okunuş": "Blistır",
+  "Anlam (TR)": "Kabarcık"
+ },
+ {
+  "S.No": 86,
+  "Kelime (EN)": "Blockade",
+  "Okunuş": "Blokeyd",
+  "Anlam (TR)": "Ablukaya Alma"
+ },
+ {
+  "S.No": 87,
+  "Kelime (EN)": "Blouse",
+  "Okunuş": "Blauz",
+  "Anlam (TR)": "Bluz"
+ },
+ {
+  "S.No": 88,
+  "Kelime (EN)": "Bodyguard",
+  "Okunuş": "Badigard",
+  "Anlam (TR)": "Koruma Görevlisi, Goril"
+ },
+ {
+  "S.No": 89,
+  "Kelime (EN)": "Boiler",
+  "Okunuş": "Boylır",
+  "Anlam (TR)": "Kazan"
+ },
+ {
+  "S.No": 90,
+  "Kelime (EN)": "Bolt",
+  "Okunuş": "Bolt",
+  "Anlam (TR)": "Çıvata, Sürgü (Kapı), Ani Kaçış (Korkuyla), Somun"
+ },
+ {
+  "S.No": 91,
+  "Kelime (EN)": "Bonnet",
+  "Okunuş": "Bonıt",
+  "Anlam (TR)": "Çocuk Başlığı, Arabanın Kaputu"
+ },
+ {
+  "S.No": 92,
+  "Kelime (EN)": "Bony",
+  "Okunuş": "Boni",
+  "Anlam (TR)": "Çok Zayıf"
+ },
+ {
+  "S.No": 93,
+  "Kelime (EN)": "Booklet",
+  "Okunuş": "Buklıt",
+  "Anlam (TR)": "Broşür"
+ },
+ {
+  "S.No": 94,
+  "Kelime (EN)": "Boom",
+  "Okunuş": "Buum",
+  "Anlam (TR)": "Patlamak, Çok Hızlı Genişlemek"
+ },
+ {
+  "S.No": 95,
+  "Kelime (EN)": "Boot",
+  "Okunuş": "Buut",
+  "Anlam (TR)": "Ayakkabı, Bot, Bagaj"
+ },
+ {
+  "S.No": 96,
+  "Kelime (EN)": "Boring",
+  "Okunuş": "Boring",
+  "Anlam (TR)": "Sıkıcı"
+ },
+ {
+  "S.No": 97,
+  "Kelime (EN)": "Bother",
+  "Okunuş": "Bodır",
+  "Anlam (TR)": "Can Sıkmak, Üzmek"
+ },
+ {
+  "S.No": 98,
+  "Kelime (EN)": "Bounce",
+  "Okunuş": "Bauns",
+  "Anlam (TR)": "Yansıtmak, Zıplatmak (Top Vs.)"
+ },
+ {
+  "S.No": 99,
+  "Kelime (EN)": "Bound",
+  "Okunuş": "Baund",
+  "Anlam (TR)": "Bağlı, Sınırlı, Atlamak"
+ },
+ {
+  "S.No": 100,
+  "Kelime (EN)": "Boundary",
+  "Okunuş": "Baundri",
+  "Anlam (TR)": "Sınır"
+ },
+ {
+  "S.No": 101,
+  "Kelime (EN)": "Brake",
+  "Okunuş": "Breyk",
+  "Anlam (TR)": "Frenlemek, Fren"
+ },
+ {
+  "S.No": 102,
+  "Kelime (EN)": "Branch",
+  "Okunuş": "Branç",
+  "Anlam (TR)": "Dal, Şube, Kol"
+ },
+ {
+  "S.No": 103,
+  "Kelime (EN)": "Brand",
+  "Okunuş": "Brend",
+  "Anlam (TR)": "Marka, Lekelemek, Kötü Ün"
+ },
+ {
+  "S.No": 104,
+  "Kelime (EN)": "Brand-New",
+  "Okunuş": "Brend",
+  "Anlam (TR)": "Niyu Yeni Model, Yepyeni"
+ },
+ {
+  "S.No": 105,
+  "Kelime (EN)": "Break",
+  "Okunuş": "Down",
+  "Anlam (TR)": "Brek Davn Çöküş, Ayırma, Sınıflama, Detaylandırma"
+ },
+ {
+  "S.No": 106,
+  "Kelime (EN)": "Break-Out",
+  "Okunuş": "Brek",
+  "Anlam (TR)": "Aut Aniden Başlama, Patlak Verme (Savaş), Kaçmak (Hapis)"
+ },
+ {
+  "S.No": 107,
+  "Kelime (EN)": "Breast",
+  "Okunuş": "Brest",
+  "Anlam (TR)": "Göğüs"
+ },
+ {
+  "S.No": 108,
+  "Kelime (EN)": "Bribe",
+  "Okunuş": "Brayb",
+  "Anlam (TR)": "Rüşvet"
+ },
+ {
+  "S.No": 109,
+  "Kelime (EN)": "Bride",
+  "Okunuş": "Brayd",
+  "Anlam (TR)": "Gelin"
+ },
+ {
+  "S.No": 110,
+  "Kelime (EN)": "Briefcase",
+  "Okunuş": "Brifkeys",
+  "Anlam (TR)": "İş Çantası"
+ },
+ {
+  "S.No": 111,
+  "Kelime (EN)": "Brilliant",
+  "Okunuş": "Brilyınt",
+  "Anlam (TR)": "Parlak, Akıllı"
+ },
+ {
+  "S.No": 112,
+  "Kelime (EN)": "Brochure",
+  "Okunuş": "Brıuşır",
+  "Anlam (TR)": "Broşür"
+ },
+ {
+  "S.No": 113,
+  "Kelime (EN)": "Broken",
+  "Okunuş": "Brıukın",
+  "Anlam (TR)": "Kırık"
+ },
+ {
+  "S.No": 114,
+  "Kelime (EN)": "Broker",
+  "Okunuş": "Brıukır",
+  "Anlam (TR)": "Komisyoncu, Simsar"
+ },
+ {
+  "S.No": 115,
+  "Kelime (EN)": "Brooch",
+  "Okunuş": "Broş",
+  "Anlam (TR)": "Broş, İğne"
+ },
+ {
+  "S.No": 116,
+  "Kelime (EN)": "Brother-In-Law",
+  "Okunuş": "Bradır",
+  "Anlam (TR)": "İn Lo Kayınbirader"
+ },
+ {
+  "S.No": 117,
+  "Kelime (EN)": "Brow",
+  "Okunuş": "Brau",
+  "Anlam (TR)": "Alın"
+ },
+ {
+  "S.No": 118,
+  "Kelime (EN)": "Bucket",
+  "Okunuş": "Bakıt",
+  "Anlam (TR)": "Kova"
+ },
+ {
+  "S.No": 119,
+  "Kelime (EN)": "Bull",
+  "Okunuş": "Bul",
+  "Anlam (TR)": "Boğa"
+ },
+ {
+  "S.No": 120,
+  "Kelime (EN)": "Bullet",
+  "Okunuş": "Bulıt",
+  "Anlam (TR)": "Mermi"
+ },
+ {
+  "S.No": 121,
+  "Kelime (EN)": "Bureau",
+  "Okunuş": "Büuro",
+  "Anlam (TR)": "Büro"
+ },
+ {
+  "S.No": 122,
+  "Kelime (EN)": "Bureaucracy",
+  "Okunuş": "Bürakresi",
+  "Anlam (TR)": "Bürokrasi"
+ },
+ {
+  "S.No": 123,
+  "Kelime (EN)": "By",
+  "Okunuş": "The",
+  "Anlam (TR)": "Way Bay Dı Vey Bunun Yanında, Aklıma Gelmişken"
+ },
+ {
+  "S.No": 124,
+  "Kelime (EN)": "Cabbage",
+  "Okunuş": "Kebic",
+  "Anlam (TR)": "Lahana"
+ },
+ {
+  "S.No": 125,
+  "Kelime (EN)": "Cabin",
+  "Okunuş": "Kebin",
+  "Anlam (TR)": "Kabin"
+ },
+ {
+  "S.No": 126,
+  "Kelime (EN)": "Cabinet",
+  "Okunuş": "Kebınıt",
+  "Anlam (TR)": "Kabine"
+ },
+ {
+  "S.No": 127,
+  "Kelime (EN)": "Calf",
+  "Okunuş": "Kaıf",
+  "Anlam (TR)": "Fil Veya Balina Yavrusu, Buzağı, Baldır"
+ },
+ {
+  "S.No": 128,
+  "Kelime (EN)": "Camel",
+  "Okunuş": "Keml",
+  "Anlam (TR)": "Deve"
+ },
+ {
+  "S.No": 129,
+  "Kelime (EN)": "Canary",
+  "Okunuş": "Kıneri",
+  "Anlam (TR)": "Kanarya Kuşu, Kanarya Sarısı"
+ },
+ {
+  "S.No": 130,
+  "Kelime (EN)": "Cancellation",
+  "Okunuş": "Kensıleyşın",
+  "Anlam (TR)": "İptal"
+ },
+ {
+  "S.No": 131,
+  "Kelime (EN)": "Cannon",
+  "Okunuş": "Kenın",
+  "Anlam (TR)": "Top (Silah)"
+ },
+ {
+  "S.No": 132,
+  "Kelime (EN)": "Capable",
+  "Okunuş": "Keypıbıl",
+  "Anlam (TR)": "Muktedir"
+ },
+ {
+  "S.No": 133,
+  "Kelime (EN)": "Carbon-Paper",
+  "Okunuş": "Karbın",
+  "Anlam (TR)": "Peypır Karbon Kâğıdı"
+ },
+ {
+  "S.No": 134,
+  "Kelime (EN)": "Carefree",
+  "Okunuş": "Keyfri",
+  "Anlam (TR)": "Önemsemeyen"
+ },
+ {
+  "S.No": 135,
+  "Kelime (EN)": "Careful",
+  "Okunuş": "Keyrfıl",
+  "Anlam (TR)": "Dikkatli"
+ },
+ {
+  "S.No": 136,
+  "Kelime (EN)": "Careless",
+  "Okunuş": "Keyrlıs",
+  "Anlam (TR)": "Dikkatsiz"
+ },
+ {
+  "S.No": 137,
+  "Kelime (EN)": "Cargo",
+  "Okunuş": "Kargo",
+  "Anlam (TR)": "Kargo"
+ },
+ {
+  "S.No": 138,
+  "Kelime (EN)": "Carrier",
+  "Okunuş": "Keriyır",
+  "Anlam (TR)": "Taşıyıcı"
+ },
+ {
+  "S.No": 139,
+  "Kelime (EN)": "Carrot",
+  "Okunuş": "Kerıt",
+  "Anlam (TR)": "Havuç"
+ },
+ {
+  "S.No": 140,
+  "Kelime (EN)": "Carryover",
+  "Okunuş": "Keriovır",
+  "Anlam (TR)": "Devir"
+ },
+ {
+  "S.No": 141,
+  "Kelime (EN)": "Cartridge",
+  "Okunuş": "Kartrıç",
+  "Anlam (TR)": "Kartuş, Şarjör"
+ },
+ {
+  "S.No": 142,
+  "Kelime (EN)": "Cash-Register",
+  "Okunuş": "Keş-Recıstır",
+  "Anlam (TR)": "Yazar Kasa"
+ },
+ {
+  "S.No": 143,
+  "Kelime (EN)": "Casual",
+  "Okunuş": "Keşuıl",
+  "Anlam (TR)": "Planlanmıyan (Casual Meeting), Normal, Sade"
+ },
+ {
+  "S.No": 144,
+  "Kelime (EN)": "Caterpillar",
+  "Okunuş": "Ketırpilır",
+  "Anlam (TR)": "Tırtıl"
+ },
+ {
+  "S.No": 145,
+  "Kelime (EN)": "Cauliflower",
+  "Okunuş": "Koliflavır",
+  "Anlam (TR)": "Karnıbahar"
+ },
+ {
+  "S.No": 146,
+  "Kelime (EN)": "Caution",
+  "Okunuş": "Koşın",
+  "Anlam (TR)": "Uyarı"
+ },
+ {
+  "S.No": 147,
+  "Kelime (EN)": "Cave",
+  "Okunuş": "Keyv",
+  "Anlam (TR)": "Mağara"
+ },
+ {
+  "S.No": 148,
+  "Kelime (EN)": "Cease",
+  "Okunuş": "Siis",
+  "Anlam (TR)": "Durdurmak"
+ },
+ {
+  "S.No": 149,
+  "Kelime (EN)": "Cease-Fire",
+  "Okunuş": "Siis-Fayır",
+  "Anlam (TR)": "Ateş-Kes"
+ },
+ {
+  "S.No": 150,
+  "Kelime (EN)": "Celebration",
+  "Okunuş": "Selibreyşın",
+  "Anlam (TR)": "Kutlama"
+ },
+ {
+  "S.No": 151,
+  "Kelime (EN)": "Cement",
+  "Okunuş": "Sıment",
+  "Anlam (TR)": "Çimento"
+ },
+ {
+  "S.No": 152,
+  "Kelime (EN)": "Central",
+  "Okunuş": "Sentrıl",
+  "Anlam (TR)": "Merkezi"
+ },
+ {
+  "S.No": 153,
+  "Kelime (EN)": "Centre",
+  "Okunuş": "Sentır",
+  "Anlam (TR)": "Orta, Merkez"
+ },
+ {
+  "S.No": 154,
+  "Kelime (EN)": "Cereal",
+  "Okunuş": "Siyriyıl",
+  "Anlam (TR)": "Tahıl, Mısır"
+ },
+ {
+  "S.No": 155,
+  "Kelime (EN)": "Chamber",
+  "Okunuş": "Çembır",
+  "Anlam (TR)": "Oda (Chamber Of Commerce = Ticaret Odası Vb.)"
+ },
+ {
+  "S.No": 156,
+  "Kelime (EN)": "Champagne",
+  "Okunuş": "Şempeyn",
+  "Anlam (TR)": "Şampanya"
+ },
+ {
+  "S.No": 157,
+  "Kelime (EN)": "Channel",
+  "Okunuş": "Çenıl",
+  "Anlam (TR)": "Kanal (Tv, Radyo Gibi.)"
+ },
+ {
+  "S.No": 158,
+  "Kelime (EN)": "Chapter",
+  "Okunuş": "Çeptır",
+  "Anlam (TR)": "Bölüm, Konu"
+ },
+ {
+  "S.No": 159,
+  "Kelime (EN)": "Charity",
+  "Okunuş": "Çerıti",
+  "Anlam (TR)": "Hayır Severlik, Yardım Severlik"
+ },
+ {
+  "S.No": 160,
+  "Kelime (EN)": "Charlatan",
+  "Okunuş": "Carlıtın",
+  "Anlam (TR)": "Şarlatan"
+ },
+ {
+  "S.No": 161,
+  "Kelime (EN)": "Chart",
+  "Okunuş": "Çart",
+  "Anlam (TR)": "Tablo, Çizelge"
+ },
+ {
+  "S.No": 162,
+  "Kelime (EN)": "Charter",
+  "Okunuş": "Çartır",
+  "Anlam (TR)": "Patent, Berat, Devlet Onaylı, Kiralık Uçak, Gemi Vb."
+ },
+ {
+  "S.No": 163,
+  "Kelime (EN)": "Chase",
+  "Okunuş": "Çeys",
+  "Anlam (TR)": "Kovalamak"
+ },
+ {
+  "S.No": 164,
+  "Kelime (EN)": "Chat",
+  "Okunuş": "Çet",
+  "Anlam (TR)": "Çene Çalmak, Sohbet"
+ },
+ {
+  "S.No": 165,
+  "Kelime (EN)": "Cheek",
+  "Okunuş": "Çiik",
+  "Anlam (TR)": "Yanak, Popo"
+ },
+ {
+  "S.No": 166,
+  "Kelime (EN)": "Cheeky",
+  "Okunuş": "Çiki",
+  "Anlam (TR)": "Yüzsüz, Kaba, Kibar Olmayan"
+ },
+ {
+  "S.No": 167,
+  "Kelime (EN)": "Cheerful",
+  "Okunuş": "Çiirful",
+  "Anlam (TR)": "Neşeli, Şen, Mutlu"
+ },
+ {
+  "S.No": 168,
+  "Kelime (EN)": "Chef",
+  "Okunuş": "Şef",
+  "Anlam (TR)": "Ahçı, Şef (Yalnız Yiyecek Konusunda)"
+ },
+ {
+  "S.No": 169,
+  "Kelime (EN)": "Cheque",
+  "Okunuş": "Çek",
+  "Anlam (TR)": "Çek"
+ },
+ {
+  "S.No": 170,
+  "Kelime (EN)": "Chest",
+  "Okunuş": "Çest",
+  "Anlam (TR)": "Göğüs, Sandık"
+ },
+ {
+  "S.No": 171,
+  "Kelime (EN)": "Chest",
+  "Okunuş": "Of",
+  "Anlam (TR)": "Drawers Çest Of Drewır Çekmeceli Dolap, Konsül"
+ },
+ {
+  "S.No": 172,
+  "Kelime (EN)": "Chestnut",
+  "Okunuş": "Çesnat",
+  "Anlam (TR)": "Kestane"
+ },
+ {
+  "S.No": 173,
+  "Kelime (EN)": "Chilli",
+  "Okunuş": "Ciliy",
+  "Anlam (TR)": "Çok Acı"
+ },
+ {
+  "S.No": 174,
+  "Kelime (EN)": "Chilly",
+  "Okunuş": "Çiliy",
+  "Anlam (TR)": "Rahatsız Edici Soğuk"
+ },
+ {
+  "S.No": 175,
+  "Kelime (EN)": "Chimney",
+  "Okunuş": "Çimni",
+  "Anlam (TR)": "Baca"
+ },
+ {
+  "S.No": 176,
+  "Kelime (EN)": "China",
+  "Okunuş": "Çaynı",
+  "Anlam (TR)": "Çin, Çini, Porselen V.B"
+ },
+ {
+  "S.No": 177,
+  "Kelime (EN)": "Chip",
+  "Okunuş": "Çip",
+  "Anlam (TR)": "Ufak Parça"
+ },
+ {
+  "S.No": 178,
+  "Kelime (EN)": "Chocolate",
+  "Okunuş": "Çaklıt",
+  "Anlam (TR)": "Çikulata"
+ },
+ {
+  "S.No": 179,
+  "Kelime (EN)": "Choice",
+  "Okunuş": "Çoyıs",
+  "Anlam (TR)": "Seçim, İstek, Tercih"
+ },
+ {
+  "S.No": 180,
+  "Kelime (EN)": "Choke",
+  "Okunuş": "Çhok",
+  "Anlam (TR)": "Boğma, Tıkama (Boğarak Öldürmek), Jikle"
+ },
+ {
+  "S.No": 181,
+  "Kelime (EN)": "Chop",
+  "Okunuş": "Cop",
+  "Anlam (TR)": "Kesmek, Yarmak, Pirzola"
+ },
+ {
+  "S.No": 182,
+  "Kelime (EN)": "Chuckle",
+  "Okunuş": "Çakıl",
+  "Anlam (TR)": "Kıkırdama"
+ },
+ {
+  "S.No": 183,
+  "Kelime (EN)": "Cigar",
+  "Okunuş": "Sigaar",
+  "Anlam (TR)": "Puro"
+ },
+ {
+  "S.No": 184,
+  "Kelime (EN)": "Circuit",
+  "Okunuş": "Sörkıt",
+  "Anlam (TR)": "Devre (Close Circuit Tv, Short-Circuit=Kısa Devre Vb)"
+ },
+ {
+  "S.No": 185,
+  "Kelime (EN)": "Claimant",
+  "Okunuş": "Klemınt",
+  "Anlam (TR)": "Mahkemeden Hak Talep Eden, Davacı"
+ },
+ {
+  "S.No": 186,
+  "Kelime (EN)": "Clap",
+  "Okunuş": "Klep",
+  "Anlam (TR)": "Alkışlamak"
+ },
+ {
+  "S.No": 187,
+  "Kelime (EN)": "Clay",
+  "Okunuş": "Kıley",
+  "Anlam (TR)": "Kil"
+ },
+ {
+  "S.No": 188,
+  "Kelime (EN)": "Client",
+  "Okunuş": "Klaynt",
+  "Anlam (TR)": "Müşteri, Müvekkil"
+ },
+ {
+  "S.No": 189,
+  "Kelime (EN)": "Climate",
+  "Okunuş": "Klaymıt",
+  "Anlam (TR)": "Iklım"
+ },
+ {
+  "S.No": 190,
+  "Kelime (EN)": "Clinic",
+  "Okunuş": "Klınik",
+  "Anlam (TR)": "Klinik"
+ },
+ {
+  "S.No": 191,
+  "Kelime (EN)": "Clip",
+  "Okunuş": "Klip",
+  "Anlam (TR)": "Kırpmak, Kesmek, Klips (Kağıt, Saç Vb.)"
+ },
+ {
+  "S.No": 192,
+  "Kelime (EN)": "Cloth",
+  "Okunuş": "Kloth",
+  "Anlam (TR)": "Bez (A Piece Of Cloth)"
+ },
+ {
+  "S.No": 193,
+  "Kelime (EN)": "Clown",
+  "Okunuş": "Klaun",
+  "Anlam (TR)": "Palyaço"
+ },
+ {
+  "S.No": 194,
+  "Kelime (EN)": "Clue",
+  "Okunuş": "Klu",
+  "Anlam (TR)": "İpucu"
+ },
+ {
+  "S.No": 195,
+  "Kelime (EN)": "Clutch",
+  "Okunuş": "Klaç",
+  "Anlam (TR)": "Debrijaj, Kavrama"
+ },
+ {
+  "S.No": 196,
+  "Kelime (EN)": "Co",
+  "Okunuş": "Ko",
+  "Anlam (TR)": "Beraber (Co-Operate, Co-Education)"
+ },
+ {
+  "S.No": 197,
+  "Kelime (EN)": "Co-Operate",
+  "Okunuş": "Koopereyt",
+  "Anlam (TR)": "Birlikte Çalışmak"
+ },
+ {
+  "S.No": 198,
+  "Kelime (EN)": "Coast",
+  "Okunuş": "Kost",
+  "Anlam (TR)": "Kıyı, Sahil"
+ },
+ {
+  "S.No": 199,
+  "Kelime (EN)": "Cock",
+  "Okunuş": "Kak",
+  "Anlam (TR)": "Horoz, Erkek Kuş, Erkeklik Organı"
+ },
+ {
+  "S.No": 200,
+  "Kelime (EN)": "Cocoa",
+  "Okunuş": "Koko",
+  "Anlam (TR)": "Kakao"
+ },
+ {
+  "S.No": 201,
+  "Kelime (EN)": "Code",
+  "Okunuş": "Kod",
+  "Anlam (TR)": "Kod"
+ },
+ {
+  "S.No": 202,
+  "Kelime (EN)": "Collapse",
+  "Okunuş": "Kıleps",
+  "Anlam (TR)": "Çökmek, Katlamak"
+ },
+ {
+  "S.No": 203,
+  "Kelime (EN)": "Colleague",
+  "Okunuş": "Koliig",
+  "Anlam (TR)": "Meslektaş"
+ },
+ {
+  "S.No": 204,
+  "Kelime (EN)": "Collective",
+  "Okunuş": "Agreement",
+  "Anlam (TR)": "Kollektiv Egrimınt Toplu Sözleşme"
+ },
+ {
+  "S.No": 205,
+  "Kelime (EN)": "Colonel",
+  "Okunuş": "Körlnıl",
+  "Anlam (TR)": "Albay"
+ },
+ {
+  "S.No": 206,
+  "Kelime (EN)": "Column",
+  "Okunuş": "Kolım",
+  "Anlam (TR)": "Sütun"
+ },
+ {
+  "S.No": 207,
+  "Kelime (EN)": "Coma",
+  "Okunuş": "Komı",
+  "Anlam (TR)": "Koma, Koma Hali"
+ },
+ {
+  "S.No": 208,
+  "Kelime (EN)": "Come",
+  "Okunuş": "Across",
+  "Anlam (TR)": "Kam Ekros Tesadüfen Karşılaşmak Veya Bulmak"
+ },
+ {
+  "S.No": 209,
+  "Kelime (EN)": "Comet",
+  "Okunuş": "Kamit",
+  "Anlam (TR)": "Kuyruklu Yıldız"
+ },
+ {
+  "S.No": 210,
+  "Kelime (EN)": "Commemorate",
+  "Okunuş": "Kımemoreyt",
+  "Anlam (TR)": "Anmak (Kötü, Üzücü Bir Olayı)"
+ },
+ {
+  "S.No": 211,
+  "Kelime (EN)": "Commission",
+  "Okunuş": "Kamişın",
+  "Anlam (TR)": "Atamak, Görevlendirmek, Komisyon (Kurul, Ücret)"
+ },
+ {
+  "S.No": 212,
+  "Kelime (EN)": "Commit",
+  "Okunuş": "Kımit",
+  "Anlam (TR)": "Suç İşlemek (To Commit Murder)"
+ },
+ {
+  "S.No": 213,
+  "Kelime (EN)": "Commitment",
+  "Okunuş": "Komitmınt",
+  "Anlam (TR)": "Taahhüt, Sorumluluk"
+ },
+ {
+  "S.No": 214,
+  "Kelime (EN)": "Communicate",
+  "Okunuş": "Kımyunikeyt",
+  "Anlam (TR)": "İletişim"
+ },
+ {
+  "S.No": 215,
+  "Kelime (EN)": "Commute",
+  "Okunuş": "Kımyut",
+  "Anlam (TR)": "Evden İşe Hergün Uzun Yol Gidip Gelmek"
+ },
+ {
+  "S.No": 216,
+  "Kelime (EN)": "Compensate",
+  "Okunuş": "Kompınseyt",
+  "Anlam (TR)": "Telafi Etmek, Karşılamak"
+ },
+ {
+  "S.No": 217,
+  "Kelime (EN)": "Compensation",
+  "Okunuş": "Kompınseyşın",
+  "Anlam (TR)": "Telafi, Tazminat"
+ },
+ {
+  "S.No": 218,
+  "Kelime (EN)": "Complicated",
+  "Okunuş": "Komplıkeytıd",
+  "Anlam (TR)": "Karışık, Komplike"
+ },
+ {
+  "S.No": 219,
+  "Kelime (EN)": "Component",
+  "Okunuş": "Kımponınt",
+  "Anlam (TR)": "Unsur, Parça, Bileşimde Bulunan Yapım"
+ },
+ {
+  "S.No": 220,
+  "Kelime (EN)": "Compose",
+  "Okunuş": "Kımpoz",
+  "Anlam (TR)": "Yapım (Şiir, Şarkı, Sanat Eseri)"
+ },
+ {
+  "S.No": 221,
+  "Kelime (EN)": "Composition",
+  "Okunuş": "Kompızişın",
+  "Anlam (TR)": "Kompozisyon, Birleşik"
+ },
+ {
+  "S.No": 222,
+  "Kelime (EN)": "Compromise",
+  "Okunuş": "Komprımayz",
+  "Anlam (TR)": "Uzlaşma"
+ },
+ {
+  "S.No": 223,
+  "Kelime (EN)": "Computer",
+  "Okunuş": "Kompitür",
+  "Anlam (TR)": "Kompütür, Bilgisayar"
+ },
+ {
+  "S.No": 224,
+  "Kelime (EN)": "Concentrate",
+  "Okunuş": "Konsıntreyt",
+  "Anlam (TR)": "Konsantre, Yoğun"
+ },
+ {
+  "S.No": 225,
+  "Kelime (EN)": "Concept",
+  "Okunuş": "Konsept",
+  "Anlam (TR)": "Fikir, Düşünce, Anlayış"
+ },
+ {
+  "S.No": 226,
+  "Kelime (EN)": "Concern",
+  "Okunuş": "Konsöön",
+  "Anlam (TR)": "İlgi, Üzüntü, Endişe"
+ },
+ {
+  "S.No": 227,
+  "Kelime (EN)": "Conclusion",
+  "Okunuş": "Kınkıluşın",
+  "Anlam (TR)": "Karar, Sonuç"
+ },
+ {
+  "S.No": 228,
+  "Kelime (EN)": "Condemn",
+  "Okunuş": "Kındem",
+  "Anlam (TR)": "Cezalandırmak, Mahkum Etmek (Veya Zorunlu Kılmak)"
+ },
+ {
+  "S.No": 229,
+  "Kelime (EN)": "Conduct",
+  "Okunuş": "Kondakt",
+  "Anlam (TR)": "Davranış, Tavır, Yol Göstermek"
+ },
+ {
+  "S.No": 230,
+  "Kelime (EN)": "Cone",
+  "Okunuş": "Kon",
+  "Anlam (TR)": "Koni, Külah (Dondurma)"
+ },
+ {
+  "S.No": 231,
+  "Kelime (EN)": "Conference",
+  "Okunuş": "Konfırıns",
+  "Anlam (TR)": "Konferans"
+ },
+ {
+  "S.No": 232,
+  "Kelime (EN)": "Confine",
+  "Okunuş": "Kınfayn",
+  "Anlam (TR)": "Kuşatmak, Hapsetmek, Sınırlamak"
+ },
+ {
+  "S.No": 233,
+  "Kelime (EN)": "Conflict",
+  "Okunuş": "Konflıkt",
+  "Anlam (TR)": "Çatışma, Çelişki"
+ },
+ {
+  "S.No": 234,
+  "Kelime (EN)": "Consent",
+  "Okunuş": "Kınsent",
+  "Anlam (TR)": "Kabul Etme, Onaylama"
+ },
+ {
+  "S.No": 235,
+  "Kelime (EN)": "Consequently",
+  "Okunuş": "Konsikvıntliy",
+  "Anlam (TR)": "Bundan Dolayı, Sonuç Olarak, Sonunda"
+ },
+ {
+  "S.No": 236,
+  "Kelime (EN)": "Consign",
+  "Okunuş": "Kınsayn",
+  "Anlam (TR)": "Satış İçin Gönderme, Başkasına Devretme (Sorumluluk)"
+ },
+ {
+  "S.No": 237,
+  "Kelime (EN)": "Consistent",
+  "Okunuş": "Kansıstınt",
+  "Anlam (TR)": "Tutarlı, Uyumlu (Kişi, Yazı Vb)"
+ },
+ {
+  "S.No": 238,
+  "Kelime (EN)": "Constitute",
+  "Okunuş": "Konstituut",
+  "Anlam (TR)": "Oluşmak, Kurmak"
+ },
+ {
+  "S.No": 239,
+  "Kelime (EN)": "Constitution",
+  "Okunuş": "Konstituşın",
+  "Anlam (TR)": "Anayasa"
+ },
+ {
+  "S.No": 240,
+  "Kelime (EN)": "Construct",
+  "Okunuş": "Kınstrak",
+  "Anlam (TR)": "İnşa Etmek, Yapmak"
+ },
+ {
+  "S.No": 241,
+  "Kelime (EN)": "Consume",
+  "Okunuş": "Kınsyuum",
+  "Anlam (TR)": "Tüketmek"
+ },
+ {
+  "S.No": 242,
+  "Kelime (EN)": "Consumption",
+  "Okunuş": "Kınsomşın",
+  "Anlam (TR)": "Tüketim"
+ },
+ {
+  "S.No": 243,
+  "Kelime (EN)": "Contact",
+  "Okunuş": "Kontekt",
+  "Anlam (TR)": "Temas, Dokunma"
+ },
+ {
+  "S.No": 244,
+  "Kelime (EN)": "Contest",
+  "Okunuş": "Kontest",
+  "Anlam (TR)": "Yarışma"
+ },
+ {
+  "S.No": 245,
+  "Kelime (EN)": "Continent",
+  "Okunuş": "Kontınınt",
+  "Anlam (TR)": "Kıta"
+ },
+ {
+  "S.No": 246,
+  "Kelime (EN)": "Contract",
+  "Okunuş": "Kontrekt",
+  "Anlam (TR)": "Kontrat, Anlaşma"
+ },
+ {
+  "S.No": 247,
+  "Kelime (EN)": "Contribute",
+  "Okunuş": "Kıntrıbiyut",
+  "Anlam (TR)": "Katkıda Bulunmak"
+ },
+ {
+  "S.No": 248,
+  "Kelime (EN)": "Convict",
+  "Okunuş": "Konvıkt",
+  "Anlam (TR)": "Mahkum, Suçlu"
+ },
+ {
+  "S.No": 249,
+  "Kelime (EN)": "Convince",
+  "Okunuş": "Kınvins",
+  "Anlam (TR)": "İkna Etmek"
+ },
+ {
+  "S.No": 250,
+  "Kelime (EN)": "Donate",
+  "Okunuş": "Doneyt",
+  "Anlam (TR)": "Bağış Yapmak"
+ },
+ {
+  "S.No": 251,
+  "Kelime (EN)": "Donation",
+  "Okunuş": "Doneyşın",
+  "Anlam (TR)": "Bağış"
+ },
+ {
+  "S.No": 252,
+  "Kelime (EN)": "Donor",
+  "Okunuş": "Donır",
+  "Anlam (TR)": "Bağış Yapan, İyilik Sever (Organ, Okul Bağışı Vb.)"
+ },
+ {
+  "S.No": 253,
+  "Kelime (EN)": "Doom",
+  "Okunuş": "Duum",
+  "Anlam (TR)": "Kötü Kader, Kör Talih"
+ },
+ {
+  "S.No": 254,
+  "Kelime (EN)": "Doomsday",
+  "Okunuş": "Duumsdey",
+  "Anlam (TR)": "Ahiret Günü"
+ },
+ {
+  "S.No": 255,
+  "Kelime (EN)": "Dose",
+  "Okunuş": "Dos",
+  "Anlam (TR)": "Bir Seferde Alınan İlaç Miktarı"
+ },
+ {
+  "S.No": 256,
+  "Kelime (EN)": "Down",
+  "Okunuş": "Davn",
+  "Anlam (TR)": "Peşin (Ödeme)"
+ },
+ {
+  "S.No": 257,
+  "Kelime (EN)": "Down",
+  "Okunuş": "Payment",
+  "Anlam (TR)": "Peymınt Peşin Ödeme"
+ },
+ {
+  "S.No": 258,
+  "Kelime (EN)": "Doze",
+  "Okunuş": "Doz",
+  "Anlam (TR)": "Uyuklamak, Hafif Uyku"
+ },
+ {
+  "S.No": 259,
+  "Kelime (EN)": "Dozen",
+  "Okunuş": "Dozen",
+  "Anlam (TR)": "Düzine"
+ },
+ {
+  "S.No": 260,
+  "Kelime (EN)": "Draft",
+  "Okunuş": "Draaft",
+  "Anlam (TR)": "Suret, Müsvedde, Banka Çeki, Ödeme Emri"
+ },
+ {
+  "S.No": 261,
+  "Kelime (EN)": "Drag",
+  "Okunuş": "Dreg",
+  "Anlam (TR)": "Sürüklemek"
+ },
+ {
+  "S.No": 262,
+  "Kelime (EN)": "Dragon",
+  "Okunuş": "Dregın",
+  "Anlam (TR)": "Ejderha"
+ },
+ {
+  "S.No": 263,
+  "Kelime (EN)": "Drain",
+  "Okunuş": "Dreyn",
+  "Anlam (TR)": "Lağım, Su Yolu"
+ },
+ {
+  "S.No": 264,
+  "Kelime (EN)": "Drama",
+  "Okunuş": "Draam",
+  "Anlam (TR)": "Dram"
+ },
+ {
+  "S.No": 265,
+  "Kelime (EN)": "Draught",
+  "Okunuş": "Draaft",
+  "Anlam (TR)": "Hava Akımı, Ceryan"
+ },
+ {
+  "S.No": 266,
+  "Kelime (EN)": "Draughts",
+  "Okunuş": "Draafts",
+  "Anlam (TR)": "Dama Oyunu"
+ },
+ {
+  "S.No": 267,
+  "Kelime (EN)": "Drawer",
+  "Okunuş": "Drovır",
+  "Anlam (TR)": "Çekmece, Göz"
+ },
+ {
+  "S.No": 268,
+  "Kelime (EN)": "Drawn",
+  "Okunuş": "Droovn",
+  "Anlam (TR)": "Boğulmak"
+ },
+ {
+  "S.No": 269,
+  "Kelime (EN)": "Drug",
+  "Okunuş": "Drag",
+  "Anlam (TR)": "Uyuşturucu Madde, İlaç"
+ },
+ {
+  "S.No": 270,
+  "Kelime (EN)": "Drum",
+  "Okunuş": "Dram",
+  "Anlam (TR)": "Davul, Makara, Varil, Bidon"
+ },
+ {
+  "S.No": 271,
+  "Kelime (EN)": "Duck",
+  "Okunuş": "Dak",
+  "Anlam (TR)": "Ördek, Başını Eğmek"
+ },
+ {
+  "S.No": 272,
+  "Kelime (EN)": "Duckling",
+  "Okunuş": "Dakling",
+  "Anlam (TR)": "Küçük Ördek"
+ },
+ {
+  "S.No": 273,
+  "Kelime (EN)": "Duel",
+  "Okunuş": "Duyıl",
+  "Anlam (TR)": "Düello"
+ },
+ {
+  "S.No": 274,
+  "Kelime (EN)": "Cope",
+  "Okunuş": "Kop",
+  "Anlam (TR)": "Başa Çıkmak, Ayak Uydurmak"
+ },
+ {
+  "S.No": 275,
+  "Kelime (EN)": "Cordon",
+  "Okunuş": "Kordın",
+  "Anlam (TR)": "Polis, Asker Kordonu"
+ },
+ {
+  "S.No": 276,
+  "Kelime (EN)": "Cork",
+  "Okunuş": "Kook",
+  "Anlam (TR)": "Mantar (Cork-Screw: Mantar Açacağı)"
+ },
+ {
+  "S.No": 277,
+  "Kelime (EN)": "Corpse",
+  "Okunuş": "Korps",
+  "Anlam (TR)": "Ceset"
+ },
+ {
+  "S.No": 278,
+  "Kelime (EN)": "Correspondent",
+  "Okunuş": "Korıspondınt",
+  "Anlam (TR)": "Mektuplaşan, Mektuba Cevap Veren, Muhabir"
+ },
+ {
+  "S.No": 279,
+  "Kelime (EN)": "Corridor",
+  "Okunuş": "Koridoor",
+  "Anlam (TR)": "Koridor"
+ },
+ {
+  "S.No": 280,
+  "Kelime (EN)": "Corruption",
+  "Okunuş": "Kırapşın",
+  "Anlam (TR)": "Rüşvetçilik, Yolsuzluk"
+ },
+ {
+  "S.No": 281,
+  "Kelime (EN)": "Cosmetic",
+  "Okunuş": "Kozmetik",
+  "Anlam (TR)": "Kozmetik"
+ },
+ {
+  "S.No": 282,
+  "Kelime (EN)": "Costume",
+  "Okunuş": "Kostiyum",
+  "Anlam (TR)": "Kostüm"
+ },
+ {
+  "S.No": 283,
+  "Kelime (EN)": "Coupon",
+  "Okunuş": "Kuupon",
+  "Anlam (TR)": "Kupon"
+ },
+ {
+  "S.No": 284,
+  "Kelime (EN)": "Cracker",
+  "Okunuş": "Krekır",
+  "Anlam (TR)": "Kraker"
+ },
+ {
+  "S.No": 285,
+  "Kelime (EN)": "Cramp",
+  "Okunuş": "Kremp",
+  "Anlam (TR)": "Kramp"
+ },
+ {
+  "S.No": 286,
+  "Kelime (EN)": "Crane",
+  "Okunuş": "Kreyn",
+  "Anlam (TR)": "Vinç İle Kaldırmak, Vinç"
+ },
+ {
+  "S.No": 287,
+  "Kelime (EN)": "Credit",
+  "Okunuş": "Kredit",
+  "Anlam (TR)": "Kredi"
+ },
+ {
+  "S.No": 288,
+  "Kelime (EN)": "Crisis",
+  "Okunuş": "Kraysız",
+  "Anlam (TR)": "Kriz"
+ },
+ {
+  "S.No": 289,
+  "Kelime (EN)": "Crisp",
+  "Okunuş": "Krisp",
+  "Anlam (TR)": "Cips, Kızarmış Kuru Patates"
+ },
+ {
+  "S.No": 290,
+  "Kelime (EN)": "Crisp",
+  "Okunuş": "Krisp",
+  "Anlam (TR)": "İnce, Kaş"
+ },
+ {
+  "S.No": 291,
+  "Kelime (EN)": "Critical",
+  "Okunuş": "Kritikıl",
+  "Anlam (TR)": "Kritik"
+ },
+ {
+  "S.No": 292,
+  "Kelime (EN)": "Crocodile",
+  "Okunuş": "Krokıdayl",
+  "Anlam (TR)": "Afrika Timsahı"
+ },
+ {
+  "S.No": 293,
+  "Kelime (EN)": "Crossword",
+  "Okunuş": "Krosvörd",
+  "Anlam (TR)": "Çapraz Bulmaca"
+ },
+ {
+  "S.No": 294,
+  "Kelime (EN)": "Crow",
+  "Okunuş": "Kro",
+  "Anlam (TR)": "Karga, Horoz Ötüşü"
+ },
+ {
+  "S.No": 295,
+  "Kelime (EN)": "Crucial",
+  "Okunuş": "Kuruşıl",
+  "Anlam (TR)": "En Önemli An (Karar İçin Vb.)"
+ },
+ {
+  "S.No": 296,
+  "Kelime (EN)": "Crude",
+  "Okunuş": "Crud",
+  "Anlam (TR)": "Petrol (Crude Oil=Ham Petrol)"
+ },
+ {
+  "S.No": 297,
+  "Kelime (EN)": "Curry",
+  "Okunuş": "Köri",
+  "Anlam (TR)": "Hafif Acılı"
+ },
+ {
+  "S.No": 298,
+  "Kelime (EN)": "Cushion",
+  "Okunuş": "Kuşın",
+  "Anlam (TR)": "Yastık"
+ },
+ {
+  "S.No": 299,
+  "Kelime (EN)": "Cylinder",
+  "Okunuş": "Siylındır",
+  "Anlam (TR)": "Silindir"
+ },
+ {
+  "S.No": 300,
+  "Kelime (EN)": "Daisy",
+  "Okunuş": "Deyzi",
+  "Anlam (TR)": "Papatya"
+ },
+ {
+  "S.No": 301,
+  "Kelime (EN)": "Damage",
+  "Okunuş": "Demıç",
+  "Anlam (TR)": "Zarar, Zarar Vermek"
+ },
+ {
+  "S.No": 302,
+  "Kelime (EN)": "Darling",
+  "Okunuş": "Daling",
+  "Anlam (TR)": "Sevgili"
+ },
+ {
+  "S.No": 303,
+  "Kelime (EN)": "Date",
+  "Okunuş": "Deyt",
+  "Anlam (TR)": "Hurma, Randevu"
+ },
+ {
+  "S.No": 304,
+  "Kelime (EN)": "Deadline",
+  "Okunuş": "Dedlayn",
+  "Anlam (TR)": "Mühlet, Son Teslim Tarihi"
+ },
+ {
+  "S.No": 305,
+  "Kelime (EN)": "Deadlock",
+  "Okunuş": "Dedlok",
+  "Anlam (TR)": "Çıkmaz, Açmaz"
+ },
+ {
+  "S.No": 306,
+  "Kelime (EN)": "Deaf",
+  "Okunuş": "Def",
+  "Anlam (TR)": "Sağır"
+ },
+ {
+  "S.No": 307,
+  "Kelime (EN)": "Debatable",
+  "Okunuş": "Dibeytıbıl",
+  "Anlam (TR)": "Tartışabilinir"
+ },
+ {
+  "S.No": 308,
+  "Kelime (EN)": "Debate",
+  "Okunuş": "Dibeyt",
+  "Anlam (TR)": "Tartışma"
+ },
+ {
+  "S.No": 309,
+  "Kelime (EN)": "Debt",
+  "Okunuş": "Det",
+  "Anlam (TR)": "Borç"
+ },
+ {
+  "S.No": 310,
+  "Kelime (EN)": "Decay",
+  "Okunuş": "Dikey",
+  "Anlam (TR)": "Çürümek, Bozulmak"
+ },
+ {
+  "S.No": 311,
+  "Kelime (EN)": "Decent",
+  "Okunuş": "Disınt",
+  "Anlam (TR)": "Doğru, Haklı, İyi"
+ },
+ {
+  "S.No": 312,
+  "Kelime (EN)": "Decline",
+  "Okunuş": "Diklayn",
+  "Anlam (TR)": "Gerilemek, Düşmek"
+ },
+ {
+  "S.No": 313,
+  "Kelime (EN)": "Decrease",
+  "Okunuş": "Dikriis",
+  "Anlam (TR)": "Azalmak"
+ },
+ {
+  "S.No": 314,
+  "Kelime (EN)": "Default",
+  "Okunuş": "Difolt",
+  "Anlam (TR)": "İfa Etmeme, Hazır Bulunmama (Default Payment=Ödememe)"
+ },
+ {
+  "S.No": 315,
+  "Kelime (EN)": "Defer",
+  "Okunuş": "Diför",
+  "Anlam (TR)": "Geciktirme, Erteleme"
+ },
+ {
+  "S.No": 316,
+  "Kelime (EN)": "Deficit",
+  "Okunuş": "Defisit",
+  "Anlam (TR)": "Açık (Budget Deficit=Bütçe Açığı)"
+ },
+ {
+  "S.No": 317,
+  "Kelime (EN)": "Definition",
+  "Okunuş": "Defineyşın",
+  "Anlam (TR)": "Tanımlama"
+ },
+ {
+  "S.No": 318,
+  "Kelime (EN)": "Deliberately",
+  "Okunuş": "Dilibirıtli",
+  "Anlam (TR)": "Kasten"
+ },
+ {
+  "S.No": 319,
+  "Kelime (EN)": "Demoralize",
+  "Okunuş": "Dimorılayz",
+  "Anlam (TR)": "Cesaretini Kırmak, Moral Bozmak"
+ },
+ {
+  "S.No": 320,
+  "Kelime (EN)": "Dependent",
+  "Okunuş": "Dıpendınt",
+  "Anlam (TR)": "Bağımlı (In Dependent:Bağımsız)"
+ },
+ {
+  "S.No": 321,
+  "Kelime (EN)": "Deputation",
+  "Okunuş": "Deputeyşın",
+  "Anlam (TR)": "Vekillik"
+ },
+ {
+  "S.No": 322,
+  "Kelime (EN)": "Deputy",
+  "Okunuş": "Depyuti",
+  "Anlam (TR)": "Vekil"
+ },
+ {
+  "S.No": 323,
+  "Kelime (EN)": "Desperate",
+  "Okunuş": "Despırit",
+  "Anlam (TR)": "Umutsuz, Çok Ciddi"
+ },
+ {
+  "S.No": 324,
+  "Kelime (EN)": "Fame",
+  "Okunuş": "Feym",
+  "Anlam (TR)": "Şöhret, Ün"
+ },
+ {
+  "S.No": 325,
+  "Kelime (EN)": "Fan",
+  "Okunuş": "Fen",
+  "Anlam (TR)": "Hava Hareketi, Taraftar"
+ },
+ {
+  "S.No": 326,
+  "Kelime (EN)": "Fancy",
+  "Okunuş": "Fensi",
+  "Anlam (TR)": "Hayal Kurma, Hoş Zevkli, Fantazi"
+ },
+ {
+  "S.No": 327,
+  "Kelime (EN)": "Feature",
+  "Okunuş": "Fiiçır",
+  "Anlam (TR)": "Özellik"
+ },
+ {
+  "S.No": 328,
+  "Kelime (EN)": "Fed",
+  "Okunuş": "Up",
+  "Anlam (TR)": "Fedap Bıkmak (I'm Fed Up:Bıktım)"
+ },
+ {
+  "S.No": 329,
+  "Kelime (EN)": "Federal",
+  "Okunuş": "Fedırıl",
+  "Anlam (TR)": "Federal, Federe, Grup İçinde Birleşmiş"
+ },
+ {
+  "S.No": 330,
+  "Kelime (EN)": "Ferry",
+  "Okunuş": "Feri",
+  "Anlam (TR)": "Feribot, Araba Vapuru"
+ },
+ {
+  "S.No": 331,
+  "Kelime (EN)": "Fertile",
+  "Okunuş": "Förtaıl",
+  "Anlam (TR)": "Gübre, Üretken"
+ },
+ {
+  "S.No": 332,
+  "Kelime (EN)": "Fertilize",
+  "Okunuş": "Förtılaız",
+  "Anlam (TR)": "Gübreleme, Döllenme (Bees Fertilize The Flowers)"
+ },
+ {
+  "S.No": 333,
+  "Kelime (EN)": "Festival",
+  "Okunuş": "Festıvıl",
+  "Anlam (TR)": "Festival"
+ },
+ {
+  "S.No": 334,
+  "Kelime (EN)": "Fiance",
+  "Okunuş": "Fiansey",
+  "Anlam (TR)": "Nişanlı"
+ },
+ {
+  "S.No": 335,
+  "Kelime (EN)": "Fiction",
+  "Okunuş": "Fikşın",
+  "Anlam (TR)": "Kurgu (Roman)"
+ },
+ {
+  "S.No": 336,
+  "Kelime (EN)": "Fig",
+  "Okunuş": "Fig",
+  "Anlam (TR)": "İncir, Çok Önemsiz Konu"
+ },
+ {
+  "S.No": 337,
+  "Kelime (EN)": "Fire-Brigade",
+  "Okunuş": "Fayı-Brigeyd",
+  "Anlam (TR)": "İtfaiye"
+ },
+ {
+  "S.No": 338,
+  "Kelime (EN)": "Fiscal",
+  "Okunuş": "Fiskıl",
+  "Anlam (TR)": "Devletin, Para, Vergi, Borç İle İlişkili (Fiscal Year)"
+ },
+ {
+  "S.No": 339,
+  "Kelime (EN)": "Fist",
+  "Okunuş": "Fist",
+  "Anlam (TR)": "Yumruk"
+ },
+ {
+  "S.No": 340,
+  "Kelime (EN)": "Flea",
+  "Okunuş": "Flii",
+  "Anlam (TR)": "Pire"
+ },
+ {
+  "S.No": 341,
+  "Kelime (EN)": "Flee",
+  "Okunuş": "Flii",
+  "Anlam (TR)": "Kaçmak"
+ },
+ {
+  "S.No": 342,
+  "Kelime (EN)": "Fleet",
+  "Okunuş": "Fliit",
+  "Anlam (TR)": "Filo (Gemi Vb.)"
+ },
+ {
+  "S.No": 343,
+  "Kelime (EN)": "Flipper",
+  "Okunuş": "Flipır",
+  "Anlam (TR)": "Yüzme Paleti, Yüzgeç"
+ },
+ {
+  "S.No": 344,
+  "Kelime (EN)": "Florist",
+  "Okunuş": "Florıst",
+  "Anlam (TR)": "Çiçekçi, Çiçek Yetiştiren Kimse"
+ },
+ {
+  "S.No": 345,
+  "Kelime (EN)": "Fluent",
+  "Okunuş": "Flüınt",
+  "Anlam (TR)": "Akıcı"
+ },
+ {
+  "S.No": 346,
+  "Kelime (EN)": "Foam",
+  "Okunuş": "Fom",
+  "Anlam (TR)": "Köpük"
+ },
+ {
+  "S.No": 347,
+  "Kelime (EN)": "Foam",
+  "Okunuş": "Rubber",
+  "Anlam (TR)": "Fom Rabır Sünger"
+ },
+ {
+  "S.No": 348,
+  "Kelime (EN)": "Folk",
+  "Okunuş": "Folk",
+  "Anlam (TR)": "Halk"
+ },
+ {
+  "S.No": 349,
+  "Kelime (EN)": "Football",
+  "Okunuş": "Futbool",
+  "Anlam (TR)": "Futbol"
+ },
+ {
+  "S.No": 350,
+  "Kelime (EN)": "Footprint",
+  "Okunuş": "Futprint",
+  "Anlam (TR)": "Ayak İzi"
+ },
+ {
+  "S.No": 351,
+  "Kelime (EN)": "Foreman",
+  "Okunuş": "Formın",
+  "Anlam (TR)": "Ustabaşı, Formen"
+ },
+ {
+  "S.No": 352,
+  "Kelime (EN)": "Forever",
+  "Okunuş": "Fırevır",
+  "Anlam (TR)": "Devamlı Olarak"
+ },
+ {
+  "S.No": 353,
+  "Kelime (EN)": "Forge",
+  "Okunuş": "Forç",
+  "Anlam (TR)": "Sahtesini Yapmak, Demir Metale Şekil Vermek"
+ },
+ {
+  "S.No": 354,
+  "Kelime (EN)": "Forger",
+  "Okunuş": "Forcır",
+  "Anlam (TR)": "Üçkağıtçı, Taklitçi"
+ },
+ {
+  "S.No": 355,
+  "Kelime (EN)": "Formal",
+  "Okunuş": "Formıl",
+  "Anlam (TR)": "Resmi, Ciddi"
+ },
+ {
+  "S.No": 356,
+  "Kelime (EN)": "Forthwith",
+  "Okunuş": "Forthvit",
+  "Anlam (TR)": "Derhal, Hemen"
+ },
+ {
+  "S.No": 357,
+  "Kelime (EN)": "Foul",
+  "Okunuş": "Fol",
+  "Anlam (TR)": "Pis, Kirli"
+ },
+ {
+  "S.No": 358,
+  "Kelime (EN)": "Found",
+  "Okunuş": "Faund",
+  "Anlam (TR)": "İnşa Etmek Veya Başlamak"
+ },
+ {
+  "S.No": 359,
+  "Kelime (EN)": "Fragile",
+  "Okunuş": "Freçayıl",
+  "Anlam (TR)": "Kolay Kırılabilir"
+ },
+ {
+  "S.No": 360,
+  "Kelime (EN)": "Frank",
+  "Okunuş": "Frenk",
+  "Anlam (TR)": "Açık Sözlü, Samimi"
+ },
+ {
+  "S.No": 361,
+  "Kelime (EN)": "Freight",
+  "Okunuş": "Freyt",
+  "Anlam (TR)": "Hamule, Navlun"
+ },
+ {
+  "S.No": 362,
+  "Kelime (EN)": "Fridge",
+  "Okunuş": "Fric",
+  "Anlam (TR)": "Buzdolabı"
+ },
+ {
+  "S.No": 363,
+  "Kelime (EN)": "Frontier",
+  "Okunuş": "Frantier",
+  "Anlam (TR)": "Sınır"
+ },
+ {
+  "S.No": 364,
+  "Kelime (EN)": "Fry",
+  "Okunuş": "Fray",
+  "Anlam (TR)": "Kızartmak"
+ },
+ {
+  "S.No": 365,
+  "Kelime (EN)": "Full",
+  "Okunuş": "Stop",
+  "Anlam (TR)": "Fulstop Nokta"
+ },
+ {
+  "S.No": 366,
+  "Kelime (EN)": "Fundamental",
+  "Okunuş": "Fandımentıl",
+  "Anlam (TR)": "Temel, Önem, Çok Gerekli"
+ },
+ {
+  "S.No": 367,
+  "Kelime (EN)": "Funeral",
+  "Okunuş": "Füunırıl",
+  "Anlam (TR)": "Cenaze"
+ },
+ {
+  "S.No": 368,
+  "Kelime (EN)": "Furthermore",
+  "Okunuş": "Fördırmor",
+  "Anlam (TR)": "Yanında, Ayrıca, Üstelik (=Moreover)"
+ },
+ {
+  "S.No": 369,
+  "Kelime (EN)": "Fuse",
+  "Okunuş": "Füuz",
+  "Anlam (TR)": "Sigorta (Elektrik Vb.)"
+ },
+ {
+  "S.No": 370,
+  "Kelime (EN)": "Fuss",
+  "Okunuş": "Faas",
+  "Anlam (TR)": "Telaş, Telaşlanmak"
+ },
+ {
+  "S.No": 371,
+  "Kelime (EN)": "Gaol",
+  "Okunuş": "Jeil",
+  "Anlam (TR)": "Hapishane"
+ },
+ {
+  "S.No": 372,
+  "Kelime (EN)": "Gay",
+  "Okunuş": "Gey",
+  "Anlam (TR)": "Mutlu, Parlak, Çok Renkli, Homo"
+ },
+ {
+  "S.No": 373,
+  "Kelime (EN)": "Gear",
+  "Okunuş": "Giır",
+  "Anlam (TR)": "Vites"
+ },
+ {
+  "S.No": 374,
+  "Kelime (EN)": "Germ",
+  "Okunuş": "Cörm",
+  "Anlam (TR)": "Mikrop"
+ },
+ {
+  "S.No": 375,
+  "Kelime (EN)": "Ghost",
+  "Okunuş": "Gost",
+  "Anlam (TR)": "Hayalet, Hortlak"
+ },
+ {
+  "S.No": 376,
+  "Kelime (EN)": "Gigolo",
+  "Okunuş": "Jigolo",
+  "Anlam (TR)": "Jigolo"
+ },
+ {
+  "S.No": 377,
+  "Kelime (EN)": "Ginger",
+  "Okunuş": "Cincır",
+  "Anlam (TR)": "Zencefil, Hafif Kahverengi"
+ },
+ {
+  "S.No": 378,
+  "Kelime (EN)": "Globe",
+  "Okunuş": "Glob",
+  "Anlam (TR)": "Küre, Dünya"
+ },
+ {
+  "S.No": 379,
+  "Kelime (EN)": "Glue",
+  "Okunuş": "Glu",
+  "Anlam (TR)": "Yapıştırıcı"
+ },
+ {
+  "S.No": 380,
+  "Kelime (EN)": "Goal",
+  "Okunuş": "Gol",
+  "Anlam (TR)": "Hedef, Gaye, Gol"
+ },
+ {
+  "S.No": 381,
+  "Kelime (EN)": "Gossip",
+  "Okunuş": "Gosip",
+  "Anlam (TR)": "Dedikodu Yapmak, Dedikodu"
+ },
+ {
+  "S.No": 382,
+  "Kelime (EN)": "Grapefruit",
+  "Okunuş": "Greypfruut",
+  "Anlam (TR)": "Greyfurt"
+ },
+ {
+  "S.No": 383,
+  "Kelime (EN)": "Grateful",
+  "Okunuş": "Greytıfıl",
+  "Anlam (TR)": "Minnettar"
+ },
+ {
+  "S.No": 384,
+  "Kelime (EN)": "Gravestone",
+  "Okunuş": "Grıyvıstun",
+  "Anlam (TR)": "Mezartaşı"
+ },
+ {
+  "S.No": 385,
+  "Kelime (EN)": "Graveyard",
+  "Okunuş": "Greyvyard",
+  "Anlam (TR)": "Mezarlık, Mezar"
+ },
+ {
+  "S.No": 386,
+  "Kelime (EN)": "Greengrocer",
+  "Okunuş": "Gıringırosır",
+  "Anlam (TR)": "Manav"
+ },
+ {
+  "S.No": 387,
+  "Kelime (EN)": "Groom",
+  "Okunuş": "Gruum",
+  "Anlam (TR)": "Damat"
+ },
+ {
+  "S.No": 388,
+  "Kelime (EN)": "Grumble",
+  "Okunuş": "Grambıl",
+  "Anlam (TR)": "Sızlanmak, Yakınmak"
+ },
+ {
+  "S.No": 389,
+  "Kelime (EN)": "Guarantee",
+  "Okunuş": "Garentii",
+  "Anlam (TR)": "Garanti"
+ },
+ {
+  "S.No": 390,
+  "Kelime (EN)": "Guided",
+  "Okunuş": "Missile",
+  "Anlam (TR)": "Gaydıd Misayl Güdümlü Roket"
+ },
+ {
+  "S.No": 391,
+  "Kelime (EN)": "Guitar",
+  "Okunuş": "Gitaar",
+  "Anlam (TR)": "Gitar"
+ },
+ {
+  "S.No": 392,
+  "Kelime (EN)": "Gulf",
+  "Okunuş": "Galf",
+  "Anlam (TR)": "Körfez"
+ },
+ {
+  "S.No": 393,
+  "Kelime (EN)": "Guy",
+  "Okunuş": "Gay",
+  "Anlam (TR)": "Adam"
+ },
+ {
+  "S.No": 394,
+  "Kelime (EN)": "Habitat",
+  "Okunuş": "Hebıtıt",
+  "Anlam (TR)": "Doğal Yuva (Hayvan, Bitki Vb. Yaşadığı Yer)"
+ },
+ {
+  "S.No": 395,
+  "Kelime (EN)": "Hairdresser",
+  "Okunuş": "Herdresır",
+  "Anlam (TR)": "Kuvaför, Berber"
+ },
+ {
+  "S.No": 396,
+  "Kelime (EN)": "Hairdryer",
+  "Okunuş": "Herdrayır",
+  "Anlam (TR)": "Saç Kurutma Makinası"
+ },
+ {
+  "S.No": 397,
+  "Kelime (EN)": "Halt",
+  "Okunuş": "Halt",
+  "Anlam (TR)": "Dur"
+ },
+ {
+  "S.No": 398,
+  "Kelime (EN)": "Ham",
+  "Okunuş": "Hem",
+  "Anlam (TR)": "Domuz, Ayağındaki Et"
+ },
+ {
+  "S.No": 399,
+  "Kelime (EN)": "Hand",
+  "Okunuş": "Grenade",
+  "Anlam (TR)": "Hend Grineid El Bombası"
+ },
+ {
+  "S.No": 400,
+  "Kelime (EN)": "Handicap",
+  "Okunuş": "Hendikap",
+  "Anlam (TR)": "Sakat"
+ },
+ {
+  "S.No": 401,
+  "Kelime (EN)": "Hang",
+  "Okunuş": "On",
+  "Anlam (TR)": "Hengon Bekle"
+ },
+ {
+  "S.No": 402,
+  "Kelime (EN)": "Happen",
+  "Okunuş": "Hepın",
+  "Anlam (TR)": "Olmak"
+ },
+ {
+  "S.No": 403,
+  "Kelime (EN)": "Head",
+  "Okunuş": "Quarters",
+  "Anlam (TR)": "Hedkuartırs Merkez, Karargah"
+ },
+ {
+  "S.No": 404,
+  "Kelime (EN)": "Headline",
+  "Okunuş": "Hedlayn",
+  "Anlam (TR)": "Başlık (Gazetede)"
+ },
+ {
+  "S.No": 405,
+  "Kelime (EN)": "Headphone",
+  "Okunuş": "Hedfon",
+  "Anlam (TR)": "Kulaklık"
+ },
+ {
+  "S.No": 406,
+  "Kelime (EN)": "Hectare",
+  "Okunuş": "Hektar",
+  "Anlam (TR)": "Hektar"
+ },
+ {
+  "S.No": 407,
+  "Kelime (EN)": "Heritage",
+  "Okunuş": "Heritıc",
+  "Anlam (TR)": "Miras"
+ },
+ {
+  "S.No": 408,
+  "Kelime (EN)": "Hinge",
+  "Okunuş": "Hinç",
+  "Anlam (TR)": "Menteşe, Dayanak Noktası, Destek, Esas"
+ },
+ {
+  "S.No": 409,
+  "Kelime (EN)": "Hold",
+  "Okunuş": "On",
+  "Anlam (TR)": "Hold On Bekle"
+ },
+ {
+  "S.No": 410,
+  "Kelime (EN)": "Holy",
+  "Okunuş": "Holi",
+  "Anlam (TR)": "Kutsal"
+ },
+ {
+  "S.No": 411,
+  "Kelime (EN)": "Hook",
+  "Okunuş": "Huuk",
+  "Anlam (TR)": "Çengel, Kanca"
+ },
+ {
+  "S.No": 412,
+  "Kelime (EN)": "Horizontal",
+  "Okunuş": "Horizantıl",
+  "Anlam (TR)": "Yatay"
+ },
+ {
+  "S.No": 413,
+  "Kelime (EN)": "Hose",
+  "Okunuş": "Hoz",
+  "Anlam (TR)": "Hortum"
+ },
+ {
+  "S.No": 414,
+  "Kelime (EN)": "Hubbub",
+  "Okunuş": "Habab",
+  "Anlam (TR)": "Gürültü"
+ },
+ {
+  "S.No": 415,
+  "Kelime (EN)": "Hug",
+  "Okunuş": "Hag",
+  "Anlam (TR)": "Sarılmak, Kucaklamak"
+ },
+ {
+  "S.No": 416,
+  "Kelime (EN)": "Huge",
+  "Okunuş": "Hüyç",
+  "Anlam (TR)": "Çok Büyük"
+ },
+ {
+  "S.No": 417,
+  "Kelime (EN)": "Human",
+  "Okunuş": "Huiymın",
+  "Anlam (TR)": "İnsan, Beşeri"
+ },
+ {
+  "S.No": 418,
+  "Kelime (EN)": "Hush",
+  "Okunuş": "Haş",
+  "Anlam (TR)": "Sakinlik, Sessizlik, Sus"
+ },
+ {
+  "S.No": 419,
+  "Kelime (EN)": "Hut",
+  "Okunuş": "Hat",
+  "Anlam (TR)": "Kulübe, Baraka"
+ },
+ {
+  "S.No": 420,
+  "Kelime (EN)": "Idiot",
+  "Okunuş": "İdyıt",
+  "Anlam (TR)": "Aptal"
+ },
+ {
+  "S.No": 421,
+  "Kelime (EN)": "Ignition",
+  "Okunuş": "İgnişın",
+  "Anlam (TR)": "Tutuşma, Ateşleme, Ateş Alma, Ateşleme Tertibatı"
+ },
+ {
+  "S.No": 422,
+  "Kelime (EN)": "Ignore",
+  "Okunuş": "İgnoor",
+  "Anlam (TR)": "Önemsememek"
+ },
+ {
+  "S.No": 423,
+  "Kelime (EN)": "Illustrate",
+  "Okunuş": "İlastreyt",
+  "Anlam (TR)": "Resimle Göstermek"
+ },
+ {
+  "S.No": 424,
+  "Kelime (EN)": "Imagination",
+  "Okunuş": "İmecıneyşın",
+  "Anlam (TR)": "Tasavvur, Hayal"
+ },
+ {
+  "S.No": 425,
+  "Kelime (EN)": "Imagine",
+  "Okunuş": "İmecın",
+  "Anlam (TR)": "Tasavvur Etmek, Hayal Etmek"
+ },
+ {
+  "S.No": 426,
+  "Kelime (EN)": "Imitate",
+  "Okunuş": "İmiteyt",
+  "Anlam (TR)": "Örnek Almak, Taklit Etmek"
+ },
+ {
+  "S.No": 427,
+  "Kelime (EN)": "Imitation",
+  "Okunuş": "İmiteyşın",
+  "Anlam (TR)": "Taklit"
+ },
+ {
+  "S.No": 428,
+  "Kelime (EN)": "Immoral",
+  "Okunuş": "İmorıl",
+  "Anlam (TR)": "Ahlaksız, Edepsiz"
+ },
+ {
+  "S.No": 429,
+  "Kelime (EN)": "Impair",
+  "Okunuş": "İmpeyır",
+  "Anlam (TR)": "Bozmak"
+ },
+ {
+  "S.No": 430,
+  "Kelime (EN)": "Implement",
+  "Okunuş": "Implımınt",
+  "Anlam (TR)": "Yürürlüğe Koymak, Alet"
+ },
+ {
+  "S.No": 431,
+  "Kelime (EN)": "Imply",
+  "Okunuş": "İmplay",
+  "Anlam (TR)": "İma Etme"
+ },
+ {
+  "S.No": 432,
+  "Kelime (EN)": "Impress",
+  "Okunuş": "İmpıres",
+  "Anlam (TR)": "Etkilemek"
+ },
+ {
+  "S.No": 433,
+  "Kelime (EN)": "Impressive",
+  "Okunuş": "İmpıresiv",
+  "Anlam (TR)": "Etkili, Etkileyici"
+ },
+ {
+  "S.No": 434,
+  "Kelime (EN)": "Incentive",
+  "Okunuş": "İnsentiv",
+  "Anlam (TR)": "Teşvik"
+ },
+ {
+  "S.No": 435,
+  "Kelime (EN)": "Incidentally",
+  "Okunuş": "İnsidentli",
+  "Anlam (TR)": "Bunun Yanında (=By The Way)"
+ },
+ {
+  "S.No": 436,
+  "Kelime (EN)": "Indefinite",
+  "Okunuş": "İndefinıt",
+  "Anlam (TR)": "Belirsiz"
+ },
+ {
+  "S.No": 437,
+  "Kelime (EN)": "Indefinitely",
+  "Okunuş": "İndefinitli",
+  "Anlam (TR)": "Sonsuz, Süresiz"
+ },
+ {
+  "S.No": 438,
+  "Kelime (EN)": "Indemnify",
+  "Okunuş": "İndemnifaı",
+  "Anlam (TR)": "Tazminat Ödemek, Söz Vermek, Zararı Karşılamak"
+ },
+ {
+  "S.No": 439,
+  "Kelime (EN)": "Indemnity",
+  "Okunuş": "İndemniti",
+  "Anlam (TR)": "Tazminat"
+ },
+ {
+  "S.No": 440,
+  "Kelime (EN)": "Index",
+  "Okunuş": "İndeks",
+  "Anlam (TR)": "İndex"
+ },
+ {
+  "S.No": 441,
+  "Kelime (EN)": "Individual",
+  "Okunuş": "İndivicul",
+  "Anlam (TR)": "Ayrı, Birey, Fert, Kimse"
+ },
+ {
+  "S.No": 442,
+  "Kelime (EN)": "Indorse",
+  "Okunuş": "İndoos",
+  "Anlam (TR)": "Çeki Ciro Etmek, Onaylamak"
+ },
+ {
+  "S.No": 443,
+  "Kelime (EN)": "Endorsement",
+  "Okunuş": "İndoosmınt",
+  "Anlam (TR)": "Tastik, Onay, Ciro"
+ },
+ {
+  "S.No": 444,
+  "Kelime (EN)": "Inevitable",
+  "Okunuş": "Inevıtıbl",
+  "Anlam (TR)": "Kaçınılmaz, Herhalde Olan"
+ },
+ {
+  "S.No": 445,
+  "Kelime (EN)": "Infinite",
+  "Okunuş": "Infinit",
+  "Anlam (TR)": "Sonsuz"
+ },
+ {
+  "S.No": 446,
+  "Kelime (EN)": "Inflammable",
+  "Okunuş": "İnflemıbıl",
+  "Anlam (TR)": "Ateş Alabilir"
+ },
+ {
+  "S.No": 447,
+  "Kelime (EN)": "Inflate",
+  "Okunuş": "İnfleyt",
+  "Anlam (TR)": "Şişmek"
+ },
+ {
+  "S.No": 448,
+  "Kelime (EN)": "Inflation",
+  "Okunuş": "İnfleyşın",
+  "Anlam (TR)": "Enflasyon"
+ },
+ {
+  "S.No": 449,
+  "Kelime (EN)": "Inflexible",
+  "Okunuş": "İnfleksıbıl",
+  "Anlam (TR)": "Eğilmesi Zor, Bükülmez, İnatçı"
+ },
+ {
+  "S.No": 450,
+  "Kelime (EN)": "Initial",
+  "Okunuş": "İnişıl",
+  "Anlam (TR)": "İlk Harf, Birinci, Baştaki, Paraf"
+ },
+ {
+  "S.No": 451,
+  "Kelime (EN)": "Initiative",
+  "Okunuş": "İnişıtiv",
+  "Anlam (TR)": "İlk Hareket, Başlatma, İnsiyatif (Take The Initiative)"
+ },
+ {
+  "S.No": 452,
+  "Kelime (EN)": "Inject",
+  "Okunuş": "İncekt",
+  "Anlam (TR)": "Şırınga Yapmak"
+ },
+ {
+  "S.No": 453,
+  "Kelime (EN)": "Innocent",
+  "Okunuş": "İnısınt",
+  "Anlam (TR)": "Suçsuz, Masum"
+ },
+ {
+  "S.No": 454,
+  "Kelime (EN)": "Insecure",
+  "Okunuş": "İnsikuır",
+  "Anlam (TR)": "Emniyetsiz"
+ },
+ {
+  "S.No": 455,
+  "Kelime (EN)": "Insolvent",
+  "Okunuş": "İnsolvınt",
+  "Anlam (TR)": "Müflis"
+ },
+ {
+  "S.No": 456,
+  "Kelime (EN)": "Inspire",
+  "Okunuş": "İnspayır",
+  "Anlam (TR)": "Akla, Fikre Getirme, Esinleme, İlham Gelmesi"
+ },
+ {
+  "S.No": 457,
+  "Kelime (EN)": "Instant",
+  "Okunuş": "İnstınt",
+  "Anlam (TR)": "Hızlı, Derhal"
+ },
+ {
+  "S.No": 458,
+  "Kelime (EN)": "Insulate",
+  "Okunuş": "İnsuleyt",
+  "Anlam (TR)": "İzole Etmek"
+ },
+ {
+  "S.No": 459,
+  "Kelime (EN)": "Insult",
+  "Okunuş": "İnsalt",
+  "Anlam (TR)": "Hakaret Etme, Onur Kırma"
+ },
+ {
+  "S.No": 460,
+  "Kelime (EN)": "Intangible",
+  "Okunuş": "İntencıbıl",
+  "Anlam (TR)": "Manevi, Maddi Olmayan (Intangible Asset=Maddi Varlık)"
+ },
+ {
+  "S.No": 461,
+  "Kelime (EN)": "Intense",
+  "Okunuş": "İntens",
+  "Anlam (TR)": "Derin Üzüntü, Güçlü Duygu"
+ },
+ {
+  "S.No": 462,
+  "Kelime (EN)": "Intensive",
+  "Okunuş": "İntensiv",
+  "Anlam (TR)": "Yoğun (Labour Intensive:Emek Yoğun)"
+ },
+ {
+  "S.No": 463,
+  "Kelime (EN)": "Interfere",
+  "Okunuş": "İnterfir",
+  "Anlam (TR)": "Karışma, Müdahele Etme, Parazit Yapma (Tv, Radyo)"
+ },
+ {
+  "S.No": 464,
+  "Kelime (EN)": "Intestines",
+  "Okunuş": "İntestinz",
+  "Anlam (TR)": "Bağırsaklar"
+ },
+ {
+  "S.No": 465,
+  "Kelime (EN)": "Invade",
+  "Okunuş": "İnveyd",
+  "Anlam (TR)": "İstila Etmek"
+ },
+ {
+  "S.No": 466,
+  "Kelime (EN)": "Invoice",
+  "Okunuş": "İnvoys",
+  "Anlam (TR)": "Fatura"
+ },
+ {
+  "S.No": 467,
+  "Kelime (EN)": "Involve",
+  "Okunuş": "İnvolv",
+  "Anlam (TR)": "İşe Dalmak, Karışmak, Gerektirmek, İçermek"
+ },
+ {
+  "S.No": 468,
+  "Kelime (EN)": "Ironically",
+  "Okunuş": "Ayronikli",
+  "Anlam (TR)": "Tam Aksi Olma, İnadına (İnadına Tatilde Yağmur Yağdı.)"
+ },
+ {
+  "S.No": 469,
+  "Kelime (EN)": "Irritate",
+  "Okunuş": "İriteyt",
+  "Anlam (TR)": "Kızdırmak, Sinirlendirmek, Tahriş Etmek (Deri Vb.)"
+ },
+ {
+  "S.No": 470,
+  "Kelime (EN)": "Itch",
+  "Okunuş": "İtçi",
+  "Anlam (TR)": "Kaşındırmak"
+ },
+ {
+  "S.No": 471,
+  "Kelime (EN)": "Item",
+  "Okunuş": "Aytım",
+  "Anlam (TR)": "Birim"
+ },
+ {
+  "S.No": 472,
+  "Kelime (EN)": "Jack",
+  "Okunuş": "Cek",
+  "Anlam (TR)": "Kriko, Vale (Oyun Kağıdında), Torpil Yaptırmak"
+ },
+ {
+  "S.No": 473,
+  "Kelime (EN)": "Jackal",
+  "Okunuş": "Cekıl",
+  "Anlam (TR)": "Çakal"
+ },
+ {
+  "S.No": 474,
+  "Kelime (EN)": "Jacket",
+  "Okunuş": "Cekıt",
+  "Anlam (TR)": "Ceket"
+ },
+ {
+  "S.No": 475,
+  "Kelime (EN)": "Jaguar",
+  "Okunuş": "Ceguar",
+  "Anlam (TR)": "Jaguar"
+ },
+ {
+  "S.No": 476,
+  "Kelime (EN)": "Jar",
+  "Okunuş": "Caar",
+  "Anlam (TR)": "Kavanoz"
+ },
+ {
+  "S.No": 477,
+  "Kelime (EN)": "Jeans",
+  "Okunuş": "Ciinz",
+  "Anlam (TR)": "Jin, Kot Pantolon (Pamuklu)"
+ },
+ {
+  "S.No": 478,
+  "Kelime (EN)": "Jelly",
+  "Okunuş": "Celi",
+  "Anlam (TR)": "Jöle"
+ },
+ {
+  "S.No": 479,
+  "Kelime (EN)": "Jellyfish",
+  "Okunuş": "Celifiş",
+  "Anlam (TR)": "Denizanası, Medüs, Su Medüsü"
+ },
+ {
+  "S.No": 480,
+  "Kelime (EN)": "Jockey",
+  "Okunuş": "Cokey",
+  "Anlam (TR)": "Cokey"
+ },
+ {
+  "S.No": 481,
+  "Kelime (EN)": "Jubilee",
+  "Okunuş": "Cubılii",
+  "Anlam (TR)": "Jübile"
+ },
+ {
+  "S.No": 482,
+  "Kelime (EN)": "Keen",
+  "Okunuş": "Kiin",
+  "Anlam (TR)": "Keskin (Keen On:Hoşlanmak)"
+ },
+ {
+  "S.No": 483,
+  "Kelime (EN)": "Ketchup",
+  "Okunuş": "Ketçıp",
+  "Anlam (TR)": "Ketçap"
+ },
+ {
+  "S.No": 484,
+  "Kelime (EN)": "Kidnap",
+  "Okunuş": "Kıdnep",
+  "Anlam (TR)": "Zorla Kaçırmak (İnsan, Hayvan Vb.)"
+ },
+ {
+  "S.No": 485,
+  "Kelime (EN)": "Kidney",
+  "Okunuş": "Kidniy",
+  "Anlam (TR)": "Böbrek"
+ },
+ {
+  "S.No": 486,
+  "Kelime (EN)": "Kin",
+  "Okunuş": "Kin",
+  "Anlam (TR)": "Aile, Akraba"
+ },
+ {
+  "S.No": 487,
+  "Kelime (EN)": "Knight",
+  "Okunuş": "Nayt",
+  "Anlam (TR)": "Silahşör, Şovalye, Satrançta At"
+ },
+ {
+  "S.No": 488,
+  "Kelime (EN)": "Knob",
+  "Okunuş": "Nob",
+  "Anlam (TR)": "Tokmak, Tutacak"
+ },
+ {
+  "S.No": 489,
+  "Kelime (EN)": "Label",
+  "Okunuş": "Leybl",
+  "Anlam (TR)": "Etiket"
+ },
+ {
+  "S.No": 490,
+  "Kelime (EN)": "Laboratory",
+  "Okunuş": "Lıborıtri",
+  "Anlam (TR)": "Laboratuvar"
+ },
+ {
+  "S.No": 491,
+  "Kelime (EN)": "Ladle",
+  "Okunuş": "Leydıl",
+  "Anlam (TR)": "Kepçe (Yemek)"
+ },
+ {
+  "S.No": 492,
+  "Kelime (EN)": "Lamppost",
+  "Okunuş": "Lembpost",
+  "Anlam (TR)": "Sokak Lambası"
+ },
+ {
+  "S.No": 493,
+  "Kelime (EN)": "Lampshade",
+  "Okunuş": "Lempşeyd",
+  "Anlam (TR)": "Abajur"
+ },
+ {
+  "S.No": 494,
+  "Kelime (EN)": "Lane",
+  "Okunuş": "Leyn",
+  "Anlam (TR)": "Dar Yol, Şerit (Oto Yolda Vb.)"
+ },
+ {
+  "S.No": 495,
+  "Kelime (EN)": "Lash",
+  "Okunuş": "Leş",
+  "Anlam (TR)": "Kamçı, Birşeyi Ani Ve Hızlı Sallamak"
+ },
+ {
+  "S.No": 496,
+  "Kelime (EN)": "Launch",
+  "Okunuş": "Lonç",
+  "Anlam (TR)": "Birşeye Başlamak, Roket Fırlatmak"
+ },
+ {
+  "S.No": 497,
+  "Kelime (EN)": "Laundry-Basket",
+  "Okunuş": "Londıribeskıt",
+  "Anlam (TR)": "Çamaşır Sepeti"
+ },
+ {
+  "S.No": 498,
+  "Kelime (EN)": "League",
+  "Okunuş": "Liıg",
+  "Anlam (TR)": "Birlik, Lig"
+ },
+ {
+  "S.No": 499,
+  "Kelime (EN)": "Leak",
+  "Okunuş": "Liik",
+  "Anlam (TR)": "Akıntı, Sızmak"
+ },
+ {
+  "S.No": 500,
+  "Kelime (EN)": "Lease",
+  "Okunuş": "Liis",
+  "Anlam (TR)": "Belirli Bir Zaman İçin Kiralama"
+ },
+ {
+  "S.No": 501,
+  "Kelime (EN)": "Lecture",
+  "Okunuş": "Lekçır",
+  "Anlam (TR)": "Ders, Konferans Vermek"
+ },
+ {
+  "S.No": 502,
+  "Kelime (EN)": "Length",
+  "Okunuş": "Length",
+  "Anlam (TR)": "Uzunluk"
+ },
+ {
+  "S.No": 503,
+  "Kelime (EN)": "Lettuce",
+  "Okunuş": "Letıs",
+  "Anlam (TR)": "Salata, Kıvırcık"
+ },
+ {
+  "S.No": 504,
+  "Kelime (EN)": "Lever",
+  "Okunuş": "Liivır",
+  "Anlam (TR)": "Kaldıraç, Manivala"
+ },
+ {
+  "S.No": 505,
+  "Kelime (EN)": "Liar",
+  "Okunuş": "Layır",
+  "Anlam (TR)": "Yalancı"
+ },
+ {
+  "S.No": 506,
+  "Kelime (EN)": "Lick",
+  "Okunuş": "Lik",
+  "Anlam (TR)": "Yalamak"
+ },
+ {
+  "S.No": 507,
+  "Kelime (EN)": "Lid",
+  "Okunuş": "Lid",
+  "Anlam (TR)": "Kapak"
+ },
+ {
+  "S.No": 508,
+  "Kelime (EN)": "Lighter",
+  "Okunuş": "Laytır",
+  "Anlam (TR)": "Çakmak"
+ },
+ {
+  "S.No": 509,
+  "Kelime (EN)": "Limit",
+  "Okunuş": "Limit",
+  "Anlam (TR)": "Hat, Sınır, Limit"
+ },
+ {
+  "S.No": 510,
+  "Kelime (EN)": "Liquidate",
+  "Okunuş": "Likvideyt",
+  "Anlam (TR)": "Tasfiye Etmek, Öldürme, Kurtulmak, Başından Atmak"
+ },
+ {
+  "S.No": 511,
+  "Kelime (EN)": "Literature",
+  "Okunuş": "Litricır",
+  "Anlam (TR)": "Edebiyat"
+ },
+ {
+  "S.No": 512,
+  "Kelime (EN)": "Litter",
+  "Okunuş": "Litır",
+  "Anlam (TR)": "Çöp, Dağınıklık"
+ },
+ {
+  "S.No": 513,
+  "Kelime (EN)": "Liver",
+  "Okunuş": "Livır",
+  "Anlam (TR)": "Karaciğer"
+ },
+ {
+  "S.No": 514,
+  "Kelime (EN)": "Loaf",
+  "Okunuş": "Lof",
+  "Anlam (TR)": "Bütün Ekmek, Vakti Boşa Geçirmek"
+ },
+ {
+  "S.No": 515,
+  "Kelime (EN)": "Loan",
+  "Okunuş": "Lon",
+  "Anlam (TR)": "Ödünç Vermek, Borç Vermek, Borç"
+ },
+ {
+  "S.No": 516,
+  "Kelime (EN)": "Lobster",
+  "Okunuş": "Lobstır",
+  "Anlam (TR)": "İstakoz"
+ },
+ {
+  "S.No": 517,
+  "Kelime (EN)": "Locate",
+  "Okunuş": "Lokeyt",
+  "Anlam (TR)": "Kurmak, Yerleştirmek"
+ },
+ {
+  "S.No": 518,
+  "Kelime (EN)": "Lonely",
+  "Okunuş": "Lanliy",
+  "Anlam (TR)": "Yalnız, Kimsesiz"
+ },
+ {
+  "S.No": 519,
+  "Kelime (EN)": "Lorry",
+  "Okunuş": "Lori",
+  "Anlam (TR)": "Kamyon"
+ },
+ {
+  "S.No": 520,
+  "Kelime (EN)": "Loyal",
+  "Okunuş": "Loyıl",
+  "Anlam (TR)": "Sadık"
+ },
+ {
+  "S.No": 521,
+  "Kelime (EN)": "Loyalty",
+  "Okunuş": "Loyıltiy",
+  "Anlam (TR)": "Sadakat, Bağlılık"
+ },
+ {
+  "S.No": 522,
+  "Kelime (EN)": "Magazine",
+  "Okunuş": "Magızin",
+  "Anlam (TR)": "Silah Deposu, Magazin, Şarjür (Silahın)"
+ },
+ {
+  "S.No": 523,
+  "Kelime (EN)": "Magnet",
+  "Okunuş": "Magnit",
+  "Anlam (TR)": "Mıknatıs"
+ },
+ {
+  "S.No": 524,
+  "Kelime (EN)": "Magnificent",
+  "Okunuş": "Megnıfısınt",
+  "Anlam (TR)": "Azamet, İhtişam"
+ },
+ {
+  "S.No": 525,
+  "Kelime (EN)": "Magnifying-Glass",
+  "Okunuş": "Megnıfaing-Glass",
+  "Anlam (TR)": "Büyüteç"
+ },
+ {
+  "S.No": 526,
+  "Kelime (EN)": "Maid",
+  "Okunuş": "Meyd",
+  "Anlam (TR)": "Kadın Hizmetçi"
+ },
+ {
+  "S.No": 527,
+  "Kelime (EN)": "Maintain",
+  "Okunuş": "Meynteyn",
+  "Anlam (TR)": "Bakım Onarım, Eski Halinde Koruma, Destekleme"
+ },
+ {
+  "S.No": 528,
+  "Kelime (EN)": "Major",
+  "Okunuş": "Mecır",
+  "Anlam (TR)": "Büyük, Önemli, Binbaşı (Orduda)"
+ },
+ {
+  "S.No": 529,
+  "Kelime (EN)": "Majority",
+  "Okunuş": "Mıcorıti",
+  "Anlam (TR)": "Çoğunluk"
+ },
+ {
+  "S.No": 530,
+  "Kelime (EN)": "Maniac",
+  "Okunuş": "Meniyak",
+  "Anlam (TR)": "Manyak"
+ },
+ {
+  "S.No": 531,
+  "Kelime (EN)": "Manual",
+  "Okunuş": "Menyul",
+  "Anlam (TR)": "El İle Yapılan"
+ },
+ {
+  "S.No": 532,
+  "Kelime (EN)": "Manufacture",
+  "Okunuş": "Menufekçır",
+  "Anlam (TR)": "Üretmek (Fab. Vb)"
+ },
+ {
+  "S.No": 533,
+  "Kelime (EN)": "Margin",
+  "Okunuş": "Maacın",
+  "Anlam (TR)": "Marj, Katkı"
+ },
+ {
+  "S.No": 534,
+  "Kelime (EN)": "Marmalade",
+  "Okunuş": "Maamıleyd",
+  "Anlam (TR)": "Marmelat"
+ },
+ {
+  "S.No": 535,
+  "Kelime (EN)": "Massacre",
+  "Okunuş": "Mesıkır",
+  "Anlam (TR)": "Katliam, Katliam Yapmak"
+ },
+ {
+  "S.No": 536,
+  "Kelime (EN)": "Massive",
+  "Okunuş": "Mesiv",
+  "Anlam (TR)": "Çok Büyük Ve Ağır"
+ },
+ {
+  "S.No": 537,
+  "Kelime (EN)": "Mat",
+  "Okunuş": "Met",
+  "Anlam (TR)": "Hasır, Paspas"
+ },
+ {
+  "S.No": 538,
+  "Kelime (EN)": "Mate",
+  "Okunuş": "Meyt",
+  "Anlam (TR)": "Arkadaş"
+ },
+ {
+  "S.No": 539,
+  "Kelime (EN)": "Mathematics",
+  "Okunuş": "Methemetiks",
+  "Anlam (TR)": "Matematik"
+ },
+ {
+  "S.No": 540,
+  "Kelime (EN)": "Mattress",
+  "Okunuş": "Metrıs",
+  "Anlam (TR)": "Yatak, Sedir"
+ },
+ {
+  "S.No": 541,
+  "Kelime (EN)": "Mature",
+  "Okunuş": "Meçur",
+  "Anlam (TR)": "Olgun, Ergin (Hayvan, Meyve, İnsan), Vadesi Gelen (Ödeme)"
+ },
+ {
+  "S.No": 542,
+  "Kelime (EN)": "Maturity",
+  "Okunuş": "Meçuriti",
+  "Anlam (TR)": "Olgunluk Zamanı, Vade Zamanı"
+ },
+ {
+  "S.No": 543,
+  "Kelime (EN)": "Maximum",
+  "Okunuş": "Mexsimum",
+  "Anlam (TR)": "Maksimum, Azami"
+ },
+ {
+  "S.No": 544,
+  "Kelime (EN)": "Meadow",
+  "Okunuş": "Medo",
+  "Anlam (TR)": "Çayır, Mera"
+ },
+ {
+  "S.No": 545,
+  "Kelime (EN)": "Mechanic",
+  "Okunuş": "Mikenik",
+  "Anlam (TR)": "Makinist, Makina Ustası, El Sanatlarına Ait, Mekanik"
+ },
+ {
+  "S.No": 546,
+  "Kelime (EN)": "Medical",
+  "Okunuş": "Medıkıl",
+  "Anlam (TR)": "Tıbbi"
+ },
+ {
+  "S.No": 547,
+  "Kelime (EN)": "Merely",
+  "Okunuş": "Miıli",
+  "Anlam (TR)": "Sadece, Ancak"
+ },
+ {
+  "S.No": 548,
+  "Kelime (EN)": "Merge",
+  "Okunuş": "Mörc",
+  "Anlam (TR)": "Birleşerek Kaybolma, Konsolidasyon (Şirket, Devlet)"
+ },
+ {
+  "S.No": 549,
+  "Kelime (EN)": "Merit",
+  "Okunuş": "Merit",
+  "Anlam (TR)": "Haketmek, Değmek"
+ },
+ {
+  "S.No": 550,
+  "Kelime (EN)": "Might",
+  "Okunuş": "Mayt",
+  "Anlam (TR)": "Kuvvet, Kudret, Belki (Might Be:Az İhtimalli.)"
+ },
+ {
+  "S.No": 551,
+  "Kelime (EN)": "Mike",
+  "Okunuş": "Mayk",
+  "Anlam (TR)": "Mikrofon"
+ },
+ {
+  "S.No": 552,
+  "Kelime (EN)": "Mild",
+  "Okunuş": "Mayld",
+  "Anlam (TR)": "Hafif, Yumuşak (Hali), Ilık"
+ },
+ {
+  "S.No": 553,
+  "Kelime (EN)": "Millet",
+  "Okunuş": "Milıt",
+  "Anlam (TR)": "Darı"
+ },
+ {
+  "S.No": 554,
+  "Kelime (EN)": "Millionaire",
+  "Okunuş": "Milyıner",
+  "Anlam (TR)": "Milyoner"
+ },
+ {
+  "S.No": 555,
+  "Kelime (EN)": "Mince",
+  "Okunuş": "Mins",
+  "Anlam (TR)": "Kıyma (Et Vb.), Kıymak"
+ },
+ {
+  "S.No": 556,
+  "Kelime (EN)": "Miracle",
+  "Okunuş": "Mirıkıl",
+  "Anlam (TR)": "Mucize"
+ },
+ {
+  "S.No": 557,
+  "Kelime (EN)": "Miser",
+  "Okunuş": "Mayzır",
+  "Anlam (TR)": "Hasis, Cimri"
+ },
+ {
+  "S.No": 558,
+  "Kelime (EN)": "Miserable",
+  "Okunuş": "Mizrıbıl",
+  "Anlam (TR)": "Sefil"
+ },
+ {
+  "S.No": 559,
+  "Kelime (EN)": "Misery",
+  "Okunuş": "Mısiri",
+  "Anlam (TR)": "Sefalet"
+ },
+ {
+  "S.No": 560,
+  "Kelime (EN)": "Mislay",
+  "Okunuş": "Misley",
+  "Anlam (TR)": "Nereye Koyduğunu Unutmak"
+ },
+ {
+  "S.No": 561,
+  "Kelime (EN)": "Mobile",
+  "Okunuş": "Mobayl",
+  "Anlam (TR)": "Oynak, Hareketli"
+ },
+ {
+  "S.No": 562,
+  "Kelime (EN)": "Moisture",
+  "Okunuş": "Moisçır",
+  "Anlam (TR)": "Nem"
+ },
+ {
+  "S.No": 563,
+  "Kelime (EN)": "Mole",
+  "Okunuş": "Mol",
+  "Anlam (TR)": "Köstebek, Vücuttaki Ben"
+ },
+ {
+  "S.No": 564,
+  "Kelime (EN)": "Monument",
+  "Okunuş": "Monımınt",
+  "Anlam (TR)": "Anıt, Abide"
+ },
+ {
+  "S.No": 565,
+  "Kelime (EN)": "Mood",
+  "Okunuş": "Muud",
+  "Anlam (TR)": "Mizaç, Ruh Hali"
+ },
+ {
+  "S.No": 566,
+  "Kelime (EN)": "Moral",
+  "Okunuş": "Morıl",
+  "Anlam (TR)": "Ahlak"
+ },
+ {
+  "S.No": 567,
+  "Kelime (EN)": "Morale",
+  "Okunuş": "Mıraal",
+  "Anlam (TR)": "Moral"
+ },
+ {
+  "S.No": 568,
+  "Kelime (EN)": "Mortgage",
+  "Okunuş": "Morgeyç",
+  "Anlam (TR)": "İpotek"
+ },
+ {
+  "S.No": 569,
+  "Kelime (EN)": "Mosquito",
+  "Okunuş": "Mıskiito",
+  "Anlam (TR)": "Sivrisinek"
+ },
+ {
+  "S.No": 570,
+  "Kelime (EN)": "Moss",
+  "Okunuş": "Mos",
+  "Anlam (TR)": "Yosun (Nemli Yerlerde Oluşan)"
+ },
+ {
+  "S.No": 571,
+  "Kelime (EN)": "Motion",
+  "Okunuş": "Moşın",
+  "Anlam (TR)": "Hareket, Önerme"
+ },
+ {
+  "S.No": 572,
+  "Kelime (EN)": "Motive",
+  "Okunuş": "Motiv",
+  "Anlam (TR)": "Motivlenmek, Güdü"
+ },
+ {
+  "S.No": 573,
+  "Kelime (EN)": "Mud-Guard",
+  "Okunuş": "Madgard",
+  "Anlam (TR)": "Çamurluk"
+ },
+ {
+  "S.No": 574,
+  "Kelime (EN)": "Multiply",
+  "Okunuş": "Maltıpılay",
+  "Anlam (TR)": "Çarpmak, Çoğalmak"
+ },
+ {
+  "S.No": 575,
+  "Kelime (EN)": "Murmur",
+  "Okunuş": "Mörmır",
+  "Anlam (TR)": "Mırıldanmak, Uğultu"
+ },
+ {
+  "S.No": 576,
+  "Kelime (EN)": "Muscle",
+  "Okunuş": "Masıl",
+  "Anlam (TR)": "Pazu, Kas"
+ },
+ {
+  "S.No": 577,
+  "Kelime (EN)": "Museum",
+  "Okunuş": "Müuzım",
+  "Anlam (TR)": "Müze"
+ },
+ {
+  "S.No": 578,
+  "Kelime (EN)": "Mushroom",
+  "Okunuş": "Maşrum",
+  "Anlam (TR)": "Mantar"
+ },
+ {
+  "S.No": 579,
+  "Kelime (EN)": "Muslim",
+  "Okunuş": "Mazlım",
+  "Anlam (TR)": "Müslüman"
+ },
+ {
+  "S.No": 580,
+  "Kelime (EN)": "Mustard",
+  "Okunuş": "Mastırd",
+  "Anlam (TR)": "Hardal"
+ },
+ {
+  "S.No": 581,
+  "Kelime (EN)": "Mute",
+  "Okunuş": "Müut",
+  "Anlam (TR)": "Sesiz, Dilsiz"
+ },
+ {
+  "S.No": 582,
+  "Kelime (EN)": "Mutter",
+  "Okunuş": "Matır",
+  "Anlam (TR)": "Mırıldanmak, Kısık Sesle Söylenmek"
+ },
+ {
+  "S.No": 583,
+  "Kelime (EN)": "Mutual",
+  "Okunuş": "Müuçul",
+  "Anlam (TR)": "Müşterek, İki Taraflı (Mutual Friend=Ortak Arkadaş)"
+ },
+ {
+  "S.No": 584,
+  "Kelime (EN)": "Napkin",
+  "Okunuş": "Nepkin",
+  "Anlam (TR)": "Peçete"
+ },
+ {
+  "S.No": 585,
+  "Kelime (EN)": "Narrate",
+  "Okunuş": "Nıreyt",
+  "Anlam (TR)": "Anlatmak, Söylemek"
+ },
+ {
+  "S.No": 586,
+  "Kelime (EN)": "Nasty",
+  "Okunuş": "Nasti",
+  "Anlam (TR)": "Pis, Kötü Kokulu, Hoş Olmayan"
+ },
+ {
+  "S.No": 587,
+  "Kelime (EN)": "Naughty",
+  "Okunuş": "Noti",
+  "Anlam (TR)": "Yaramaz (Naughty Child = Yaramaz Çocuk)"
+ },
+ {
+  "S.No": 588,
+  "Kelime (EN)": "Needless",
+  "Okunuş": "Nidless",
+  "Anlam (TR)": "Lüzumsuz"
+ },
+ {
+  "S.No": 589,
+  "Kelime (EN)": "Negotiate",
+  "Okunuş": "Nigoşıeyt",
+  "Anlam (TR)": "Görüşmek, Müzakere Etmek"
+ },
+ {
+  "S.No": 590,
+  "Kelime (EN)": "Network",
+  "Okunuş": "Netwörk",
+  "Anlam (TR)": "Şebeke, Çalışma Ağı"
+ },
+ {
+  "S.No": 591,
+  "Kelime (EN)": "Nickname",
+  "Okunuş": "Nikneym",
+  "Anlam (TR)": "Takılmış Ad, Lakap"
+ },
+ {
+  "S.No": 592,
+  "Kelime (EN)": "Nightmare",
+  "Okunuş": "Naytmeyr",
+  "Anlam (TR)": "Kabus"
+ },
+ {
+  "S.No": 593,
+  "Kelime (EN)": "Nominate",
+  "Okunuş": "Nomineyd",
+  "Anlam (TR)": "Aday Göstermek (Başkan V.B), Atamak, Görevlendirme"
+ },
+ {
+  "S.No": 594,
+  "Kelime (EN)": "Nonsense",
+  "Okunuş": "Nonsıs",
+  "Anlam (TR)": "Saçma"
+ },
+ {
+  "S.No": 595,
+  "Kelime (EN)": "Notorious",
+  "Okunuş": "Nutoriyus",
+  "Anlam (TR)": "Kötü Ünlü, Kötü Ün"
+ },
+ {
+  "S.No": 596,
+  "Kelime (EN)": "Novel",
+  "Okunuş": "Novıl",
+  "Anlam (TR)": "Roman"
+ },
+ {
+  "S.No": 597,
+  "Kelime (EN)": "Nude",
+  "Okunuş": "Nüud",
+  "Anlam (TR)": "Çıplak"
+ },
+ {
+  "S.No": 598,
+  "Kelime (EN)": "Nylon",
+  "Okunuş": "Naylon",
+  "Anlam (TR)": "Naylon"
+ },
+ {
+  "S.No": 599,
+  "Kelime (EN)": "Oar",
+  "Okunuş": "Or",
+  "Anlam (TR)": "Kürek"
+ },
+ {
+  "S.No": 600,
+  "Kelime (EN)": "Oasis",
+  "Okunuş": "Oesis",
+  "Anlam (TR)": "Vaha"
+ },
+ {
+  "S.No": 601,
+  "Kelime (EN)": "Oblige",
+  "Okunuş": "Iblayc",
+  "Anlam (TR)": "Zorunlu Kılmak, Minettar Kılmak, Yapmak, Sağlamak"
+ },
+ {
+  "S.No": 602,
+  "Kelime (EN)": "Occur",
+  "Okunuş": "Ikör",
+  "Anlam (TR)": "Olmak"
+ },
+ {
+  "S.No": 603,
+  "Kelime (EN)": "Odd",
+  "Okunuş": "Od",
+  "Anlam (TR)": "Tuhaf, Acaip"
+ },
+ {
+  "S.No": 604,
+  "Kelime (EN)": "Okay",
+  "Okunuş": "(Ok)",
+  "Anlam (TR)": "Okey Peki, Tamam"
+ },
+ {
+  "S.No": 605,
+  "Kelime (EN)": "Old-Fashioned",
+  "Okunuş": "Old",
+  "Anlam (TR)": "Feyşınd Eski Moda"
+ },
+ {
+  "S.No": 606,
+  "Kelime (EN)": "Omelette",
+  "Okunuş": "Omlıt",
+  "Anlam (TR)": "Omlet"
+ },
+ {
+  "S.No": 607,
+  "Kelime (EN)": "Omit",
+  "Okunuş": "Imit",
+  "Anlam (TR)": "Atlamak, Hariç Bırakmak"
+ },
+ {
+  "S.No": 608,
+  "Kelime (EN)": "Onion",
+  "Okunuş": "Anyın",
+  "Anlam (TR)": "Soğan"
+ },
+ {
+  "S.No": 609,
+  "Kelime (EN)": "Option",
+  "Okunuş": "Opşın",
+  "Anlam (TR)": "Seçme, Seçenek, Opsiyon"
+ },
+ {
+  "S.No": 610,
+  "Kelime (EN)": "Oral",
+  "Okunuş": "Orıl",
+  "Anlam (TR)": "Sözlü"
+ },
+ {
+  "S.No": 611,
+  "Kelime (EN)": "Orbit",
+  "Okunuş": "Orbit",
+  "Anlam (TR)": "Yörünge"
+ },
+ {
+  "S.No": 612,
+  "Kelime (EN)": "Orchard",
+  "Okunuş": "Orçıd",
+  "Anlam (TR)": "Bostan"
+ },
+ {
+  "S.No": 613,
+  "Kelime (EN)": "Original",
+  "Okunuş": "Arıcınıl",
+  "Anlam (TR)": "Orjinal, İlk, Yeni"
+ },
+ {
+  "S.No": 614,
+  "Kelime (EN)": "Oval",
+  "Okunuş": "Ovıl",
+  "Anlam (TR)": "Oval"
+ },
+ {
+  "S.No": 615,
+  "Kelime (EN)": "Overdo",
+  "Okunuş": "Ovırdu",
+  "Anlam (TR)": "Fazla Pişirmek, Fazla Yapmak"
+ },
+ {
+  "S.No": 616,
+  "Kelime (EN)": "Overdue",
+  "Okunuş": "Overduu",
+  "Anlam (TR)": "Vadesi Geçmiş"
+ },
+ {
+  "S.No": 617,
+  "Kelime (EN)": "Overtake",
+  "Okunuş": "Ovırteyk",
+  "Anlam (TR)": "Sollamak"
+ },
+ {
+  "S.No": 618,
+  "Kelime (EN)": "Overtime",
+  "Okunuş": "Ovırtaym",
+  "Anlam (TR)": "Fazla Mesai, Fazla Çalışmak"
+ },
+ {
+  "S.No": 619,
+  "Kelime (EN)": "Overwork",
+  "Okunuş": "Ovırvörk",
+  "Anlam (TR)": "Fazla Çalışmak, Aşırı Çalışmak"
+ },
+ {
+  "S.No": 620,
+  "Kelime (EN)": "Owl",
+  "Okunuş": "Aul",
+  "Anlam (TR)": "Baykuş"
+ },
+ {
+  "S.No": 621,
+  "Kelime (EN)": "Oxygen",
+  "Okunuş": "Oksıcın",
+  "Anlam (TR)": "Oksijen"
+ },
+ {
+  "S.No": 622,
+  "Kelime (EN)": "Oyster",
+  "Okunuş": "Oistır",
+  "Anlam (TR)": "İstiridye"
+ },
+ {
+  "S.No": 623,
+  "Kelime (EN)": "Packed",
+  "Okunuş": "Pekt",
+  "Anlam (TR)": "Kalabalık, Bir Sürü İnsan"
+ },
+ {
+  "S.No": 624,
+  "Kelime (EN)": "Referendum",
+  "Okunuş": "Refırendum",
+  "Anlam (TR)": "Referandum, Halk Oylaması"
+ },
+ {
+  "S.No": 625,
+  "Kelime (EN)": "Refill",
+  "Okunuş": "Rifıl",
+  "Anlam (TR)": "Doldurmak"
+ },
+ {
+  "S.No": 626,
+  "Kelime (EN)": "Refreshments",
+  "Okunuş": "Rıfreşmınts",
+  "Anlam (TR)": "Sandoviç, Tost, İçecek (Gar, İstasyon Gibi Yerlerde)"
+ },
+ {
+  "S.No": 627,
+  "Kelime (EN)": "Refrigerator",
+  "Okunuş": "Refrıçiretır",
+  "Anlam (TR)": "Buzdolabı"
+ },
+ {
+  "S.No": 628,
+  "Kelime (EN)": "Region",
+  "Okunuş": "Ricın",
+  "Anlam (TR)": "Bölge"
+ },
+ {
+  "S.No": 629,
+  "Kelime (EN)": "Register",
+  "Okunuş": "Recıstır",
+  "Anlam (TR)": "Kütük, Sicil, Kayıt, Register Post=Taahütlü Mektup"
+ },
+ {
+  "S.No": 630,
+  "Kelime (EN)": "Regulation",
+  "Okunuş": "Reguleyşın",
+  "Anlam (TR)": "Yönetmelik, Yasa"
+ },
+ {
+  "S.No": 631,
+  "Kelime (EN)": "Relate",
+  "Okunuş": "Releyt",
+  "Anlam (TR)": "Anlatmak, Nakletmek (Formal Tell)"
+ },
+ {
+  "S.No": 632,
+  "Kelime (EN)": "Relevant",
+  "Okunuş": "Relıvınt",
+  "Anlam (TR)": "Bağıntılı, Konuyla İlişkili"
+ },
+ {
+  "S.No": 633,
+  "Kelime (EN)": "Reliable",
+  "Okunuş": "Rilaybıl",
+  "Anlam (TR)": "Güvenilir"
+ },
+ {
+  "S.No": 634,
+  "Kelime (EN)": "Reluctant",
+  "Okunuş": "Rilanktınt",
+  "Anlam (TR)": "İsteksiz"
+ },
+ {
+  "S.No": 635,
+  "Kelime (EN)": "Remedy",
+  "Okunuş": "Remidi",
+  "Anlam (TR)": "Çare"
+ },
+ {
+  "S.No": 636,
+  "Kelime (EN)": "Remit",
+  "Okunuş": "Rimit",
+  "Anlam (TR)": "Affetmek, Bağışlamak, Postayla Para Yollama-Havale"
+ },
+ {
+  "S.No": 637,
+  "Kelime (EN)": "Remittance",
+  "Okunuş": "Rimitıns",
+  "Anlam (TR)": "Havele (Para)"
+ },
+ {
+  "S.No": 638,
+  "Kelime (EN)": "Reputation",
+  "Okunuş": "Reputeyşın",
+  "Anlam (TR)": "İtibar, Ün"
+ },
+ {
+  "S.No": 639,
+  "Kelime (EN)": "Research",
+  "Okunuş": "Risörç",
+  "Anlam (TR)": "Araştırma"
+ },
+ {
+  "S.No": 640,
+  "Kelime (EN)": "Resent",
+  "Okunuş": "Rizent",
+  "Anlam (TR)": "Hoşlanmamak, Kızmak"
+ },
+ {
+  "S.No": 641,
+  "Kelime (EN)": "Reside",
+  "Okunuş": "Rizaıd",
+  "Anlam (TR)": "Oturmak, İkamet Etmek"
+ },
+ {
+  "S.No": 642,
+  "Kelime (EN)": "Resident",
+  "Okunuş": "Rezıdıns",
+  "Anlam (TR)": "Bölgede Yaşayan, Oturan"
+ },
+ {
+  "S.No": 643,
+  "Kelime (EN)": "Respond",
+  "Okunuş": "Rispond",
+  "Anlam (TR)": "Cevap Vermek"
+ },
+ {
+  "S.No": 644,
+  "Kelime (EN)": "Restore",
+  "Okunuş": "Ristor",
+  "Anlam (TR)": "Geri Verme, Yeniden Zaman Vb. Kullanıma Açma"
+ },
+ {
+  "S.No": 645,
+  "Kelime (EN)": "Restrict",
+  "Okunuş": "Rıstrikt",
+  "Anlam (TR)": "Sınırlamak"
+ },
+ {
+  "S.No": 646,
+  "Kelime (EN)": "Resume",
+  "Okunuş": "Rızuum",
+  "Anlam (TR)": "Yeniden Başlamak"
+ },
+ {
+  "S.No": 647,
+  "Kelime (EN)": "Retail",
+  "Okunuş": "Riteil",
+  "Anlam (TR)": "Parekende, Parekende Satış"
+ },
+ {
+  "S.No": 648,
+  "Kelime (EN)": "Retaliation",
+  "Okunuş": "Ritalieyşın",
+  "Anlam (TR)": "İntikam, Tepki, Misilleme"
+ },
+ {
+  "S.No": 649,
+  "Kelime (EN)": "Revenue",
+  "Okunuş": "Revenüü",
+  "Anlam (TR)": "Gelir"
+ },
+ {
+  "S.No": 650,
+  "Kelime (EN)": "Reverse",
+  "Okunuş": "Rivörs",
+  "Anlam (TR)": "Ters, Arka (Reverse Gear = Geri Vites)"
+ },
+ {
+  "S.No": 651,
+  "Kelime (EN)": "Revise",
+  "Okunuş": "Rıvayz",
+  "Anlam (TR)": "Tekrar Gözden Geçirip Düzeltmek"
+ },
+ {
+  "S.No": 652,
+  "Kelime (EN)": "Revolution",
+  "Okunuş": "Revolışın",
+  "Anlam (TR)": "Devrim"
+ },
+ {
+  "S.No": 653,
+  "Kelime (EN)": "Rid",
+  "Okunuş": "Rid",
+  "Anlam (TR)": "Atmak, Fırlatmak (To)"
+ },
+ {
+  "S.No": 654,
+  "Kelime (EN)": "Rifle",
+  "Okunuş": "Rayfıl",
+  "Anlam (TR)": "Tüfek"
+ },
+ {
+  "S.No": 655,
+  "Kelime (EN)": "Rocket",
+  "Okunuş": "Rokıt",
+  "Anlam (TR)": "Roket"
+ },
+ {
+  "S.No": 656,
+  "Kelime (EN)": "Roundabout",
+  "Okunuş": "Raundıbaut",
+  "Anlam (TR)": "Dolambaçlı, Dolaylı, Ada-Trafikte, Yaklaşık Olarak"
+ },
+ {
+  "S.No": 657,
+  "Kelime (EN)": "Route",
+  "Okunuş": "Ruut",
+  "Anlam (TR)": "Rota"
+ },
+ {
+  "S.No": 658,
+  "Kelime (EN)": "Rubber",
+  "Okunuş": "Rabır",
+  "Anlam (TR)": "Lastik, Kauçuk, Silgi"
+ },
+ {
+  "S.No": 659,
+  "Kelime (EN)": "Rug",
+  "Okunuş": "Rag",
+  "Anlam (TR)": "Küçük Halı, Kilim"
+ },
+ {
+  "S.No": 660,
+  "Kelime (EN)": "Ruin",
+  "Okunuş": "Ruin",
+  "Anlam (TR)": "Harabe, Yıkım, Mahvetme"
+ },
+ {
+  "S.No": 661,
+  "Kelime (EN)": "Rust",
+  "Okunuş": "Rast",
+  "Anlam (TR)": "Pas"
+ },
+ {
+  "S.No": 662,
+  "Kelime (EN)": "Sacrifice",
+  "Okunuş": "Sekrıfays",
+  "Anlam (TR)": "Kurban, Fedakarlık"
+ },
+ {
+  "S.No": 663,
+  "Kelime (EN)": "Safari",
+  "Okunuş": "Sifaari",
+  "Anlam (TR)": "Safari, Hayvan Avlama Yolculuğu"
+ },
+ {
+  "S.No": 664,
+  "Kelime (EN)": "Safety-Belt",
+  "Okunuş": "Seyftibelt",
+  "Anlam (TR)": "Emniyet Kemeri"
+ },
+ {
+  "S.No": 665,
+  "Kelime (EN)": "Safety-Pin",
+  "Okunuş": "Seyftipin",
+  "Anlam (TR)": "Çengelli İğne"
+ },
+ {
+  "S.No": 666,
+  "Kelime (EN)": "Salmon",
+  "Okunuş": "Semın",
+  "Anlam (TR)": "Som Balığı, Sarımsı, Pembe Renk"
+ },
+ {
+  "S.No": 667,
+  "Kelime (EN)": "Saloon",
+  "Okunuş": "Sıluun",
+  "Anlam (TR)": "Saloon Car=Normal Araba, Salon, Gemi Salonu"
+ },
+ {
+  "S.No": 668,
+  "Kelime (EN)": "Salute",
+  "Okunuş": "Selüut",
+  "Anlam (TR)": "Selam Vermek (Askeri)"
+ },
+ {
+  "S.No": 669,
+  "Kelime (EN)": "Sample",
+  "Okunuş": "Sempıl",
+  "Anlam (TR)": "Örnek, Numune"
+ },
+ {
+  "S.No": 670,
+  "Kelime (EN)": "Sandpaper",
+  "Okunuş": "Sendpeypır",
+  "Anlam (TR)": "Zımpara Kağıdı, Zımparalamak"
+ },
+ {
+  "S.No": 671,
+  "Kelime (EN)": "Sardine",
+  "Okunuş": "Saadin",
+  "Anlam (TR)": "Sardalya"
+ },
+ {
+  "S.No": 672,
+  "Kelime (EN)": "Satellite",
+  "Okunuş": "Setilayt",
+  "Anlam (TR)": "Uydu"
+ },
+ {
+  "S.No": 673,
+  "Kelime (EN)": "Satin",
+  "Okunuş": "Setin",
+  "Anlam (TR)": "Saten, Atlas"
+ },
+ {
+  "S.No": 674,
+  "Kelime (EN)": "Sauce",
+  "Okunuş": "Soıs",
+  "Anlam (TR)": "Salça, Sos"
+ },
+ {
+  "S.No": 675,
+  "Kelime (EN)": "Saucepan",
+  "Okunuş": "Soospen",
+  "Anlam (TR)": "Tava"
+ },
+ {
+  "S.No": 676,
+  "Kelime (EN)": "Saucer",
+  "Okunuş": "Soosır",
+  "Anlam (TR)": "Bardak Altlığı"
+ },
+ {
+  "S.No": 677,
+  "Kelime (EN)": "Sausage",
+  "Okunuş": "Sosıç",
+  "Anlam (TR)": "Sosis"
+ },
+ {
+  "S.No": 678,
+  "Kelime (EN)": "Savage",
+  "Okunuş": "Seviç",
+  "Anlam (TR)": "Vahşi, Yabani, Yırtıcı"
+ },
+ {
+  "S.No": 679,
+  "Kelime (EN)": "Savour",
+  "Okunuş": "Seyvır",
+  "Anlam (TR)": "Tat, Lezzet, Çeşni"
+ },
+ {
+  "S.No": 680,
+  "Kelime (EN)": "Saw",
+  "Okunuş": "Soo",
+  "Anlam (TR)": "Testere, Görmek (See'nin Past Tens'i)"
+ },
+ {
+  "S.No": 681,
+  "Kelime (EN)": "Saxophone",
+  "Okunuş": "Seksifon",
+  "Anlam (TR)": "Saksafon"
+ },
+ {
+  "S.No": 682,
+  "Kelime (EN)": "Scandal",
+  "Okunuş": "Skendıl",
+  "Anlam (TR)": "Skandal"
+ },
+ {
+  "S.No": 683,
+  "Kelime (EN)": "Scare",
+  "Okunuş": "Skeir",
+  "Anlam (TR)": "Korkutmak"
+ },
+ {
+  "S.No": 684,
+  "Kelime (EN)": "Scarf",
+  "Okunuş": "Skaaf",
+  "Anlam (TR)": "Atkı"
+ },
+ {
+  "S.No": 685,
+  "Kelime (EN)": "Scene",
+  "Okunuş": "Siin",
+  "Anlam (TR)": "Manzara, Olayın Geçtiği Yer, Tiyatronun Bir Sahnesi"
+ },
+ {
+  "S.No": 686,
+  "Kelime (EN)": "Scheme",
+  "Okunuş": "Skiim",
+  "Anlam (TR)": "Plan, Proje"
+ },
+ {
+  "S.No": 687,
+  "Kelime (EN)": "Scholarship",
+  "Okunuş": "Skılırşip",
+  "Anlam (TR)": "Burs"
+ },
+ {
+  "S.No": 688,
+  "Kelime (EN)": "Scone",
+  "Okunuş": "Skon",
+  "Anlam (TR)": "Bir Çeşit Üzümlü Ekmek Ve Tereyağ"
+ },
+ {
+  "S.No": 689,
+  "Kelime (EN)": "Scorpion",
+  "Okunuş": "Skorpion",
+  "Anlam (TR)": "Akrep"
+ },
+ {
+  "S.No": 690,
+  "Kelime (EN)": "Scramble",
+  "Okunuş": "Skrımbıl",
+  "Anlam (TR)": "Çırpmak, Hızlı Hareket Veya Tırmanış"
+ },
+ {
+  "S.No": 691,
+  "Kelime (EN)": "Scruff",
+  "Okunuş": "Skraf",
+  "Anlam (TR)": "Ense, Kirli, Pasaklı İnsan"
+ },
+ {
+  "S.No": 692,
+  "Kelime (EN)": "Seal",
+  "Okunuş": "Siil",
+  "Anlam (TR)": "Mühürlemek (Kutu, Mektup, Kapı Vb.), Fok Balığı"
+ },
+ {
+  "S.No": 693,
+  "Kelime (EN)": "Seaside",
+  "Okunuş": "Sisayd",
+  "Anlam (TR)": "Deniz Kenarı"
+ },
+ {
+  "S.No": 694,
+  "Kelime (EN)": "Seat-Belt",
+  "Okunuş": "Sit",
+  "Anlam (TR)": "Belt Emniyet Kemeri"
+ },
+ {
+  "S.No": 695,
+  "Kelime (EN)": "Second-Rate",
+  "Okunuş": "Sekınd",
+  "Anlam (TR)": "Reyt İkinci Derece, Kalite"
+ },
+ {
+  "S.No": 696,
+  "Kelime (EN)": "Secure",
+  "Okunuş": "Seküür",
+  "Anlam (TR)": "Emniyetli, Sağlam"
+ },
+ {
+  "S.No": 697,
+  "Kelime (EN)": "See",
+  "Okunuş": "Over",
+  "Anlam (TR)": "Siovır İmtihan Etmek, Çek Etmek"
+ },
+ {
+  "S.No": 698,
+  "Kelime (EN)": "Segment",
+  "Okunuş": "Segmınt",
+  "Anlam (TR)": "Dilim (Pasta, Portakal), Dilimlemek, Bölmek"
+ },
+ {
+  "S.No": 699,
+  "Kelime (EN)": "Senate",
+  "Okunuş": "Senit",
+  "Anlam (TR)": "Senato"
+ },
+ {
+  "S.No": 700,
+  "Kelime (EN)": "Senior",
+  "Okunuş": "Sinyır",
+  "Anlam (TR)": "Yaşça veya Kıdemce Büyük"
+ },
+ {
+  "S.No": 701,
+  "Kelime (EN)": "Sergeant",
+  "Okunuş": "Sarcınt",
+  "Anlam (TR)": "Çavuş"
+ },
+ {
+  "S.No": 702,
+  "Kelime (EN)": "Serviette",
+  "Okunuş": "Sörviyet",
+  "Anlam (TR)": "Peçete"
+ },
+ {
+  "S.No": 703,
+  "Kelime (EN)": "Set",
+  "Okunuş": "Off,",
+  "Anlam (TR)": "Out Set Of, Set Aut Seyahate Başlamak, Yola Çıkmak"
+ },
+ {
+  "S.No": 704,
+  "Kelime (EN)": "Set",
+  "Okunuş": "On",
+  "Anlam (TR)": "Set On Atak"
+ },
+ {
+  "S.No": 705,
+  "Kelime (EN)": "Sex",
+  "Okunuş": "Seks",
+  "Anlam (TR)": "Cinsiyet, Cins"
+ },
+ {
+  "S.No": 706,
+  "Kelime (EN)": "Shallow",
+  "Okunuş": "Şelow",
+  "Anlam (TR)": "Sığ"
+ },
+ {
+  "S.No": 707,
+  "Kelime (EN)": "Shampoo",
+  "Okunuş": "Şempuu",
+  "Anlam (TR)": "Şampuan, Baş Yıkamak"
+ },
+ {
+  "S.No": 708,
+  "Kelime (EN)": "Shark",
+  "Okunuş": "Şark",
+  "Anlam (TR)": "Köpek Balığı"
+ },
+ {
+  "S.No": 709,
+  "Kelime (EN)": "Sharp",
+  "Okunuş": "Shooter",
+  "Anlam (TR)": "Şarpşutır Keskin Nişancı"
+ },
+ {
+  "S.No": 710,
+  "Kelime (EN)": "Shave",
+  "Okunuş": "Şeyv",
+  "Anlam (TR)": "Tıraş"
+ },
+ {
+  "S.No": 711,
+  "Kelime (EN)": "Shelf",
+  "Okunuş": "Şelf",
+  "Anlam (TR)": "Raf"
+ },
+ {
+  "S.No": 712,
+  "Kelime (EN)": "Shield",
+  "Okunuş": "Şiild",
+  "Anlam (TR)": "Kalkan, Kılıf"
+ },
+ {
+  "S.No": 713,
+  "Kelime (EN)": "Shift",
+  "Okunuş": "Şift",
+  "Anlam (TR)": "Değiştirme, Vardiye"
+ },
+ {
+  "S.No": 714,
+  "Kelime (EN)": "Shoelace",
+  "Okunuş": "Şuu",
+  "Anlam (TR)": "Leys Ayakkabı Bağı"
+ },
+ {
+  "S.No": 715,
+  "Kelime (EN)": "Shoot",
+  "Okunuş": "Down",
+  "Anlam (TR)": "Şut Daun İmha Etmek, Hayır Cevabı, Olumsuz"
+ },
+ {
+  "S.No": 716,
+  "Kelime (EN)": "Short",
+  "Okunuş": "Cut",
+  "Anlam (TR)": "Şortkat Kestirme"
+ },
+ {
+  "S.No": 717,
+  "Kelime (EN)": "Shortage",
+  "Okunuş": "Sortıç",
+  "Anlam (TR)": "Yokluk, Kıtlık"
+ },
+ {
+  "S.No": 718,
+  "Kelime (EN)": "Shrink",
+  "Okunuş": "Şringk",
+  "Anlam (TR)": "Çekmek, Küçülmek"
+ },
+ {
+  "S.No": 719,
+  "Kelime (EN)": "Significant",
+  "Okunuş": "Sinifıkınt",
+  "Anlam (TR)": "Manalı, Önemli"
+ },
+ {
+  "S.No": 720,
+  "Kelime (EN)": "Signpost",
+  "Okunuş": "Saynpost",
+  "Anlam (TR)": "İşaret Direği"
+ },
+ {
+  "S.No": 721,
+  "Kelime (EN)": "Silly",
+  "Okunuş": "Sili",
+  "Anlam (TR)": "Budala, Aptal"
+ },
+ {
+  "S.No": 722,
+  "Kelime (EN)": "Silo",
+  "Okunuş": "Saylo",
+  "Anlam (TR)": "Silo, Depo"
+ },
+ {
+  "S.No": 723,
+  "Kelime (EN)": "Sincere",
+  "Okunuş": "Sinsiır",
+  "Anlam (TR)": "Samimi, Sahte Olmayan"
+ },
+ {
+  "S.No": 724,
+  "Kelime (EN)": "Temple",
+  "Okunuş": "Tempıl",
+  "Anlam (TR)": "Tapınak"
+ },
+ {
+  "S.No": 725,
+  "Kelime (EN)": "Temporary",
+  "Okunuş": "Temprıri",
+  "Anlam (TR)": "Geçici"
+ },
+ {
+  "S.No": 726,
+  "Kelime (EN)": "Tempt",
+  "Okunuş": "Tempt",
+  "Anlam (TR)": "Cezbetmek, Şeytana Uydurmak"
+ },
+ {
+  "S.No": 727,
+  "Kelime (EN)": "Tenant",
+  "Okunuş": "Tenınt",
+  "Anlam (TR)": "Kiracı"
+ },
+ {
+  "S.No": 728,
+  "Kelime (EN)": "Tend",
+  "Okunuş": "Tend",
+  "Anlam (TR)": "Meyilli Olmak"
+ },
+ {
+  "S.No": 729,
+  "Kelime (EN)": "Tent",
+  "Okunuş": "Tent",
+  "Anlam (TR)": "Tente, Çadır"
+ },
+ {
+  "S.No": 730,
+  "Kelime (EN)": "Terminal",
+  "Okunuş": "Termınıl",
+  "Anlam (TR)": "Terminal"
+ },
+ {
+  "S.No": 731,
+  "Kelime (EN)": "Terrace",
+  "Okunuş": "Terıs",
+  "Anlam (TR)": "Bitişik Evler"
+ },
+ {
+  "S.No": 732,
+  "Kelime (EN)": "Terrify",
+  "Okunuş": "Terifay",
+  "Anlam (TR)": "Korkutmak"
+ },
+ {
+  "S.No": 733,
+  "Kelime (EN)": "Territory",
+  "Okunuş": "Teritri",
+  "Anlam (TR)": "Toprak Parçası"
+ },
+ {
+  "S.No": 734,
+  "Kelime (EN)": "Theme",
+  "Okunuş": "Thiim",
+  "Anlam (TR)": "Tema, Konu"
+ },
+ {
+  "S.No": 735,
+  "Kelime (EN)": "Theory",
+  "Okunuş": "Thiori",
+  "Anlam (TR)": "Teori"
+ },
+ {
+  "S.No": 736,
+  "Kelime (EN)": "Thermometer",
+  "Okunuş": "Themomitır",
+  "Anlam (TR)": "Termometre"
+ },
+ {
+  "S.No": 737,
+  "Kelime (EN)": "Third",
+  "Okunuş": "Thöd",
+  "Anlam (TR)": "Üçüncü"
+ },
+ {
+  "S.No": 738,
+  "Kelime (EN)": "Thirteenth",
+  "Okunuş": "Thötiith",
+  "Anlam (TR)": "Onüçüncü"
+ },
+ {
+  "S.No": 739,
+  "Kelime (EN)": "Thirtieth",
+  "Okunuş": "Thötith",
+  "Anlam (TR)": "Otuzuncu"
+ },
+ {
+  "S.No": 740,
+  "Kelime (EN)": "Thoroughly",
+  "Okunuş": "Thruili",
+  "Anlam (TR)": "Tamamıyla, Bütün, İnce Detaylarıyla, Düşünceli"
+ },
+ {
+  "S.No": 741,
+  "Kelime (EN)": "Thoughtful",
+  "Okunuş": "Thootful",
+  "Anlam (TR)": "Öbürlerini Düşünen, Düşünceli"
+ },
+ {
+  "S.No": 742,
+  "Kelime (EN)": "Thoughtless",
+  "Okunuş": "Thootlıs",
+  "Anlam (TR)": "Düşüncesiz"
+ },
+ {
+  "S.No": 743,
+  "Kelime (EN)": "Thumb",
+  "Okunuş": "Tham",
+  "Anlam (TR)": "El, Baş Parmağı"
+ },
+ {
+  "S.No": 744,
+  "Kelime (EN)": "Tick",
+  "Okunuş": "Tik",
+  "Anlam (TR)": "Saat Sesi, Okey İşareti"
+ },
+ {
+  "S.No": 745,
+  "Kelime (EN)": "Tide",
+  "Okunuş": "Tayd",
+  "Anlam (TR)": "Gel-Git Olayı"
+ },
+ {
+  "S.No": 746,
+  "Kelime (EN)": "Tiger",
+  "Okunuş": "Taygır",
+  "Anlam (TR)": "Kaplan"
+ },
+ {
+  "S.No": 747,
+  "Kelime (EN)": "Tiny",
+  "Okunuş": "Tayni",
+  "Anlam (TR)": "Çok Küçük"
+ },
+ {
+  "S.No": 748,
+  "Kelime (EN)": "Toilet",
+  "Okunuş": "Toilıt",
+  "Anlam (TR)": "Tuvalet"
+ },
+ {
+  "S.No": 749,
+  "Kelime (EN)": "Token",
+  "Okunuş": "Tokın",
+  "Anlam (TR)": "İşaret, Jeton"
+ },
+ {
+  "S.No": 750,
+  "Kelime (EN)": "Tomato",
+  "Okunuş": "Tımaato",
+  "Anlam (TR)": "Domates"
+ },
+ {
+  "S.No": 751,
+  "Kelime (EN)": "Ton",
+  "Okunuş": "Tan",
+  "Anlam (TR)": "Ton (1000 Kg.)"
+ },
+ {
+  "S.No": 752,
+  "Kelime (EN)": "Tone",
+  "Okunuş": "Ton",
+  "Anlam (TR)": "Ton (Ses, Işık Vs.)"
+ },
+ {
+  "S.No": 753,
+  "Kelime (EN)": "Tool",
+  "Okunuş": "Tuul",
+  "Anlam (TR)": "Alet (Çekiç, Balta Vb.)"
+ },
+ {
+  "S.No": 754,
+  "Kelime (EN)": "Tooth",
+  "Okunuş": "Pick",
+  "Anlam (TR)": "Tuuth Pik Kürdan"
+ },
+ {
+  "S.No": 755,
+  "Kelime (EN)": "Torch",
+  "Okunuş": "Torç",
+  "Anlam (TR)": "Meşale, El Feneri"
+ },
+ {
+  "S.No": 756,
+  "Kelime (EN)": "Torpedo",
+  "Okunuş": "Torpiido",
+  "Anlam (TR)": "Torpil"
+ },
+ {
+  "S.No": 757,
+  "Kelime (EN)": "Tortoise",
+  "Okunuş": "Tootıs",
+  "Anlam (TR)": "Kaplumbağa"
+ },
+ {
+  "S.No": 758,
+  "Kelime (EN)": "Torture",
+  "Okunuş": "Torçır",
+  "Anlam (TR)": "İşkence, İşkence Etmek"
+ },
+ {
+  "S.No": 759,
+  "Kelime (EN)": "Tough",
+  "Okunuş": "Taf",
+  "Anlam (TR)": "Zor, Güç, Sert"
+ },
+ {
+  "S.No": 760,
+  "Kelime (EN)": "Tournament",
+  "Okunuş": "Turnımınt",
+  "Anlam (TR)": "Turnuva"
+ },
+ {
+  "S.No": 761,
+  "Kelime (EN)": "Tradition",
+  "Okunuş": "Tredişin",
+  "Anlam (TR)": "Gelenek"
+ },
+ {
+  "S.No": 762,
+  "Kelime (EN)": "Tragedy",
+  "Okunuş": "Trejedi",
+  "Anlam (TR)": "Trajedi"
+ },
+ {
+  "S.No": 763,
+  "Kelime (EN)": "Transform",
+  "Okunuş": "Trensform",
+  "Anlam (TR)": "Bir Şeyin Şeklini Değiştirmek"
+ },
+ {
+  "S.No": 764,
+  "Kelime (EN)": "Transparent",
+  "Okunuş": "Tresperint",
+  "Anlam (TR)": "Saydam"
+ },
+ {
+  "S.No": 765,
+  "Kelime (EN)": "Trap",
+  "Okunuş": "Trep",
+  "Anlam (TR)": "Tuzak, Kapan, Yakalamak"
+ },
+ {
+  "S.No": 766,
+  "Kelime (EN)": "Tremendous",
+  "Okunuş": "Trimendıs",
+  "Anlam (TR)": "Çok Büyük, Harika"
+ },
+ {
+  "S.No": 767,
+  "Kelime (EN)": "Trigger",
+  "Okunuş": "Trigır",
+  "Anlam (TR)": "Tetik (Who Pulled The Trigger?)"
+ },
+ {
+  "S.No": 768,
+  "Kelime (EN)": "Tripod",
+  "Okunuş": "Traypod",
+  "Anlam (TR)": "Üç Ayaklı Sehpa, Fotoğraf Sehpası"
+ },
+ {
+  "S.No": 769,
+  "Kelime (EN)": "Troop",
+  "Okunuş": "Trup",
+  "Anlam (TR)": "İnsan Veya Hayvan Grubu, Sürü"
+ },
+ {
+  "S.No": 770,
+  "Kelime (EN)": "Troops",
+  "Okunuş": "Trups",
+  "Anlam (TR)": "Askerler"
+ },
+ {
+  "S.No": 771,
+  "Kelime (EN)": "Truck",
+  "Okunuş": "Trak",
+  "Anlam (TR)": "Kamyon"
+ },
+ {
+  "S.No": 772,
+  "Kelime (EN)": "Tuition",
+  "Okunuş": "Tuuşın",
+  "Anlam (TR)": "Öğretim, Özel Ders"
+ },
+ {
+  "S.No": 773,
+  "Kelime (EN)": "Tulip",
+  "Okunuş": "Tüulıp",
+  "Anlam (TR)": "Lale, Lale Fidanı"
+ },
+ {
+  "S.No": 774,
+  "Kelime (EN)": "Tummy",
+  "Okunuş": "Tami",
+  "Anlam (TR)": "Mide"
+ },
+ {
+  "S.No": 775,
+  "Kelime (EN)": "Turban",
+  "Okunuş": "Töbın",
+  "Anlam (TR)": "Türban"
+ },
+ {
+  "S.No": 776,
+  "Kelime (EN)": "Turnkey",
+  "Okunuş": "Törnkiy",
+  "Anlam (TR)": "Anahtar Teslim (Proje Vb.)"
+ },
+ {
+  "S.No": 777,
+  "Kelime (EN)": "Turnover",
+  "Okunuş": "Törnovır",
+  "Anlam (TR)": "Ciro (Satış)"
+ },
+ {
+  "S.No": 778,
+  "Kelime (EN)": "Typist",
+  "Okunuş": "Taypist",
+  "Anlam (TR)": "Daktiloda Yazı Yazan Kimse"
+ },
+ {
+  "S.No": 779,
+  "Kelime (EN)": "Tyre",
+  "Okunuş": "Tayr",
+  "Anlam (TR)": "Lastik"
+ },
+ {
+  "S.No": 780,
+  "Kelime (EN)": "Ufo",
+  "Okunuş": "Yufo",
+  "Anlam (TR)": "Unidentified Flying Object: Tanımlanmamış Uçan Cisim"
+ },
+ {
+  "S.No": 781,
+  "Kelime (EN)": "Undergo",
+  "Okunuş": "Andırgo",
+  "Anlam (TR)": "Katlanmak, Çekmek, Bir Olayın Olması"
+ },
+ {
+  "S.No": 782,
+  "Kelime (EN)": "Underline",
+  "Okunuş": "Andırlayn",
+  "Anlam (TR)": "Yazının, Kelimenin Altını Çizmek"
+ },
+ {
+  "S.No": 783,
+  "Kelime (EN)": "Unfair",
+  "Okunuş": "Anfeyır",
+  "Anlam (TR)": "Adil Olmayan"
+ },
+ {
+  "S.No": 784,
+  "Kelime (EN)": "Unit",
+  "Okunuş": "Yunıt",
+  "Anlam (TR)": "Birim, 1-9 Arasındaki Sayılar"
+ },
+ {
+  "S.No": 785,
+  "Kelime (EN)": "Up",
+  "Okunuş": "To",
+  "Anlam (TR)": "You Ap Tu Yu Sana Kalmış, Nasıl İstersen (It's Up To You)"
+ },
+ {
+  "S.No": 786,
+  "Kelime (EN)": "Upon",
+  "Okunuş": "Ipon",
+  "Anlam (TR)": "Üstünde"
+ },
+ {
+  "S.No": 787,
+  "Kelime (EN)": "Upside-Down",
+  "Okunuş": "Apsayd",
+  "Anlam (TR)": "Down Tepe Taklak, Ters Dönmek"
+ },
+ {
+  "S.No": 788,
+  "Kelime (EN)": "Escort",
+  "Okunuş": "Eskort",
+  "Anlam (TR)": "Konvoy, Refakat"
+ },
+ {
+  "S.No": 789,
+  "Kelime (EN)": "Estate",
+  "Okunuş": "Isteyt",
+  "Anlam (TR)": "Station Araba, Mal, Mülk, Arsa"
+ },
+ {
+  "S.No": 790,
+  "Kelime (EN)": "Evacuate",
+  "Okunuş": "Iveküueit",
+  "Anlam (TR)": "Boşaltma, Tahliye Etmek, Tehlikeden Uzaklaştırmak"
+ },
+ {
+  "S.No": 791,
+  "Kelime (EN)": "Evidence",
+  "Okunuş": "Evidıns",
+  "Anlam (TR)": "Delil"
+ },
+ {
+  "S.No": 792,
+  "Kelime (EN)": "Evolution",
+  "Okunuş": "İvulişın",
+  "Anlam (TR)": "Evrim"
+ },
+ {
+  "S.No": 793,
+  "Kelime (EN)": "Ex",
+  "Okunuş": "Eks",
+  "Anlam (TR)": "Sabık, Eski (Ex-Wife, Ex-President, Ex-Girlfriend)"
+ },
+ {
+  "S.No": 794,
+  "Kelime (EN)": "Exceed",
+  "Okunuş": "İksid",
+  "Anlam (TR)": "Aşırı"
+ },
+ {
+  "S.No": 795,
+  "Kelime (EN)": "Exclaim",
+  "Okunuş": "İkskleym",
+  "Anlam (TR)": "Bağırmak"
+ },
+ {
+  "S.No": 796,
+  "Kelime (EN)": "Exclusive",
+  "Okunuş": "İksklusiiv",
+  "Anlam (TR)": "Umuma Açık Olmayan, Başkalarıyla Paylaşılmayan"
+ },
+ {
+  "S.No": 797,
+  "Kelime (EN)": "Execute",
+  "Okunuş": "Eksikiyut",
+  "Anlam (TR)": "Yapmak, Yerine Getirmek, İnfaz Etmek, İdam Etmek"
+ },
+ {
+  "S.No": 798,
+  "Kelime (EN)": "Exhaust",
+  "Okunuş": "İgzoost",
+  "Anlam (TR)": "Yorulma, Bitme, Egzos"
+ },
+ {
+  "S.No": 799,
+  "Kelime (EN)": "Exhibit",
+  "Okunuş": "İgzıbit",
+  "Anlam (TR)": "Teşhir Etmek, Göstermek"
+ },
+ {
+  "S.No": 800,
+  "Kelime (EN)": "Exhibition",
+  "Okunuş": "Ekzıbişın",
+  "Anlam (TR)": "Sergi"
+ },
+ {
+  "S.No": 801,
+  "Kelime (EN)": "Expand",
+  "Okunuş": "Ikspend",
+  "Anlam (TR)": "Büyümek, Genişlemek, Dahil Olmak, Samimi Ve Konuşkan Olmak"
+ },
+ {
+  "S.No": 802,
+  "Kelime (EN)": "Expansion",
+  "Okunuş": "Ikspanşın",
+  "Anlam (TR)": "Genişleme, Büyüme, Genişleyen Kısım, Ek"
+ },
+ {
+  "S.No": 803,
+  "Kelime (EN)": "Experiment",
+  "Okunuş": "Iksperımınt",
+  "Anlam (TR)": "Deney"
+ },
+ {
+  "S.No": 804,
+  "Kelime (EN)": "Expire",
+  "Okunuş": "İkspayır",
+  "Anlam (TR)": "Sürenin Dolması"
+ },
+ {
+  "S.No": 805,
+  "Kelime (EN)": "Explosive",
+  "Okunuş": "İksplıusiv",
+  "Anlam (TR)": "Patlayıcı Madde"
+ },
+ {
+  "S.No": 806,
+  "Kelime (EN)": "Export",
+  "Okunuş": "Eksport",
+  "Anlam (TR)": "İhraç Malı, İhracat"
+ },
+ {
+  "S.No": 807,
+  "Kelime (EN)": "Extinguish",
+  "Okunuş": "İkstingwişh",
+  "Anlam (TR)": "Işığı Veya Ateşi Söndürmek"
+ },
+ {
+  "S.No": 808,
+  "Kelime (EN)": "Extreme",
+  "Okunuş": "İkstriim",
+  "Anlam (TR)": "Son Derece, Aşırı"
+ },
+ {
+  "S.No": 809,
+  "Kelime (EN)": "Eyebrow",
+  "Okunuş": "Aybrau",
+  "Anlam (TR)": "Kaş"
+ },
+ {
+  "S.No": 810,
+  "Kelime (EN)": "Eyelash",
+  "Okunuş": "Ayleş",
+  "Anlam (TR)": "Kirpik"
+ },
+ {
+  "S.No": 811,
+  "Kelime (EN)": "Eyelid",
+  "Okunuş": "Aylid",
+  "Anlam (TR)": "Göz Kapağı"
+ },
+ {
+  "S.No": 812,
+  "Kelime (EN)": "Fable",
+  "Okunuş": "Feybıl",
+  "Anlam (TR)": "Masal, Efsane"
+ },
+ {
+  "S.No": 813,
+  "Kelime (EN)": "Fabulous",
+  "Okunuş": "Febulıs",
+  "Anlam (TR)": "Harika, İnanılmaz"
+ },
+ {
+  "S.No": 814,
+  "Kelime (EN)": "Fact",
+  "Okunuş": "Fek",
+  "Anlam (TR)": "Gerçek"
+ },
+ {
+  "S.No": 815,
+  "Kelime (EN)": "Fake",
+  "Okunuş": "Feyk",
+  "Anlam (TR)": "Taklit, Sahte"
+ },
+ {
+  "S.No": 816,
+  "Kelime (EN)": "Despite",
+  "Okunuş": "Dıspayt",
+  "Anlam (TR)": "Rağmen"
+ },
+ {
+  "S.No": 817,
+  "Kelime (EN)": "Destination",
+  "Okunuş": "Destıneyşın",
+  "Anlam (TR)": "Varış Noktası"
+ },
+ {
+  "S.No": 818,
+  "Kelime (EN)": "Detach",
+  "Okunuş": "Ditaç",
+  "Anlam (TR)": "Ayırmak"
+ },
+ {
+  "S.No": 819,
+  "Kelime (EN)": "Detective",
+  "Okunuş": "Dıdektiv",
+  "Anlam (TR)": "Dedektif"
+ },
+ {
+  "S.No": 820,
+  "Kelime (EN)": "Dew",
+  "Okunuş": "Düu",
+  "Anlam (TR)": "Kırağı (Nem)"
+ },
+ {
+  "S.No": 821,
+  "Kelime (EN)": "Diagram",
+  "Okunuş": "Dayıgrım",
+  "Anlam (TR)": "Şema, Diyagram"
+ },
+ {
+  "S.No": 822,
+  "Kelime (EN)": "Diameter",
+  "Okunuş": "Dayametır",
+  "Anlam (TR)": "Çap"
+ },
+ {
+  "S.No": 823,
+  "Kelime (EN)": "Dice",
+  "Okunuş": "Days",
+  "Anlam (TR)": "Zarlar (Tavla)"
+ },
+ {
+  "S.No": 824,
+  "Kelime (EN)": "Diet",
+  "Okunuş": "Dayt",
+  "Anlam (TR)": "Rejim, Diyet"
+ },
+ {
+  "S.No": 825,
+  "Kelime (EN)": "Digest",
+  "Okunuş": "Daycest",
+  "Anlam (TR)": "Hazm Etmek, Olayı Kavramak, Özet, Ana Fikir"
+ },
+ {
+  "S.No": 826,
+  "Kelime (EN)": "Dim",
+  "Okunuş": "Dim",
+  "Anlam (TR)": "Kısık, Sönük"
+ },
+ {
+  "S.No": 827,
+  "Kelime (EN)": "Dip",
+  "Okunuş": "Dıp",
+  "Anlam (TR)": "Daldırmak"
+ },
+ {
+  "S.No": 828,
+  "Kelime (EN)": "Directory",
+  "Okunuş": "Direktiri",
+  "Anlam (TR)": "Rehber (Telefon Vb.)"
+ },
+ {
+  "S.No": 829,
+  "Kelime (EN)": "Disaster",
+  "Okunuş": "Dızastır",
+  "Anlam (TR)": "Felaket, Afet"
+ },
+ {
+  "S.No": 830,
+  "Kelime (EN)": "Disclose",
+  "Okunuş": "Diskloz",
+  "Anlam (TR)": "Açığa, Meydana Çıkarmak, Bilinmesini Sağlamak"
+ },
+ {
+  "S.No": 831,
+  "Kelime (EN)": "Disco",
+  "Okunuş": "Disko",
+  "Anlam (TR)": "Disko"
+ },
+ {
+  "S.No": 832,
+  "Kelime (EN)": "Disgust",
+  "Okunuş": "Dısgast",
+  "Anlam (TR)": "Tiksinti"
+ },
+ {
+  "S.No": 833,
+  "Kelime (EN)": "Dismay",
+  "Okunuş": "Dismey",
+  "Anlam (TR)": "Süpriz, Üzüntü"
+ },
+ {
+  "S.No": 834,
+  "Kelime (EN)": "Dismay",
+  "Okunuş": "Dismey",
+  "Anlam (TR)": "Korku, Dehşet"
+ },
+ {
+  "S.No": 835,
+  "Kelime (EN)": "Dispatch",
+  "Okunuş": "Dispeç",
+  "Anlam (TR)": "Sevk Etmek, Yollamak"
+ },
+ {
+  "S.No": 836,
+  "Kelime (EN)": "Displace",
+  "Okunuş": "Displeys",
+  "Anlam (TR)": "Yerinden Çıkarmak (Kuvvet Etkisi İle)"
+ },
+ {
+  "S.No": 837,
+  "Kelime (EN)": "Distinction",
+  "Okunuş": "Dıstingşın",
+  "Anlam (TR)": "Küçük Farklılık"
+ },
+ {
+  "S.No": 838,
+  "Kelime (EN)": "Dive",
+  "Okunuş": "Dayv",
+  "Anlam (TR)": "Dalış"
+ },
+ {
+  "S.No": 839,
+  "Kelime (EN)": "Diver",
+  "Okunuş": "Dayvır",
+  "Anlam (TR)": "Dalgıç"
+ },
+ {
+  "S.No": 840,
+  "Kelime (EN)": "Divorce",
+  "Okunuş": "Dıvöös",
+  "Anlam (TR)": "Boşanmak"
+ },
+ {
+  "S.No": 841,
+  "Kelime (EN)": "Dominate",
+  "Okunuş": "Domineyt",
+  "Anlam (TR)": "Hakim Olma"
+ },
+ {
+  "S.No": 842,
+  "Kelime (EN)": "Dustbin",
+  "Okunuş": "Dastbın",
+  "Anlam (TR)": "Çöp Tenekesi"
+ },
+ {
+  "S.No": 843,
+  "Kelime (EN)": "Dye",
+  "Okunuş": "Day",
+  "Anlam (TR)": "Boya, Boyamak (Saç, Kağıt Vb.)"
+ },
+ {
+  "S.No": 844,
+  "Kelime (EN)": "Dynamite",
+  "Okunuş": "Daynımeyt",
+  "Anlam (TR)": "Dinamit"
+ },
+ {
+  "S.No": 845,
+  "Kelime (EN)": "Dynamo",
+  "Okunuş": "Daynımu",
+  "Anlam (TR)": "Dinamo"
+ },
+ {
+  "S.No": 846,
+  "Kelime (EN)": "Dynasty",
+  "Okunuş": "Dınısti",
+  "Anlam (TR)": "Hanedanlık"
+ },
+ {
+  "S.No": 847,
+  "Kelime (EN)": "Eagle",
+  "Okunuş": "İgıl",
+  "Anlam (TR)": "Kartal"
+ },
+ {
+  "S.No": 848,
+  "Kelime (EN)": "Earthquake",
+  "Okunuş": "Örthkweik",
+  "Anlam (TR)": "Deprem"
+ },
+ {
+  "S.No": 849,
+  "Kelime (EN)": "Eel",
+  "Okunuş": "İil",
+  "Anlam (TR)": "Yılan Balığı"
+ },
+ {
+  "S.No": 850,
+  "Kelime (EN)": "Elapse",
+  "Okunuş": "İleps",
+  "Anlam (TR)": "Zamanın Geçmesi (3 Days Have Elapsed)"
+ },
+ {
+  "S.No": 851,
+  "Kelime (EN)": "Embark",
+  "Okunuş": "İmbark",
+  "Anlam (TR)": "Gemi Yada Uçakla Gitmek, Birşey Yapmaya Başlamak"
+ },
+ {
+  "S.No": 852,
+  "Kelime (EN)": "Embarrassment",
+  "Okunuş": "İmbarısmınt",
+  "Anlam (TR)": "Sıkıntı, Utanmak"
+ },
+ {
+  "S.No": 853,
+  "Kelime (EN)": "Embrace",
+  "Okunuş": "İmbreys",
+  "Anlam (TR)": "Sarılmak"
+ },
+ {
+  "S.No": 854,
+  "Kelime (EN)": "Emotion",
+  "Okunuş": "İmoşın",
+  "Anlam (TR)": "Kuvvetli Duygu"
+ },
+ {
+  "S.No": 855,
+  "Kelime (EN)": "Emphasis",
+  "Okunuş": "Emfisıs",
+  "Anlam (TR)": "Önemli, Şiddetli Vurgu"
+ },
+ {
+  "S.No": 856,
+  "Kelime (EN)": "Emphasize",
+  "Okunuş": "Emfısays",
+  "Anlam (TR)": "Üzerinde Durmak"
+ },
+ {
+  "S.No": 857,
+  "Kelime (EN)": "Emphatic",
+  "Okunuş": "İmfetic",
+  "Anlam (TR)": "Kesinlikle, Mutlak, Kesin (Emphatic Victory=Kesin Zafer)"
+ },
+ {
+  "S.No": 858,
+  "Kelime (EN)": "Empire",
+  "Okunuş": "Empayır",
+  "Anlam (TR)": "İmparatorluk"
+ },
+ {
+  "S.No": 859,
+  "Kelime (EN)": "Enormous",
+  "Okunuş": "İnormiyus",
+  "Anlam (TR)": "Kocaman, İri"
+ },
+ {
+  "S.No": 860,
+  "Kelime (EN)": "Entitle",
+  "Okunuş": "İntaytıl",
+  "Anlam (TR)": "Yetki Vermek, Hak Vermek"
+ },
+ {
+  "S.No": 861,
+  "Kelime (EN)": "Epitaph",
+  "Okunuş": "Epitaf",
+  "Anlam (TR)": "Mezar Taşı Yazısı"
+ },
+ {
+  "S.No": 862,
+  "Kelime (EN)": "Equalize",
+  "Okunuş": "İlkvılayz",
+  "Anlam (TR)": "Eşitlemek"
+ },
+ {
+  "S.No": 863,
+  "Kelime (EN)": "Equip",
+  "Okunuş": "İkvip",
+  "Anlam (TR)": "Donatmak"
+ },
+ {
+  "S.No": 864,
+  "Kelime (EN)": "Equipment",
+  "Okunuş": "İkvıpmınt",
+  "Anlam (TR)": "Tesisat, Donanım"
+ },
+ {
+  "S.No": 865,
+  "Kelime (EN)": "Escort",
+  "Okunuş": "Eskort",
+  "Anlam (TR)": "Konvoy, Refakat"
+ },
+ {
+  "S.No": 866,
+  "Kelime (EN)": "Estate",
+  "Okunuş": "Isteyt",
+  "Anlam (TR)": "Station Araba, Mal, Mülk, Arsa"
+ },
+ {
+  "S.No": 867,
+  "Kelime (EN)": "Evacuate",
+  "Okunuş": "Iveküueit",
+  "Anlam (TR)": "Boşaltma, Tahliye Etmek, Tehlikeden Uzaklaştırmak"
+ },
+ {
+  "S.No": 868,
+  "Kelime (EN)": "Evidence",
+  "Okunuş": "Evidıns",
+  "Anlam (TR)": "Delil"
+ },
+ {
+  "S.No": 869,
+  "Kelime (EN)": "Evolution",
+  "Okunuş": "İvulişın",
+  "Anlam (TR)": "Evrim"
+ },
+ {
+  "S.No": 870,
+  "Kelime (EN)": "Ex",
+  "Okunuş": "Eks",
+  "Anlam (TR)": "Sabık, Eski (Ex-Wife, Ex-President, Ex-Girlfriend)"
+ },
+ {
+  "S.No": 871,
+  "Kelime (EN)": "Exceed",
+  "Okunuş": "İksid",
+  "Anlam (TR)": "Aşırı"
+ },
+ {
+  "S.No": 872,
+  "Kelime (EN)": "Exclaim",
+  "Okunuş": "İkskleym",
+  "Anlam (TR)": "Bağırmak"
+ },
+ {
+  "S.No": 873,
+  "Kelime (EN)": "Exclusive",
+  "Okunuş": "İksklusiiv",
+  "Anlam (TR)": "Umuma Açık Olmayan, Başkalarıyla Paylaşılmayan"
+ },
+ {
+  "S.No": 874,
+  "Kelime (EN)": "Execute",
+  "Okunuş": "Eksikiyut",
+  "Anlam (TR)": "Yapmak, Yerine Getirmek, İnfaz Etmek, İdam Etmek"
+ },
+ {
+  "S.No": 875,
+  "Kelime (EN)": "Exhaust",
+  "Okunuş": "İgzoost",
+  "Anlam (TR)": "Yorulma, Bitme, Egzos"
+ },
+ {
+  "S.No": 876,
+  "Kelime (EN)": "Exhibit",
+  "Okunuş": "İgzıbit",
+  "Anlam (TR)": "Teşhir Etmek, Göstermek"
+ },
+ {
+  "S.No": 877,
+  "Kelime (EN)": "Exhibition",
+  "Okunuş": "Ekzıbişın",
+  "Anlam (TR)": "Sergi"
+ },
+ {
+  "S.No": 878,
+  "Kelime (EN)": "Expand",
+  "Okunuş": "Ikspend",
+  "Anlam (TR)": "Büyümek, Genişlemek"
+ },
+ {
+  "S.No": 879,
+  "Kelime (EN)": "Expansion",
+  "Okunuş": "Ikspanşın",
+  "Anlam (TR)": "Genişleme, Büyüme"
+ },
+ {
+  "S.No": 880,
+  "Kelime (EN)": "Experiment",
+  "Okunuş": "Iksperımınt",
+  "Anlam (TR)": "Deney"
+ },
+ {
+  "S.No": 881,
+  "Kelime (EN)": "Expire",
+  "Okunuş": "İkspayır",
+  "Anlam (TR)": "Sürenin Dolması"
+ },
+ {
+  "S.No": 882,
+  "Kelime (EN)": "Explosive",
+  "Okunuş": "İksplıusiv",
+  "Anlam (TR)": "Patlayıcı Madde"
+ },
+ {
+  "S.No": 883,
+  "Kelime (EN)": "Export",
+  "Okunuş": "Eksport",
+  "Anlam (TR)": "İhraç Malı, İhracat"
+ },
+ {
+  "S.No": 884,
+  "Kelime (EN)": "Extinguish",
+  "Okunuş": "İkstingwişh",
+  "Anlam (TR)": "Işığı Veya Ateşi Söndürmek"
+ },
+ {
+  "S.No": 885,
+  "Kelime (EN)": "Extreme",
+  "Okunuş": "İkstriim",
+  "Anlam (TR)": "Son Derece, Aşırı"
+ },
+ {
+  "S.No": 886,
+  "Kelime (EN)": "Eyebrow",
+  "Okunuş": "Aybrau",
+  "Anlam (TR)": "Kaş"
+ },
+ {
+  "S.No": 887,
+  "Kelime (EN)": "Eyelash",
+  "Okunuş": "Ayleş",
+  "Anlam (TR)": "Kirpik"
+ },
+ {
+  "S.No": 888,
+  "Kelime (EN)": "Eyelid",
+  "Okunuş": "Aylid",
+  "Anlam (TR)": "Göz Kapağı"
+ },
+ {
+  "S.No": 889,
+  "Kelime (EN)": "Fable",
+  "Okunuş": "Feybıl",
+  "Anlam (TR)": "Masal, Efsane"
+ },
+ {
+  "S.No": 890,
+  "Kelime (EN)": "Fabulous",
+  "Okunuş": "Febulıs",
+  "Anlam (TR)": "Harika, İnanılmaz"
+ },
+ {
+  "S.No": 891,
+  "Kelime (EN)": "Fact",
+  "Okunuş": "Fek",
+  "Anlam (TR)": "Gerçek"
+ },
+ {
+  "S.No": 892,
+  "Kelime (EN)": "Fake",
+  "Okunuş": "Feyk",
+  "Anlam (TR)": "Taklit, Sahte"
+ },
+ {
+  "S.No": 893,
+  "Kelime (EN)": "Imagination",
+  "Okunuş": "İmecıneyşın",
+  "Anlam (TR)": "Tasavvur, Hayal"
+ },
+ {
+  "S.No": 894,
+  "Kelime (EN)": "Imagine",
+  "Okunuş": "İmecın",
+  "Anlam (TR)": "Tasavvur Etmek, Hayal Etmek"
+ },
+ {
+  "S.No": 895,
+  "Kelime (EN)": "Imitate",
+  "Okunuş": "İmiteyt",
+  "Anlam (TR)": "Örnek Almak, Taklit Etmek"
+ },
+ {
+  "S.No": 896,
+  "Kelime (EN)": "Imitation",
+  "Okunuş": "İmiteyşın",
+  "Anlam (TR)": "Taklit"
+ },
+ {
+  "S.No": 897,
+  "Kelime (EN)": "Immoral",
+  "Okunuş": "İmorıl",
+  "Anlam (TR)": "Ahlaksız, Edepsiz"
+ },
+ {
+  "S.No": 898,
+  "Kelime (EN)": "Impair",
+  "Okunuş": "İmpeyır",
+  "Anlam (TR)": "Bozmak"
+ },
+ {
+  "S.No": 899,
+  "Kelime (EN)": "Implement",
+  "Okunuş": "Implımınt",
+  "Anlam (TR)": "Yürürlüğe Koymak, Alet"
+ },
+ {
+  "S.No": 900,
+  "Kelime (EN)": "Imply",
+  "Okunuş": "İmplay",
+  "Anlam (TR)": "İma Etme"
+ },
+ {
+  "S.No": 901,
+  "Kelime (EN)": "Impress",
+  "Okunuş": "İmpıres",
+  "Anlam (TR)": "Etkilemek"
+ },
+ {
+  "S.No": 902,
+  "Kelime (EN)": "Impressive",
+  "Okunuş": "İmpıresiv",
+  "Anlam (TR)": "Etkili, Etkileyici"
+ },
+ {
+  "S.No": 903,
+  "Kelime (EN)": "Incentive",
+  "Okunuş": "İnsentiv",
+  "Anlam (TR)": "Teşvik"
+ },
+ {
+  "S.No": 904,
+  "Kelime (EN)": "Incidentally",
+  "Okunuş": "İnsidentli",
+  "Anlam (TR)": "Bunun Yanında (=By The Way)"
+ },
+ {
+  "S.No": 905,
+  "Kelime (EN)": "Indefinite",
+  "Okunuş": "İndefinıt",
+  "Anlam (TR)": "Belirsiz"
+ },
+ {
+  "S.No": 906,
+  "Kelime (EN)": "Indefinitely",
+  "Okunuş": "İndefinitli",
+  "Anlam (TR)": "Sonsuz, Süresiz"
+ },
+ {
+  "S.No": 907,
+  "Kelime (EN)": "Indemnify",
+  "Okunuş": "İndemnifaı",
+  "Anlam (TR)": "Tazminat Ödemek, Söz Vermek, Zararı Karşılamak"
+ },
+ {
+  "S.No": 908,
+  "Kelime (EN)": "Indemnity",
+  "Okunuş": "İndemniti",
+  "Anlam (TR)": "Tazminat"
+ },
+ {
+  "S.No": 909,
+  "Kelime (EN)": "Index",
+  "Okunuş": "İndeks",
+  "Anlam (TR)": "İndex"
+ },
+ {
+  "S.No": 910,
+  "Kelime (EN)": "Individual",
+  "Okunuş": "İndivicul",
+  "Anlam (TR)": "Ayrı, Birey, Fert, Kimse"
+ },
+ {
+  "S.No": 911,
+  "Kelime (EN)": "Indorse",
+  "Okunuş": "İndoos",
+  "Anlam (TR)": "Çeki Ciro Etmek, Onaylamak"
+ },
+ {
+  "S.No": 912,
+  "Kelime (EN)": "Endorsement",
+  "Okunuş": "İndoosmınt",
+  "Anlam (TR)": "Tastik, Onay, Ciro"
+ },
+ {
+  "S.No": 913,
+  "Kelime (EN)": "Inevitable",
+  "Okunuş": "Inevıtıbl",
+  "Anlam (TR)": "Kaçınılmaz, Herhalde Olan"
+ },
+ {
+  "S.No": 914,
+  "Kelime (EN)": "Infinite",
+  "Okunuş": "Infinit",
+  "Anlam (TR)": "Sonsuz"
+ },
+ {
+  "S.No": 915,
+  "Kelime (EN)": "Inflammable",
+  "Okunuş": "İnflemıbıl",
+  "Anlam (TR)": "Ateş Alabilir"
+ },
+ {
+  "S.No": 916,
+  "Kelime (EN)": "Inflate",
+  "Okunuş": "İnfleyt",
+  "Anlam (TR)": "Şişmek"
+ },
+ {
+  "S.No": 917,
+  "Kelime (EN)": "Inflation",
+  "Okunuş": "İnfleyşın",
+  "Anlam (TR)": "Enflasyon"
+ },
+ {
+  "S.No": 918,
+  "Kelime (EN)": "Inflexible",
+  "Okunuş": "İnfleksıbıl",
+  "Anlam (TR)": "Eğilmesi Zor, Bükülmez, İnatçı"
+ },
+ {
+  "S.No": 919,
+  "Kelime (EN)": "Initial",
+  "Okunuş": "İnişıl",
+  "Anlam (TR)": "İlk Harf, Birinci, Baştaki, Paraf"
+ },
+ {
+  "S.No": 920,
+  "Kelime (EN)": "Initiative",
+  "Okunuş": "İnişıtiv",
+  "Anlam (TR)": "İlk Hareket, Başlatma, İnsiyatif (Take The Initiative)"
+ },
+ {
+  "S.No": 921,
+  "Kelime (EN)": "Inject",
+  "Okunuş": "İncekt",
+  "Anlam (TR)": "Şırınga Yapmak"
+ },
+ {
+  "S.No": 922,
+  "Kelime (EN)": "Innocent",
+  "Okunuş": "İnısınt",
+  "Anlam (TR)": "Suçsuz, Masum"
+ },
+ {
+  "S.No": 923,
+  "Kelime (EN)": "Insecure",
+  "Okunuş": "İnsikuır",
+  "Anlam (TR)": "Emniyetsiz"
+ },
+ {
+  "S.No": 924,
+  "Kelime (EN)": "Insolvent",
+  "Okunuş": "İnsolvınt",
+  "Anlam (TR)": "Müflis"
+ },
+ {
+  "S.No": 925,
+  "Kelime (EN)": "Inspire",
+  "Okunuş": "İnspayır",
+  "Anlam (TR)": "Akla, Fikre Getirme, Esinleme, İlham Gelmesi"
+ },
+ {
+  "S.No": 926,
+  "Kelime (EN)": "Instant",
+  "Okunuş": "İnstınt",
+  "Anlam (TR)": "Hızlı, Derhal"
+ },
+ {
+  "S.No": 927,
+  "Kelime (EN)": "Insulate",
+  "Okunuş": "İnsuleyt",
+  "Anlam (TR)": "İzole Etmek"
+ },
+ {
+  "S.No": 928,
+  "Kelime (EN)": "Insult",
+  "Okunuş": "İnsalt",
+  "Anlam (TR)": "Hakaret Etme, Onur Kırma"
+ },
+ {
+  "S.No": 929,
+  "Kelime (EN)": "Intangible",
+  "Okunuş": "İntencıbıl",
+  "Anlam (TR)": "Manevi, Maddi Olmayan (Intangible Asset=Maddi Varlık)"
+ },
+ {
+  "S.No": 930,
+  "Kelime (EN)": "Intense",
+  "Okunuş": "İntens",
+  "Anlam (TR)": "Derin Üzüntü, Güçlü Duygu"
+ },
+ {
+  "S.No": 931,
+  "Kelime (EN)": "Intensive",
+  "Okunuş": "İntensiv",
+  "Anlam (TR)": "Yoğun (Labour Intensive:Emek Yoğun)"
+ },
+ {
+  "S.No": 932,
+  "Kelime (EN)": "Interfere",
+  "Okunuş": "İnterfir",
+  "Anlam (TR)": "Karışma, Müdahele Etme, Parazit Yapma (Tv, Radyo)"
+ },
+ {
+  "S.No": 933,
+  "Kelime (EN)": "Intestines",
+  "Okunuş": "İntestinz",
+  "Anlam (TR)": "Bağırsaklar"
+ },
+ {
+  "S.No": 934,
+  "Kelime (EN)": "Invade",
+  "Okunuş": "İnveyd",
+  "Anlam (TR)": "İstila Etmek"
+ },
+ {
+  "S.No": 935,
+  "Kelime (EN)": "Invoice",
+  "Okunuş": "İnvoys",
+  "Anlam (TR)": "Fatura"
+ },
+ {
+  "S.No": 936,
+  "Kelime (EN)": "Involve",
+  "Okunuş": "İnvolv",
+  "Anlam (TR)": "İşe Dalmak, Karışmak, Gerektirmek, İçermek"
+ },
+ {
+  "S.No": 937,
+  "Kelime (EN)": "Ironically",
+  "Okunuş": "Ayronikli",
+  "Anlam (TR)": "Tam Aksi Olma, İnadına (İnadına Tatilde Yağmur Yağdı.)"
+ },
+ {
+  "S.No": 938,
+  "Kelime (EN)": "Irritate",
+  "Okunuş": "İriteyt",
+  "Anlam (TR)": "Kızdırmak, Sinirlendirmek, Tahriş Etmek (Deri Vb.)"
+ },
+ {
+  "S.No": 939,
+  "Kelime (EN)": "Itch",
+  "Okunuş": "İtçi",
+  "Anlam (TR)": "Kaşındırmak"
+ },
+ {
+  "S.No": 940,
+  "Kelime (EN)": "Item",
+  "Okunuş": "Aytım",
+  "Anlam (TR)": "Birim"
+ },
+ {
+  "S.No": 941,
+  "Kelime (EN)": "Jack",
+  "Okunuş": "Cek",
+  "Anlam (TR)": "Kriko, Vale (Oyun Kağıdında), Torpil Yaptırmak"
+ },
+ {
+  "S.No": 942,
+  "Kelime (EN)": "Jackal",
+  "Okunuş": "Cekıl",
+  "Anlam (TR)": "Çakal"
+ },
+ {
+  "S.No": 943,
+  "Kelime (EN)": "Jacket",
+  "Okunuş": "Cekıt",
+  "Anlam (TR)": "Ceket"
+ },
+ {
+  "S.No": 944,
+  "Kelime (EN)": "Jaguar",
+  "Okunuş": "Ceguar",
+  "Anlam (TR)": "Jaguar"
+ },
+ {
+  "S.No": 945,
+  "Kelime (EN)": "Jar",
+  "Okunuş": "Caar",
+  "Anlam (TR)": "Kavanoz"
+ },
+ {
+  "S.No": 946,
+  "Kelime (EN)": "Jeans",
+  "Okunuş": "Ciinz",
+  "Anlam (TR)": "Jin, Kot Pantolon (Pamuklu)"
+ },
+ {
+  "S.No": 947,
+  "Kelime (EN)": "Jelly",
+  "Okunuş": "Celi",
+  "Anlam (TR)": "Jöle"
+ },
+ {
+  "S.No": 948,
+  "Kelime (EN)": "Jellyfish",
+  "Okunuş": "Celifiş",
+  "Anlam (TR)": "Denizanası, Medüs, Su Medüsü"
+ },
+ {
+  "S.No": 949,
+  "Kelime (EN)": "Jockey",
+  "Okunuş": "Cokey",
+  "Anlam (TR)": "Cokey"
+ },
+ {
+  "S.No": 950,
+  "Kelime (EN)": "Jubilee",
+  "Okunuş": "Cubılii",
+  "Anlam (TR)": "Jübile"
+ },
+ {
+  "S.No": 951,
+  "Kelime (EN)": "Keen",
+  "Okunuş": "Kiin",
+  "Anlam (TR)": "Keskin (Keen On:Hoşlanmak)"
+ },
+ {
+  "S.No": 952,
+  "Kelime (EN)": "Ketchup",
+  "Okunuş": "Ketçıp",
+  "Anlam (TR)": "Ketçap"
+ },
+ {
+  "S.No": 953,
+  "Kelime (EN)": "Kidnap",
+  "Okunuş": "Kıdnep",
+  "Anlam (TR)": "Zorla Kaçırmak (İnsan, Hayvan Vb.)"
+ },
+ {
+  "S.No": 954,
+  "Kelime (EN)": "Kidney",
+  "Okunuş": "Kidniy",
+  "Anlam (TR)": "Böbrek"
+ },
+ {
+  "S.No": 955,
+  "Kelime (EN)": "Kin",
+  "Okunuş": "Kin",
+  "Anlam (TR)": "Aile, Akraba"
+ },
+ {
+  "S.No": 956,
+  "Kelime (EN)": "Knight",
+  "Okunuş": "Nayt",
+  "Anlam (TR)": "Silahşör, Şovalye, Satrançta At"
+ },
+ {
+  "S.No": 957,
+  "Kelime (EN)": "Knob",
+  "Okunuş": "Nob",
+  "Anlam (TR)": "Tokmak, Tutacak"
+ },
+ {
+  "S.No": 958,
+  "Kelime (EN)": "Label",
+  "Okunuş": "Leybl",
+  "Anlam (TR)": "Etiket"
+ },
+ {
+  "S.No": 959,
+  "Kelime (EN)": "Laboratory",
+  "Okunuş": "Lıborıtri",
+  "Anlam (TR)": "Laboratuvar"
+ },
+ {
+  "S.No": 960,
+  "Kelime (EN)": "Ladle",
+  "Okunuş": "Leydıl",
+  "Anlam (TR)": "Kepçe (Yemek)"
+ },
+ {
+  "S.No": 961,
+  "Kelime (EN)": "Lamppost",
+  "Okunuş": "Lembpost",
+  "Anlam (TR)": "Sokak Lambası"
+ },
+ {
+  "S.No": 962,
+  "Kelime (EN)": "Lampshade",
+  "Okunuş": "Lempşeyd",
+  "Anlam (TR)": "Abajur"
+ },
+ {
+  "S.No": 963,
+  "Kelime (EN)": "Lane",
+  "Okunuş": "Leyn",
+  "Anlam (TR)": "Dar Yol, Şerit (Oto Yolda Vb.)"
+ },
+ {
+  "S.No": 964,
+  "Kelime (EN)": "Lash",
+  "Okunuş": "Leş",
+  "Anlam (TR)": "Kamçı, Birşeyi Ani Ve Hızlı Sallamak"
+ },
+ {
+  "S.No": 965,
+  "Kelime (EN)": "Launch",
+  "Okunuş": "Lonç",
+  "Anlam (TR)": "Birşeye Başlamak, Roket Fırlatmak"
+ },
+ {
+  "S.No": 966,
+  "Kelime (EN)": "Laundry-Basket",
+  "Okunuş": "Londıribeskıt",
+  "Anlam (TR)": "Çamaşır Sepeti"
+ },
+ {
+  "S.No": 967,
+  "Kelime (EN)": "League",
+  "Okunuş": "Liıg",
+  "Anlam (TR)": "Birlik, Lig"
+ },
+ {
+  "S.No": 968,
+  "Kelime (EN)": "Leak",
+  "Okunuş": "Liik",
+  "Anlam (TR)": "Akıntı, Sızmak"
+ },
+ {
+  "S.No": 969,
+  "Kelime (EN)": "Lease",
+  "Okunuş": "Liis",
+  "Anlam (TR)": "Belirli Bir Zaman İçin Kiralama"
+ },
+ {
+  "S.No": 970,
+  "Kelime (EN)": "Lecture",
+  "Okunuş": "Lekçır",
+  "Anlam (TR)": "Ders, Konferans Vermek"
+ },
+ {
+  "S.No": 971,
+  "Kelime (EN)": "Length",
+  "Okunuş": "Length",
+  "Anlam (TR)": "Uzunluk"
+ },
+ {
+  "S.No": 972,
+  "Kelime (EN)": "Lettuce",
+  "Okunuş": "Letıs",
+  "Anlam (TR)": "Salata, Kıvırcık"
+ },
+ {
+  "S.No": 973,
+  "Kelime (EN)": "Lever",
+  "Okunuş": "Liivır",
+  "Anlam (TR)": "Kaldıraç, Manivala"
+ },
+ {
+  "S.No": 974,
+  "Kelime (EN)": "Liar",
+  "Okunuş": "Layır",
+  "Anlam (TR)": "Yalancı"
+ },
+ {
+  "S.No": 975,
+  "Kelime (EN)": "Lick",
+  "Okunuş": "Lik",
+  "Anlam (TR)": "Yalamak"
+ },
+ {
+  "S.No": 976,
+  "Kelime (EN)": "Lid",
+  "Okunuş": "Lid",
+  "Anlam (TR)": "Kapak"
+ },
+ {
+  "S.No": 977,
+  "Kelime (EN)": "Lighter",
+  "Okunuş": "Laytır",
+  "Anlam (TR)": "Çakmak"
+ },
+ {
+  "S.No": 978,
+  "Kelime (EN)": "Limit",
+  "Okunuş": "Limit",
+  "Anlam (TR)": "Hat, Sınır, Limit"
+ },
+ {
+  "S.No": 979,
+  "Kelime (EN)": "Liquidate",
+  "Okunuş": "Likvideyt",
+  "Anlam (TR)": "Tasfiye Etmek, Öldürme, Kurtulmak, Başından Atmak"
+ },
+ {
+  "S.No": 980,
+  "Kelime (EN)": "Literature",
+  "Okunuş": "Litricır",
+  "Anlam (TR)": "Edebiyat"
+ },
+ {
+  "S.No": 981,
+  "Kelime (EN)": "Litter",
+  "Okunuş": "Litır",
+  "Anlam (TR)": "Çöp, Dağınıklık"
+ },
+ {
+  "S.No": 982,
+  "Kelime (EN)": "Liver",
+  "Okunuş": "Livır",
+  "Anlam (TR)": "Karaciğer"
+ },
+ {
+  "S.No": 983,
+  "Kelime (EN)": "Loaf",
+  "Okunuş": "Lof",
+  "Anlam (TR)": "Bütün Ekmek, Vakti Boşa Geçirmek"
+ },
+ {
+  "S.No": 984,
+  "Kelime (EN)": "Loan",
+  "Okunuş": "Lon",
+  "Anlam (TR)": "Ödünç Vermek, Borç Vermek, Borç"
+ },
+ {
+  "S.No": 985,
+  "Kelime (EN)": "Lobster",
+  "Okunuş": "Lobstır",
+  "Anlam (TR)": "İstakoz"
+ },
+ {
+  "S.No": 986,
+  "Kelime (EN)": "Locate",
+  "Okunuş": "Lokeyt",
+  "Anlam (TR)": "Kurmak, Yerleştirmek"
+ },
+ {
+  "S.No": 987,
+  "Kelime (EN)": "Lonely",
+  "Okunuş": "Lanliy",
+  "Anlam (TR)": "Yalnız, Kimsesiz"
+ },
+ {
+  "S.No": 988,
+  "Kelime (EN)": "Lorry",
+  "Okunuş": "Lori",
+  "Anlam (TR)": "Kamyon"
+ },
+ {
+  "S.No": 989,
+  "Kelime (EN)": "Loyal",
+  "Okunuş": "Loyıl",
+  "Anlam (TR)": "Sadık"
+ },
+ {
+  "S.No": 990,
+  "Kelime (EN)": "Loyalty",
+  "Okunuş": "Loyıltiy",
+  "Anlam (TR)": "Sadakat, Bağlılık"
+ },
+ {
+  "S.No": 991,
+  "Kelime (EN)": "Magazine",
+  "Okunuş": "Magızin",
+  "Anlam (TR)": "Silah Deposu, Magazin, Şarjür (Silahın)"
+ },
+ {
+  "S.No": 992,
+  "Kelime (EN)": "Magnet",
+  "Okunuş": "Magnit",
+  "Anlam (TR)": "Mıknatıs"
+ },
+ {
+  "S.No": 993,
+  "Kelime (EN)": "Magnificent",
+  "Okunuş": "Megnıfısınt",
+  "Anlam (TR)": "Azamet, İhtişam"
+ },
+ {
+  "S.No": 994,
+  "Kelime (EN)": "Magnifying-Glass",
+  "Okunuş": "Megnıfaing-Glass",
+  "Anlam (TR)": "Büyüteç"
+ },
+ {
+  "S.No": 995,
+  "Kelime (EN)": "Maid",
+  "Okunuş": "Meyd",
+  "Anlam (TR)": "Kadın Hizmetçi"
+ },
+ {
+  "S.No": 996,
+  "Kelime (EN)": "Maintain",
+  "Okunuş": "Meynteyn",
+  "Anlam (TR)": "Bakım Onarım, Eski Halinde Koruma, Destekleme"
+ },
+ {
+  "S.No": 997,
+  "Kelime (EN)": "Major",
+  "Okunuş": "Mecır",
+  "Anlam (TR)": "Büyük, Önemli, Binbaşı (Orduda)"
+ },
+ {
+  "S.No": 998,
+  "Kelime (EN)": "Majority",
+  "Okunuş": "Mıcorıti",
+  "Anlam (TR)": "Çoğunluk"
+ },
+ {
+  "S.No": 999,
+  "Kelime (EN)": "Maniac",
+  "Okunuş": "Meniyak",
+  "Anlam (TR)": "Manyak"
+ },
+ {
+  "S.No": 1000,
+  "Kelime (EN)": "Manual",
+  "Okunuş": "Menyul",
+  "Anlam (TR)": "El İle Yapılan"
+ },
+ {
+  "S.No": 1001,
+  "Kelime (EN)": "Target",
+  "Okunuş": "Tergıt",
+  "Anlam (TR)": "Hedef"
+ },
+ {
+  "S.No": 1002,
+  "Kelime (EN)": "Tariff",
+  "Okunuş": "Terif",
+  "Anlam (TR)": "Tarife, Fiat Listesi"
+ },
+ {
+  "S.No": 1003,
+  "Kelime (EN)": "Tart",
+  "Okunuş": "Tart",
+  "Anlam (TR)": "Turta, Tart, Pasta, Asit Tadı, Sokak Kadını, Fahişe"
+ },
+ {
+  "S.No": 1004,
+  "Kelime (EN)": "Tease",
+  "Okunuş": "Tiiz",
+  "Anlam (TR)": "Kızdırma, Yüz Verip Sonra Sırt Çevirme, Kabartma (Saç)"
+ },
+ {
+  "S.No": 1005,
+  "Kelime (EN)": "Technique",
+  "Okunuş": "Teknik",
+  "Anlam (TR)": "Teknik"
+ },
+ {
+  "S.No": 1006,
+  "Kelime (EN)": "Teenager",
+  "Okunuş": "Tiineçır",
+  "Anlam (TR)": "13-19 Yaş Arası"
+ },
+ {
+  "S.No": 1007,
+  "Kelime (EN)": "Urban",
+  "Okunuş": "Ööbın",
+  "Anlam (TR)": "Şehirsel, Kente Ait (Urban Life: Şehirsel Yaşam)"
+ },
+ {
+  "S.No": 1008,
+  "Kelime (EN)": "V.I.P.",
+  "Okunuş": "Viaypi",
+  "Anlam (TR)": "(Very Important Person), Çok Önemli Kişi"
+ },
+ {
+  "S.No": 1009,
+  "Kelime (EN)": "Vacation",
+  "Okunuş": "Vekeyşın",
+  "Anlam (TR)": "Tatil"
+ },
+ {
+  "S.No": 1010,
+  "Kelime (EN)": "Vacuum",
+  "Okunuş": "Cleaner",
+  "Anlam (TR)": "Vakuum Klinır Elektrik Süpürgesi"
+ },
+ {
+  "S.No": 1011,
+  "Kelime (EN)": "Van",
+  "Okunuş": "Ven",
+  "Anlam (TR)": "Minibüs"
+ },
+ {
+  "S.No": 1012,
+  "Kelime (EN)": "Vanilla",
+  "Okunuş": "Venilı",
+  "Anlam (TR)": "Vanilya"
+ },
+ {
+  "S.No": 1013,
+  "Kelime (EN)": "Vaporize",
+  "Okunuş": "Veipırayz",
+  "Anlam (TR)": "Buharlaşmak"
+ },
+ {
+  "S.No": 1014,
+  "Kelime (EN)": "Vase",
+  "Okunuş": "Vaaz",
+  "Anlam (TR)": "Vazo"
+ },
+ {
+  "S.No": 1015,
+  "Kelime (EN)": "Veil",
+  "Okunuş": "Veil",
+  "Anlam (TR)": "Duvak"
+ },
+ {
+  "S.No": 1016,
+  "Kelime (EN)": "Vein",
+  "Okunuş": "Veyn",
+  "Anlam (TR)": "Damar"
+ },
+ {
+  "S.No": 1017,
+  "Kelime (EN)": "Velvet",
+  "Okunuş": "Velvıt",
+  "Anlam (TR)": "Kadife"
+ },
+ {
+  "S.No": 1018,
+  "Kelime (EN)": "Venture",
+  "Okunuş": "Vençır",
+  "Anlam (TR)": "Macera, Risk (Genelde İş Hayatında)"
+ },
+ {
+  "S.No": 1019,
+  "Kelime (EN)": "Verb",
+  "Okunuş": "Vörb",
+  "Anlam (TR)": "Fiil"
+ },
+ {
+  "S.No": 1020,
+  "Kelime (EN)": "Verdict",
+  "Okunuş": "Vördikt",
+  "Anlam (TR)": "Hüküm"
+ },
+ {
+  "S.No": 1021,
+  "Kelime (EN)": "Vertical",
+  "Okunuş": "Vörtıkıl",
+  "Anlam (TR)": "Dikey"
+ },
+ {
+  "S.No": 1022,
+  "Kelime (EN)": "Vest",
+  "Okunuş": "Vest",
+  "Anlam (TR)": "Atlet, Fanila"
+ },
+ {
+  "S.No": 1023,
+  "Kelime (EN)": "Vet",
+  "Okunuş": "Vet",
+  "Anlam (TR)": "Veteriner"
+ },
+ {
+  "S.No": 1024,
+  "Kelime (EN)": "Via",
+  "Okunuş": "Vaı",
+  "Anlam (TR)": "Geçerek, Oradan (We Go From London To Van Via Paris.)"
+ },
+ {
+  "S.No": 1025,
+  "Kelime (EN)": "Viable",
+  "Okunuş": "Vaıbıl",
+  "Anlam (TR)": "Geçerli"
+ },
+ {
+  "S.No": 1026,
+  "Kelime (EN)": "Vice",
+  "Okunuş": "Vays",
+  "Anlam (TR)": "Yardımcı, Liderin Yardımcısı, Mengene"
+ },
+ {
+  "S.No": 1027,
+  "Kelime (EN)": "Vicious",
+  "Okunuş": "Circle",
+  "Anlam (TR)": "Vişıs Sörkıl Kısır Döngü"
+ },
+ {
+  "S.No": 1028,
+  "Kelime (EN)": "Victimize",
+  "Okunuş": "Viktımayz",
+  "Anlam (TR)": "Kurban Etmek"
+ },
+ {
+  "S.No": 1029,
+  "Kelime (EN)": "Vinegar",
+  "Okunuş": "Vinıgır",
+  "Anlam (TR)": "Sirke"
+ },
+ {
+  "S.No": 1030,
+  "Kelime (EN)": "Violin",
+  "Okunuş": "Vaılın",
+  "Anlam (TR)": "Keman"
+ },
+ {
+  "S.No": 1031,
+  "Kelime (EN)": "Vital",
+  "Okunuş": "Vaytıl",
+  "Anlam (TR)": "Çok Önenemli"
+ },
+ {
+  "S.No": 1032,
+  "Kelime (EN)": "Volcano",
+  "Okunuş": "Volkeno",
+  "Anlam (TR)": "Volkan, Yanardağ"
+ },
+ {
+  "S.No": 1033,
+  "Kelime (EN)": "Volleyball",
+  "Okunuş": "Volıbol",
+  "Anlam (TR)": "Voleybol"
+ },
+ {
+  "S.No": 1034,
+  "Kelime (EN)": "Voluntary",
+  "Okunuş": "Volıntri",
+  "Anlam (TR)": "Gönüllü"
+ },
+ {
+  "S.No": 1035,
+  "Kelime (EN)": "Vomit",
+  "Okunuş": "Vamit",
+  "Anlam (TR)": "Kusmak"
+ },
+ {
+  "S.No": 1036,
+  "Kelime (EN)": "Vowel",
+  "Okunuş": "Vavıl",
+  "Anlam (TR)": "Sesli Harf (A, E, İ)"
+ },
+ {
+  "S.No": 1037,
+  "Kelime (EN)": "Vulnerable",
+  "Okunuş": "Valnıbıl",
+  "Anlam (TR)": "Zayıf, Korumasız"
+ },
+ {
+  "S.No": 1038,
+  "Kelime (EN)": "Vulture",
+  "Okunuş": "Valçır",
+  "Anlam (TR)": "Akbaba, Haris Kimse"
+ },
+ {
+  "S.No": 1039,
+  "Kelime (EN)": "Wager",
+  "Okunuş": "Wacır",
+  "Anlam (TR)": "İddiaya Girmek"
+ },
+ {
+  "S.No": 1040,
+  "Kelime (EN)": "Wagon",
+  "Okunuş": "Wegın",
+  "Anlam (TR)": "Yük Vagonu, At Arabası"
+ },
+ {
+  "S.No": 1041,
+  "Kelime (EN)": "Waist",
+  "Okunuş": "Weyst",
+  "Anlam (TR)": "Bel"
+ },
+ {
+  "S.No": 1042,
+  "Kelime (EN)": "Waistcoat",
+  "Okunuş": "Weystkot",
+  "Anlam (TR)": "Yelek"
+ },
+ {
+  "S.No": 1043,
+  "Kelime (EN)": "Wallet",
+  "Okunuş": "Walıt",
+  "Anlam (TR)": "Cüzdan"
+ },
+ {
+  "S.No": 1044,
+  "Kelime (EN)": "Walnut",
+  "Okunuş": "Wolnat",
+  "Anlam (TR)": "Ceviz"
+ },
+ {
+  "S.No": 1045,
+  "Kelime (EN)": "Warder",
+  "Okunuş": "Woodır",
+  "Anlam (TR)": "Bekçi, Muhafız, Gardiyan"
+ },
+ {
+  "S.No": 1046,
+  "Kelime (EN)": "Wardrobe",
+  "Okunuş": "Wordroop",
+  "Anlam (TR)": "Gardrop, Büyük Dolap"
+ },
+ {
+  "S.No": 1047,
+  "Kelime (EN)": "Ware",
+  "Okunuş": "Weyır",
+  "Anlam (TR)": "Eşya (Kitchen Ware Vb.)"
+ },
+ {
+  "S.No": 1048,
+  "Kelime (EN)": "Warehouse",
+  "Okunuş": "Weyrhaus",
+  "Anlam (TR)": "Depo"
+ },
+ {
+  "S.No": 1049,
+  "Kelime (EN)": "Warrant",
+  "Okunuş": "Warınt",
+  "Anlam (TR)": "Garanti"
+ },
+ {
+  "S.No": 1050,
+  "Kelime (EN)": "Wasp",
+  "Okunuş": "Wasp",
+  "Anlam (TR)": "Arı (Bal Arısı Değil)"
+ },
+ {
+  "S.No": 1051,
+  "Kelime (EN)": "Water",
+  "Okunuş": "Proof",
+  "Anlam (TR)": "Wotır Pruf Su Geçirmeyen"
+ },
+ {
+  "S.No": 1052,
+  "Kelime (EN)": "Water-Colours",
+  "Okunuş": "Wotır",
+  "Anlam (TR)": "Kolırs Sulu Boya"
+ },
+ {
+  "S.No": 1053,
+  "Kelime (EN)": "Whale",
+  "Okunuş": "Weyl",
+  "Anlam (TR)": "Balina"
+ },
+ {
+  "S.No": 1054,
+  "Kelime (EN)": "What",
+  "Okunuş": "If",
+  "Anlam (TR)": "Wat İf Ne Olurdu.."
+ },
+ {
+  "S.No": 1055,
+  "Kelime (EN)": "What's",
+  "Okunuş": "Its",
+  "Anlam (TR)": "(His\/Her) Name Wats Its Neydi O.. (Birisinin Adını Unutma)"
+ },
+ {
+  "S.No": 1056,
+  "Kelime (EN)": "What's",
+  "Okunuş": "More",
+  "Anlam (TR)": "Wats Mor Bunun Yanısıra, Üstelik"
+ },
+ {
+  "S.No": 1057,
+  "Kelime (EN)": "What's",
+  "Okunuş": "What",
+  "Anlam (TR)": "Wats Wat İşin Önemini Bilmek (I Know What's What)"
+ },
+ {
+  "S.No": 1058,
+  "Kelime (EN)": "Wheel",
+  "Okunuş": "Wiil",
+  "Anlam (TR)": "Tekerlek, Çark, Tekerlekli Bir Şeyi Elle İtmek"
+ },
+ {
+  "S.No": 1059,
+  "Kelime (EN)": "Whim",
+  "Okunuş": "Whim",
+  "Anlam (TR)": "Kapris"
+ },
+ {
+  "S.No": 1060,
+  "Kelime (EN)": "Whisper",
+  "Okunuş": "Wispır",
+  "Anlam (TR)": "Fısıldamak, Fısıldaşmak"
+ },
+ {
+  "S.No": 1061,
+  "Kelime (EN)": "Wind",
+  "Okunuş": "Screen",
+  "Anlam (TR)": "Wind Skriin Araba Ön Camı"
+ },
+ {
+  "S.No": 1062,
+  "Kelime (EN)": "Windpipe",
+  "Okunuş": "Windpayp",
+  "Anlam (TR)": "Nefes Borusu"
+ },
+ {
+  "S.No": 1063,
+  "Kelime (EN)": "Windscreen",
+  "Okunuş": "Wiper",
+  "Anlam (TR)": "Windskriin Way Silecek"
+ },
+ {
+  "S.No": 1064,
+  "Kelime (EN)": "Wing",
+  "Okunuş": "Wing",
+  "Anlam (TR)": "Kanat (Kuş, Uçak) (Left Wing:Sol Kesimi)"
+ },
+ {
+  "S.No": 1065,
+  "Kelime (EN)": "Wisdom",
+  "Okunuş": "Wizdım",
+  "Anlam (TR)": "Akıl"
+ },
+ {
+  "S.No": 1066,
+  "Kelime (EN)": "Witch",
+  "Okunuş": "Wiç",
+  "Anlam (TR)": "Cadı"
+ },
+ {
+  "S.No": 1067,
+  "Kelime (EN)": "Worship",
+  "Okunuş": "Wörşip",
+  "Anlam (TR)": "Tapmak, Tapınmak, İbadet, Hayranlık, Saygı"
+ },
+ {
+  "S.No": 1068,
+  "Kelime (EN)": "Wrist",
+  "Okunuş": "Rist",
+  "Anlam (TR)": "Bilek"
+ },
+ {
+  "S.No": 1069,
+  "Kelime (EN)": "Zoom",
+  "Okunuş": "Zum",
+  "Anlam (TR)": "Yaklaştırmak"
+ },
+ {
+  "S.No": 1070,
+  "Kelime (EN)": "Qualified",
+  "Okunuş": "Kwolifayd",
+  "Anlam (TR)": "Ehliyetli, Kalifiye"
+ },
+ {
+  "S.No": 1071,
+  "Kelime (EN)": "Quota",
+  "Okunuş": "Kwotı",
+  "Anlam (TR)": "Kota, Kontenjan"
+ },
+ {
+  "S.No": 1072,
+  "Kelime (EN)": "Quote",
+  "Okunuş": "Kwot",
+  "Anlam (TR)": "Aktarma, Söyleme"
+ },
+ {
+  "S.No": 1073,
+  "Kelime (EN)": "Racket",
+  "Okunuş": "Rekit",
+  "Anlam (TR)": "Raket"
+ },
+ {
+  "S.No": 1074,
+  "Kelime (EN)": "Radar",
+  "Okunuş": "Reydır",
+  "Anlam (TR)": "Radar"
+ },
+ {
+  "S.No": 1075,
+  "Kelime (EN)": "Railing",
+  "Okunuş": "Reiling",
+  "Anlam (TR)": "Bahce Parmaklıkları"
+ },
+ {
+  "S.No": 1076,
+  "Kelime (EN)": "Ram",
+  "Okunuş": "Rem",
+  "Anlam (TR)": "Koç, Vurmak, Toslamak"
+ },
+ {
+  "S.No": 1077,
+  "Kelime (EN)": "Rash",
+  "Okunuş": "Raş",
+  "Anlam (TR)": "Hızlı, Acele, Çil"
+ },
+ {
+  "S.No": 1078,
+  "Kelime (EN)": "Rat",
+  "Okunuş": "Ret",
+  "Anlam (TR)": "Sıçan"
+ },
+ {
+  "S.No": 1079,
+  "Kelime (EN)": "Rear",
+  "Okunuş": "Rıır",
+  "Anlam (TR)": "Yetiştirmek (İnsan, Kuş, Bitki), Arka, Arka Taraf"
+ },
+ {
+  "S.No": 1080,
+  "Kelime (EN)": "Recession",
+  "Okunuş": "Riseşin",
+  "Anlam (TR)": "Duraklama, Gerileme, Ekonomide Durgunluk"
+ },
+ {
+  "S.No": 1081,
+  "Kelime (EN)": "Recipe",
+  "Okunuş": "Resipi",
+  "Anlam (TR)": "Yemek Tarifi"
+ },
+ {
+  "S.No": 1082,
+  "Kelime (EN)": "Recollect",
+  "Okunuş": "Rekılekt",
+  "Anlam (TR)": "Hatırlamak"
+ },
+ {
+  "S.No": 1083,
+  "Kelime (EN)": "Reconcile",
+  "Okunuş": "Rekınsaıl",
+  "Anlam (TR)": "Uzlaşma, Anlaşma Yapmak"
+ },
+ {
+  "S.No": 1084,
+  "Kelime (EN)": "Reconciliation",
+  "Okunuş": "Rekınsilieyşin",
+  "Anlam (TR)": "Uzlaşma"
+ },
+ {
+  "S.No": 1085,
+  "Kelime (EN)": "Referee",
+  "Okunuş": "Refiri",
+  "Anlam (TR)": "Hakem"
+ },
+ {
+  "S.No": 1086,
+  "Kelime (EN)": "Singular",
+  "Okunuş": "Singulır",
+  "Anlam (TR)": "Acaip, Tek, Eşsiz"
+ },
+ {
+  "S.No": 1087,
+  "Kelime (EN)": "Siren",
+  "Okunuş": "Saırın",
+  "Anlam (TR)": "Siren"
+ },
+ {
+  "S.No": 1088,
+  "Kelime (EN)": "Skim",
+  "Okunuş": "Skim",
+  "Anlam (TR)": "Köpük, Yağını Almak (Süt, Yoğurt), Ana Fikri Almak"
+ },
+ {
+  "S.No": 1089,
+  "Kelime (EN)": "Skull",
+  "Okunuş": "Skal",
+  "Anlam (TR)": "Kafatası"
+ },
+ {
+  "S.No": 1090,
+  "Kelime (EN)": "Slice",
+  "Okunuş": "Slays",
+  "Anlam (TR)": "Dilim, Dilimlemek"
+ },
+ {
+  "S.No": 1091,
+  "Kelime (EN)": "Slipper",
+  "Okunuş": "Slipır",
+  "Anlam (TR)": "Terlik"
+ },
+ {
+  "S.No": 1092,
+  "Kelime (EN)": "Slot",
+  "Okunuş": "Slot",
+  "Anlam (TR)": "Uzun, Düz Delik, Boşluk, Jeton Koyma Yeri Vb."
+ },
+ {
+  "S.No": 1093,
+  "Kelime (EN)": "Smart",
+  "Okunuş": "Smart",
+  "Anlam (TR)": "Akıllı, Açıkgöz, Şık"
+ },
+ {
+  "S.No": 1094,
+  "Kelime (EN)": "Smuggle",
+  "Okunuş": "Smagıl",
+  "Anlam (TR)": "Kaçakçılık (Gümrük, İçki, Esrar V.B.)"
+ },
+ {
+  "S.No": 1095,
+  "Kelime (EN)": "Snack",
+  "Okunuş": "Snek",
+  "Anlam (TR)": "Küçük, Hızlı Yenilen Yemek"
+ },
+ {
+  "S.No": 1096,
+  "Kelime (EN)": "Snag",
+  "Okunuş": "Sneg",
+  "Anlam (TR)": "Pürüz"
+ },
+ {
+  "S.No": 1097,
+  "Kelime (EN)": "Snub",
+  "Okunuş": "Snab",
+  "Anlam (TR)": "Küçümsemek, Hakir Görmek"
+ },
+ {
+  "S.No": 1098,
+  "Kelime (EN)": "So",
+  "Okunuş": "Far",
+  "Anlam (TR)": "So Far Şimdiye Kadar (=Up To Now)"
+ },
+ {
+  "S.No": 1099,
+  "Kelime (EN)": "Soak",
+  "Okunuş": "Sok",
+  "Anlam (TR)": "Islatmak"
+ },
+ {
+  "S.No": 1100,
+  "Kelime (EN)": "Soccer",
+  "Okunuş": "Sokır",
+  "Anlam (TR)": "Futbol"
+ },
+ {
+  "S.No": 1101,
+  "Kelime (EN)": "Social",
+  "Okunuş": "Soşıl",
+  "Anlam (TR)": "Sosyal"
+ },
+ {
+  "S.No": 1102,
+  "Kelime (EN)": "Sock",
+  "Okunuş": "Sak",
+  "Anlam (TR)": "Çorap, Vurmak, Kırmak, Put A Sock In It = Susmak"
+ },
+ {
+  "S.No": 1103,
+  "Kelime (EN)": "Solidarity",
+  "Okunuş": "Soliderıti",
+  "Anlam (TR)": "Dayanışma"
+ },
+ {
+  "S.No": 1104,
+  "Kelime (EN)": "Sophisticated",
+  "Okunuş": "Sofistikeyt",
+  "Anlam (TR)": "İncelikli Sosyal Hayattan Bilgisi Olan, Ukala, Karışık"
+ },
+ {
+  "S.No": 1105,
+  "Kelime (EN)": "Souvenir",
+  "Okunuş": "Suuvenır",
+  "Anlam (TR)": "Hatıra"
+ },
+ {
+  "S.No": 1106,
+  "Kelime (EN)": "Span",
+  "Okunuş": "Spen",
+  "Anlam (TR)": "İki Limit Arasındaki Şey"
+ },
+ {
+  "S.No": 1107,
+  "Kelime (EN)": "Spanner",
+  "Okunuş": "Spenir",
+  "Anlam (TR)": "Somun Sıkma Aleti (Adjustable Spanner=İngiliz Anahtar)"
+ },
+ {
+  "S.No": 1108,
+  "Kelime (EN)": "Spectacular",
+  "Okunuş": "Spektıkulır",
+  "Anlam (TR)": "Görülmeye Değer"
+ },
+ {
+  "S.No": 1109,
+  "Kelime (EN)": "Spectator",
+  "Okunuş": "Spekteytır",
+  "Anlam (TR)": "İzleyici (Maç Vb.)"
+ },
+ {
+  "S.No": 1110,
+  "Kelime (EN)": "Speedometer",
+  "Okunuş": "Spidamıtır",
+  "Anlam (TR)": "Hızölçer"
+ },
+ {
+  "S.No": 1111,
+  "Kelime (EN)": "Spice",
+  "Okunuş": "Spays",
+  "Anlam (TR)": "Baharat"
+ },
+ {
+  "S.No": 1112,
+  "Kelime (EN)": "Spider",
+  "Okunuş": "Spaydır",
+  "Anlam (TR)": "Örümcek"
+ },
+ {
+  "S.No": 1113,
+  "Kelime (EN)": "Spill",
+  "Okunuş": "Spil",
+  "Anlam (TR)": "Dökmek, Saçmak (Sıvı)"
+ },
+ {
+  "S.No": 1114,
+  "Kelime (EN)": "Spiral",
+  "Okunuş": "Spiral",
+  "Anlam (TR)": "Spiral"
+ },
+ {
+  "S.No": 1115,
+  "Kelime (EN)": "Spit",
+  "Okunuş": "Spit",
+  "Anlam (TR)": "Tükürmek"
+ },
+ {
+  "S.No": 1116,
+  "Kelime (EN)": "Splash",
+  "Okunuş": "Splaş",
+  "Anlam (TR)": "Sıçratma"
+ },
+ {
+  "S.No": 1117,
+  "Kelime (EN)": "Squash",
+  "Okunuş": "Skwaş",
+  "Anlam (TR)": "Bir Çeşit Oyun, Sıkışmak"
+ },
+ {
+  "S.No": 1118,
+  "Kelime (EN)": "Squeeze",
+  "Okunuş": "Skwiiz",
+  "Anlam (TR)": "Sıkışmak, Sıkıştırmak, Sıkmak"
+ },
+ {
+  "S.No": 1119,
+  "Kelime (EN)": "Stabilize",
+  "Okunuş": "Stebilayz",
+  "Anlam (TR)": "Dengeleme, Saptama"
+ },
+ {
+  "S.No": 1120,
+  "Kelime (EN)": "Stable",
+  "Okunuş": "Sıteybıl",
+  "Anlam (TR)": "Ahır, İstikrarlı (Stable Government)"
+ },
+ {
+  "S.No": 1121,
+  "Kelime (EN)": "Stadium",
+  "Okunuş": "Stedyum",
+  "Anlam (TR)": "Stadyum"
+ },
+ {
+  "S.No": 1122,
+  "Kelime (EN)": "Stall",
+  "Okunuş": "Stool",
+  "Anlam (TR)": "Küçük Dükkan, Tezgah, Vakit Kazanma"
+ },
+ {
+  "S.No": 1123,
+  "Kelime (EN)": "Stapler",
+  "Okunuş": "Steipılr",
+  "Anlam (TR)": "Zımba (Tel)"
+ },
+ {
+  "S.No": 1124,
+  "Kelime (EN)": "Stationery",
+  "Okunuş": "Steyşınery",
+  "Anlam (TR)": "Kırtasiye"
+ },
+ {
+  "S.No": 1125,
+  "Kelime (EN)": "Statue",
+  "Okunuş": "Statüü",
+  "Anlam (TR)": "Heykel"
+ },
+ {
+  "S.No": 1126,
+  "Kelime (EN)": "Steak",
+  "Okunuş": "Steyk",
+  "Anlam (TR)": "Bonfile"
+ },
+ {
+  "S.No": 1127,
+  "Kelime (EN)": "Steel",
+  "Okunuş": "Stiil",
+  "Anlam (TR)": "Çelik, Büyük Güç"
+ },
+ {
+  "S.No": 1128,
+  "Kelime (EN)": "Steep",
+  "Okunuş": "Stiip",
+  "Anlam (TR)": "Hızlı Yükselme Veya Düşme, Çok Fazla"
+ },
+ {
+  "S.No": 1129,
+  "Kelime (EN)": "Step",
+  "Okunuş": "Child",
+  "Anlam (TR)": "Step Çayld Üvey Çocuk"
+ },
+ {
+  "S.No": 1130,
+  "Kelime (EN)": "Sterile",
+  "Okunuş": "Sterayl",
+  "Anlam (TR)": "Ameliyatla Kısır Etmek, Bakteri Kısırlaştırma"
+ },
+ {
+  "S.No": 1131,
+  "Kelime (EN)": "Sterilize",
+  "Okunuş": "Sterilayz",
+  "Anlam (TR)": "Mikroplardan Arıtma"
+ },
+ {
+  "S.No": 1132,
+  "Kelime (EN)": "Stethoscope",
+  "Okunuş": "Stethıskop",
+  "Anlam (TR)": "Göğüs Dinleme Cihazı, Steteskop"
+ },
+ {
+  "S.No": 1133,
+  "Kelime (EN)": "Steward",
+  "Okunuş": "Stüvıd",
+  "Anlam (TR)": "Erkek Hostes, Kahya (Çiftlik Vb.)"
+ },
+ {
+  "S.No": 1134,
+  "Kelime (EN)": "Stock",
+  "Okunuş": "Certificate",
+  "Anlam (TR)": "Stok Sertifikeyt Hisse Senedi"
+ },
+ {
+  "S.No": 1135,
+  "Kelime (EN)": "Stool",
+  "Okunuş": "Stuul",
+  "Anlam (TR)": "Tabure"
+ },
+ {
+  "S.No": 1136,
+  "Kelime (EN)": "Storm",
+  "Okunuş": "Stoom",
+  "Anlam (TR)": "Fırtına"
+ },
+ {
+  "S.No": 1137,
+  "Kelime (EN)": "Strain",
+  "Okunuş": "Streyn",
+  "Anlam (TR)": "Germek, Süzmek, İnciltmek, Çok Güç, Zor"
+ },
+ {
+  "S.No": 1138,
+  "Kelime (EN)": "Strainer",
+  "Okunuş": "Streynır",
+  "Anlam (TR)": "Süzgeç"
+ },
+ {
+  "S.No": 1139,
+  "Kelime (EN)": "Strap",
+  "Okunuş": "Strep",
+  "Anlam (TR)": "Tutacak, Askı (Elbise, Ayakkabı)"
+ },
+ {
+  "S.No": 1140,
+  "Kelime (EN)": "Stretcher",
+  "Okunuş": "Streçır",
+  "Anlam (TR)": "Sedye"
+ },
+ {
+  "S.No": 1141,
+  "Kelime (EN)": "Structure",
+  "Okunuş": "Strakçır",
+  "Anlam (TR)": "Yapı"
+ },
+ {
+  "S.No": 1142,
+  "Kelime (EN)": "Studio",
+  "Okunuş": "Stüudio",
+  "Anlam (TR)": "Sütüdyo"
+ },
+ {
+  "S.No": 1143,
+  "Kelime (EN)": "Stutter",
+  "Okunuş": "Statır",
+  "Anlam (TR)": "Kekelemek, Kekeme"
+ },
+ {
+  "S.No": 1144,
+  "Kelime (EN)": "Style",
+  "Okunuş": "Stayl",
+  "Anlam (TR)": "Sitil"
+ },
+ {
+  "S.No": 1145,
+  "Kelime (EN)": "Submit",
+  "Okunuş": "Sıbmit",
+  "Anlam (TR)": "Reyine, Onamasına Bırakma, Teslim Olma, Boyun Eğme"
+ },
+ {
+  "S.No": 1146,
+  "Kelime (EN)": "Subscribe",
+  "Okunuş": "Sebskrayb",
+  "Anlam (TR)": "Abone Parası Ödeme, Sürekli Para Yardımı Yapmak"
+ },
+ {
+  "S.No": 1147,
+  "Kelime (EN)": "Subsidize",
+  "Okunuş": "Sabsidayz",
+  "Anlam (TR)": "Yardım Etme (In School You Can Buy Subsidized Meats)"
+ },
+ {
+  "S.No": 1148,
+  "Kelime (EN)": "Subsidy",
+  "Okunuş": "Sabsidiy",
+  "Anlam (TR)": "Yardım, Sübvansiyon (Devletten)"
+ },
+ {
+  "S.No": 1149,
+  "Kelime (EN)": "Substance",
+  "Okunuş": "Sabstıns",
+  "Anlam (TR)": "Madde, Cevher"
+ },
+ {
+  "S.No": 1150,
+  "Kelime (EN)": "Substitute",
+  "Okunuş": "Sabstitüvt",
+  "Anlam (TR)": "Vekil Tayin Etme, Yerine Geçme"
+ },
+ {
+  "S.No": 1151,
+  "Kelime (EN)": "Subtract",
+  "Okunuş": "Sabtrekt",
+  "Anlam (TR)": "Çıkarmak (6-3=3)"
+ },
+ {
+  "S.No": 1152,
+  "Kelime (EN)": "Sufficient",
+  "Okunuş": "Sefişınt",
+  "Anlam (TR)": "Yeterince"
+ },
+ {
+  "S.No": 1153,
+  "Kelime (EN)": "Suicide",
+  "Okunuş": "Suisayd",
+  "Anlam (TR)": "İntihar (Commit Suicide: İntihar Etmek)"
+ },
+ {
+  "S.No": 1154,
+  "Kelime (EN)": "Suitcase",
+  "Okunuş": "Suitkeys",
+  "Anlam (TR)": "Bavul (Elbise İçin)"
+ },
+ {
+  "S.No": 1155,
+  "Kelime (EN)": "Summary",
+  "Okunuş": "Samiri",
+  "Anlam (TR)": "Özet"
+ },
+ {
+  "S.No": 1156,
+  "Kelime (EN)": "Summit",
+  "Okunuş": "Samit",
+  "Anlam (TR)": "Zirve"
+ },
+ {
+  "S.No": 1157,
+  "Kelime (EN)": "Sunset",
+  "Okunuş": "Sanset",
+  "Anlam (TR)": "Güneşin Batışı"
+ },
+ {
+  "S.No": 1158,
+  "Kelime (EN)": "Superior",
+  "Okunuş": "Süperiyır",
+  "Anlam (TR)": "Daha İyi, Önemli, Akıllı"
+ },
+ {
+  "S.No": 1159,
+  "Kelime (EN)": "Supervise",
+  "Okunuş": "Süpervayz",
+  "Anlam (TR)": "Denetleme, Gözlem"
+ },
+ {
+  "S.No": 1160,
+  "Kelime (EN)": "Supplies",
+  "Okunuş": "Sıplayz",
+  "Anlam (TR)": "Erzak, Mal"
+ },
+ {
+  "S.No": 1161,
+  "Kelime (EN)": "Suppress",
+  "Okunuş": "Sıpres",
+  "Anlam (TR)": "Baskı Altına Alma, Sindirme, Yayınlanmasını Önleme"
+ },
+ {
+  "S.No": 1162,
+  "Kelime (EN)": "Supreme",
+  "Okunuş": "Süupriim",
+  "Anlam (TR)": "Yüce, Üstün"
+ },
+ {
+  "S.No": 1163,
+  "Kelime (EN)": "Surgeon",
+  "Okunuş": "Söcın",
+  "Anlam (TR)": "Cerrah"
+ },
+ {
+  "S.No": 1164,
+  "Kelime (EN)": "Surgery",
+  "Okunuş": "Söcırı",
+  "Anlam (TR)": "Ameliyat"
+ },
+ {
+  "S.No": 1165,
+  "Kelime (EN)": "Surrender",
+  "Okunuş": "Sırendır",
+  "Anlam (TR)": "Teslim Olmak (To Yield)"
+ },
+ {
+  "S.No": 1166,
+  "Kelime (EN)": "Suspend",
+  "Okunuş": "Sıspend",
+  "Anlam (TR)": "Askıya Almak, Durdurmak"
+ },
+ {
+  "S.No": 1167,
+  "Kelime (EN)": "Suspension",
+  "Okunuş": "Sıspenşın",
+  "Anlam (TR)": "Asma, Asılma (Suspension Bridge: Asma Köprü)"
+ },
+ {
+  "S.No": 1168,
+  "Kelime (EN)": "Suspicion",
+  "Okunuş": "Sıspışın",
+  "Anlam (TR)": "Şüphe"
+ },
+ {
+  "S.No": 1169,
+  "Kelime (EN)": "Swan",
+  "Okunuş": "Swan",
+  "Anlam (TR)": "Kuğu"
+ },
+ {
+  "S.No": 1170,
+  "Kelime (EN)": "Sweat",
+  "Okunuş": "Swet",
+  "Anlam (TR)": "Ter, Terlemek"
+ },
+ {
+  "S.No": 1171,
+  "Kelime (EN)": "Sweater",
+  "Okunuş": "Swetır",
+  "Anlam (TR)": "Süveter"
+ },
+ {
+  "S.No": 1172,
+  "Kelime (EN)": "Swollen",
+  "Okunuş": "Swolın",
+  "Anlam (TR)": "Şişmiş"
+ },
+ {
+  "S.No": 1173,
+  "Kelime (EN)": "Syrup",
+  "Okunuş": "Sırıp",
+  "Anlam (TR)": "Şurup"
+ },
+ {
+  "S.No": 1174,
+  "Kelime (EN)": "Tablet",
+  "Okunuş": "Teblit",
+  "Anlam (TR)": "Tablet"
+ },
+ {
+  "S.No": 1175,
+  "Kelime (EN)": "Taboo",
+  "Okunuş": "Tabuu",
+  "Anlam (TR)": "Ayıp, Argo, Tabu"
+ },
+ {
+  "S.No": 1176,
+  "Kelime (EN)": "Talent",
+  "Okunuş": "Telınt",
+  "Anlam (TR)": "Kabiliyet (Üstün), Seksi Cazibesi Olan Kadın"
+ },
+ {
+  "S.No": 1177,
+  "Kelime (EN)": "Tan",
+  "Okunuş": "Ten",
+  "Anlam (TR)": "Ten Rengi"
+ },
+ {
+  "S.No": 1178,
+  "Kelime (EN)": "Tangerine",
+  "Okunuş": "Tengerin",
+  "Anlam (TR)": "Mandalina"
+ },
+ {
+  "S.No": 1179,
+  "Kelime (EN)": "Tape-Measure",
+  "Okunuş": "Teip-Mejır",
+  "Anlam (TR)": "Mezura"
+ },
+ {
+  "S.No": 1180,
+  "Kelime (EN)": "Target",
+  "Okunuş": "Tergıt",
+  "Anlam (TR)": "Hedef"
+ },
+ {
+  "S.No": 1181,
+  "Kelime (EN)": "Tariff",
+  "Okunuş": "Terif",
+  "Anlam (TR)": "Tarife, Fiat Listesi"
+ },
+ {
+  "S.No": 1182,
+  "Kelime (EN)": "Tart",
+  "Okunuş": "Tart",
+  "Anlam (TR)": "Turta, Tart, Pasta, Asit Tadı, Sokak Kadını, Fahişe"
+ },
+ {
+  "S.No": 1183,
+  "Kelime (EN)": "Tease",
+  "Okunuş": "Tiiz",
+  "Anlam (TR)": "Kızdırma, Yüz Verip Sonra Sırt Çevirme, Kabartma (Saç)"
+ },
+ {
+  "S.No": 1184,
+  "Kelime (EN)": "Technique",
+  "Okunuş": "Teknik",
+  "Anlam (TR)": "Teknik"
+ },
+ {
+  "S.No": 1185,
+  "Kelime (EN)": "Teenager",
+  "Okunuş": "Tiineçır",
+  "Anlam (TR)": "13-19 Yaş Arası"
+ },
+ {
+  "S.No": 1186,
+  "Kelime (EN)": "Urban",
+  "Okunuş": "Ööbın",
+  "Anlam (TR)": "Şehirsel, Kente Ait (Urban Life: Şehirsel Yaşam)"
+ },
+ {
+  "S.No": 1187,
+  "Kelime (EN)": "V.I.P.",
+  "Okunuş": "Viaypi",
+  "Anlam (TR)": "(Very Important Person), Çok Önemli Kişi"
+ },
+ {
+  "S.No": 1188,
+  "Kelime (EN)": "Vacation",
+  "Okunuş": "Vekeyşın",
+  "Anlam (TR)": "Tatil"
+ },
+ {
+  "S.No": 1189,
+  "Kelime (EN)": "Vacuum",
+  "Okunuş": "Cleaner",
+  "Anlam (TR)": "Vakuum Klinır Elektrik Süpürgesi"
+ },
+ {
+  "S.No": 1190,
+  "Kelime (EN)": "Van",
+  "Okunuş": "Ven",
+  "Anlam (TR)": "Minibüs"
+ },
+ {
+  "S.No": 1191,
+  "Kelime (EN)": "Vanilla",
+  "Okunuş": "Venilı",
+  "Anlam (TR)": "Vanilya"
+ },
+ {
+  "S.No": 1192,
+  "Kelime (EN)": "Vaporize",
+  "Okunuş": "Veipırayz",
+  "Anlam (TR)": "Buharlaşmak"
+ },
+ {
+  "S.No": 1193,
+  "Kelime (EN)": "Vase",
+  "Okunuş": "Vaaz",
+  "Anlam (TR)": "Vazo"
+ },
+ {
+  "S.No": 1194,
+  "Kelime (EN)": "Veil",
+  "Okunuş": "Veil",
+  "Anlam (TR)": "Duvak"
+ },
+ {
+  "S.No": 1195,
+  "Kelime (EN)": "Vein",
+  "Okunuş": "Veyn",
+  "Anlam (TR)": "Damar"
+ },
+ {
+  "S.No": 1196,
+  "Kelime (EN)": "Velvet",
+  "Okunuş": "Velvıt",
+  "Anlam (TR)": "Kadife"
+ },
+ {
+  "S.No": 1197,
+  "Kelime (EN)": "Venture",
+  "Okunuş": "Vençır",
+  "Anlam (TR)": "Macera, Risk (Genelde İş Hayatında)"
+ },
+ {
+  "S.No": 1198,
+  "Kelime (EN)": "Verb",
+  "Okunuş": "Vörb",
+  "Anlam (TR)": "Fiil"
+ },
+ {
+  "S.No": 1199,
+  "Kelime (EN)": "Verdict",
+  "Okunuş": "Vördikt",
+  "Anlam (TR)": "Hüküm"
+ },
+ {
+  "S.No": 1200,
+  "Kelime (EN)": "Vertical",
+  "Okunuş": "Vörtıkıl",
+  "Anlam (TR)": "Dikey"
+ },
+ {
+  "S.No": 1201,
+  "Kelime (EN)": "Vest",
+  "Okunuş": "Vest",
+  "Anlam (TR)": "Atlet, Fanila"
+ },
+ {
+  "S.No": 1202,
+  "Kelime (EN)": "Vet",
+  "Okunuş": "Vet",
+  "Anlam (TR)": "Veteriner"
+ },
+ {
+  "S.No": 1203,
+  "Kelime (EN)": "Via",
+  "Okunuş": "Vaı",
+  "Anlam (TR)": "Geçerek, Oradan (We Go From London To Van Via Paris.)"
+ },
+ {
+  "S.No": 1204,
+  "Kelime (EN)": "Viable",
+  "Okunuş": "Vaıbıl",
+  "Anlam (TR)": "Geçerli"
+ },
+ {
+  "S.No": 1205,
+  "Kelime (EN)": "Vice",
+  "Okunuş": "Vays",
+  "Anlam (TR)": "Yardımcı, Liderin Yardımcısı, Mengene"
+ },
+ {
+  "S.No": 1206,
+  "Kelime (EN)": "Vicious",
+  "Okunuş": "Circle",
+  "Anlam (TR)": "Vişıs Sörkıl Kısır Döngü"
+ },
+ {
+  "S.No": 1207,
+  "Kelime (EN)": "Victimize",
+  "Okunuş": "Viktımayz",
+  "Anlam (TR)": "Kurban Etmek"
+ },
+ {
+  "S.No": 1208,
+  "Kelime (EN)": "Vinegar",
+  "Okunuş": "Vinıgır",
+  "Anlam (TR)": "Sirke"
+ },
+ {
+  "S.No": 1209,
+  "Kelime (EN)": "Violin",
+  "Okunuş": "Vaılın",
+  "Anlam (TR)": "Keman"
+ },
+ {
+  "S.No": 1210,
+  "Kelime (EN)": "Vital",
+  "Okunuş": "Vaytıl",
+  "Anlam (TR)": "Çok Önenemli"
+ },
+ {
+  "S.No": 1211,
+  "Kelime (EN)": "Volcano",
+  "Okunuş": "Volkeno",
+  "Anlam (TR)": "Volkan, Yanardağ"
+ },
+ {
+  "S.No": 1212,
+  "Kelime (EN)": "Volleyball",
+  "Okunuş": "Volıbol",
+  "Anlam (TR)": "Voleybol"
+ },
+ {
+  "S.No": 1213,
+  "Kelime (EN)": "Voluntary",
+  "Okunuş": "Volıntri",
+  "Anlam (TR)": "Gönüllü"
+ },
+ {
+  "S.No": 1214,
+  "Kelime (EN)": "Vomit",
+  "Okunuş": "Vamit",
+  "Anlam (TR)": "Kusmak"
+ },
+ {
+  "S.No": 1215,
+  "Kelime (EN)": "Vowel",
+  "Okunuş": "Vavıl",
+  "Anlam (TR)": "Sesli Harf (A, E, İ)"
+ },
+ {
+  "S.No": 1216,
+  "Kelime (EN)": "Vulnerable",
+  "Okunuş": "Valnıbıl",
+  "Anlam (TR)": "Zayıf, Korumasız"
+ },
+ {
+  "S.No": 1217,
+  "Kelime (EN)": "Vulture",
+  "Okunuş": "Valçır",
+  "Anlam (TR)": "Akbaba, Haris Kimse"
+ },
+ {
+  "S.No": 1218,
+  "Kelime (EN)": "Wager",
+  "Okunuş": "Wacır",
+  "Anlam (TR)": "İddiaya Girmek"
+ },
+ {
+  "S.No": 1219,
+  "Kelime (EN)": "Wagon",
+  "Okunuş": "Wegın",
+  "Anlam (TR)": "Yük Vagonu, At Arabası"
+ },
+ {
+  "S.No": 1220,
+  "Kelime (EN)": "Waist",
+  "Okunuş": "Weyst",
+  "Anlam (TR)": "Bel"
+ },
+ {
+  "S.No": 1221,
+  "Kelime (EN)": "Waistcoat",
+  "Okunuş": "Weystkot",
+  "Anlam (TR)": "Yelek"
+ },
+ {
+  "S.No": 1222,
+  "Kelime (EN)": "Wallet",
+  "Okunuş": "Walıt",
+  "Anlam (TR)": "Cüzdan"
+ },
+ {
+  "S.No": 1223,
+  "Kelime (EN)": "Walnut",
+  "Okunuş": "Wolnat",
+  "Anlam (TR)": "Ceviz"
+ },
+ {
+  "S.No": 1224,
+  "Kelime (EN)": "Warder",
+  "Okunuş": "Woodır",
+  "Anlam (TR)": "Bekçi, Muhafız, Gardiyan"
+ },
+ {
+  "S.No": 1225,
+  "Kelime (EN)": "Wardrobe",
+  "Okunuş": "Wordroop",
+  "Anlam (TR)": "Gardrop, Büyük Dolap"
+ },
+ {
+  "S.No": 1226,
+  "Kelime (EN)": "Ware",
+  "Okunuş": "Weyır",
+  "Anlam (TR)": "Eşya (Kitchen Ware Vb.)"
+ },
+ {
+  "S.No": 1227,
+  "Kelime (EN)": "Warehouse",
+  "Okunuş": "Weyrhaus",
+  "Anlam (TR)": "Depo"
+ },
+ {
+  "S.No": 1228,
+  "Kelime (EN)": "Warrant",
+  "Okunuş": "Warınt",
+  "Anlam (TR)": "Garanti"
+ },
+ {
+  "S.No": 1229,
+  "Kelime (EN)": "Wasp",
+  "Okunuş": "Wasp",
+  "Anlam (TR)": "Arı (Bal Arısı Değil)"
+ },
+ {
+  "S.No": 1230,
+  "Kelime (EN)": "Water",
+  "Okunuş": "Proof",
+  "Anlam (TR)": "Wotır Pruf Su Geçirmeyen"
+ },
+ {
+  "S.No": 1231,
+  "Kelime (EN)": "Water-Colours",
+  "Okunuş": "Wotır",
+  "Anlam (TR)": "Kolırs Sulu Boya"
+ },
+ {
+  "S.No": 1232,
+  "Kelime (EN)": "Whale",
+  "Okunuş": "Weyl",
+  "Anlam (TR)": "Balina"
+ },
+ {
+  "S.No": 1233,
+  "Kelime (EN)": "What",
+  "Okunuş": "If",
+  "Anlam (TR)": "Wat İf Ne Olurdu.."
+ },
+ {
+  "S.No": 1234,
+  "Kelime (EN)": "What's",
+  "Okunuş": "Its",
+  "Anlam (TR)": "(His\/Her) Name Wats Its Neydi O.. (Birisinin Adını Unutma)"
+ },
+ {
+  "S.No": 1235,
+  "Kelime (EN)": "What's",
+  "Okunuş": "More",
+  "Anlam (TR)": "Wats Mor Bunun Yanısıra, Üstelik"
+ },
+ {
+  "S.No": 1236,
+  "Kelime (EN)": "What's",
+  "Okunuş": "What",
+  "Anlam (TR)": "Wats Wat İşin Önemini Bilmek (I Know What's What)"
+ },
+ {
+  "S.No": 1237,
+  "Kelime (EN)": "Wheel",
+  "Okunuş": "Wiil",
+  "Anlam (TR)": "Tekerlek, Çark, Tekerlekli Bir Şeyi Elle İtmek"
+ },
+ {
+  "S.No": 1238,
+  "Kelime (EN)": "Whim",
+  "Okunuş": "Whim",
+  "Anlam (TR)": "Kapris"
+ },
+ {
+  "S.No": 1239,
+  "Kelime (EN)": "Whisper",
+  "Okunuş": "Wispır",
+  "Anlam (TR)": "Fısıldamak, Fısıldaşmak"
+ },
+ {
+  "S.No": 1240,
+  "Kelime (EN)": "Wind",
+  "Okunuş": "Screen",
+  "Anlam (TR)": "Wind Skriin Araba Ön Camı"
+ },
+ {
+  "S.No": 1241,
+  "Kelime (EN)": "Windpipe",
+  "Okunuş": "Windpayp",
+  "Anlam (TR)": "Nefes Borusu"
+ },
+ {
+  "S.No": 1242,
+  "Kelime (EN)": "Windscreen",
+  "Okunuş": "Wiper",
+  "Anlam (TR)": "Windskriin Way Silecek"
+ },
+ {
+  "S.No": 1243,
+  "Kelime (EN)": "Wing",
+  "Okunuş": "Wing",
+  "Anlam (TR)": "Kanat (Kuş, Uçak) (Left Wing:Sol Kesimi)"
+ },
+ {
+  "S.No": 1244,
+  "Kelime (EN)": "Wisdom",
+  "Okunuş": "Wizdım",
+  "Anlam (TR)": "Akıl"
+ },
+ {
+  "S.No": 1245,
+  "Kelime (EN)": "Witch",
+  "Okunuş": "Wiç",
+  "Anlam (TR)": "Cadı"
+ },
+ {
+  "S.No": 1246,
+  "Kelime (EN)": "Worship",
+  "Okunuş": "Wörşip",
+  "Anlam (TR)": "Tapmak, Tapınmak, İbadet, Hayranlık, Saygı"
+ },
+ {
+  "S.No": 1247,
+  "Kelime (EN)": "Wrist",
+  "Okunuş": "Rist",
+  "Anlam (TR)": "Bilek"
+ },
+ {
+  "S.No": 1248,
+  "Kelime (EN)": "Zoom",
+  "Okunuş": "Zum",
+  "Anlam (TR)": "Yaklaştırmak"
+ },
+ {
+  "S.No": 1249,
+  "Kelime (EN)": "Palm",
+  "Okunuş": "Paam",
+  "Anlam (TR)": "Avuç, Palmiye Ağacı"
+ },
+ {
+  "S.No": 1250,
+  "Kelime (EN)": "Panel",
+  "Okunuş": "Penıl",
+  "Anlam (TR)": "Panel"
+ },
+ {
+  "S.No": 1251,
+  "Kelime (EN)": "Pants",
+  "Okunuş": "Pents",
+  "Anlam (TR)": "Don, Pantolon (Ame)"
+ },
+ {
+  "S.No": 1252,
+  "Kelime (EN)": "Parachute",
+  "Okunuş": "Perışut",
+  "Anlam (TR)": "Paraşüt"
+ },
+ {
+  "S.No": 1253,
+  "Kelime (EN)": "Parade",
+  "Okunuş": "Pıreyd",
+  "Anlam (TR)": "Resmi Geçit"
+ },
+ {
+  "S.No": 1254,
+  "Kelime (EN)": "Participate",
+  "Okunuş": "Partısipeyt",
+  "Anlam (TR)": "Başkalarıyla Birlikte Çalışma, Oynama, Katılma"
+ },
+ {
+  "S.No": 1255,
+  "Kelime (EN)": "Passive",
+  "Okunuş": "Pesiv",
+  "Anlam (TR)": "Pasif, Eylemsiz"
+ },
+ {
+  "S.No": 1256,
+  "Kelime (EN)": "Pasta",
+  "Okunuş": "Pesti",
+  "Anlam (TR)": "Makarna (Hamurdan Yapılan Şeyler)"
+ },
+ {
+  "S.No": 1257,
+  "Kelime (EN)": "Paste",
+  "Okunuş": "Peyst",
+  "Anlam (TR)": "Beyaz Tutkal, Macun, Hamur"
+ },
+ {
+  "S.No": 1258,
+  "Kelime (EN)": "Pastime",
+  "Okunuş": "Pastaym",
+  "Anlam (TR)": "Hoş İyi Zaman"
+ },
+ {
+  "S.No": 1259,
+  "Kelime (EN)": "Path",
+  "Okunuş": "Peth",
+  "Anlam (TR)": "Patika, Küçük Yol"
+ },
+ {
+  "S.No": 1260,
+  "Kelime (EN)": "Patrol",
+  "Okunuş": "Petrol",
+  "Anlam (TR)": "Devriye"
+ },
+ {
+  "S.No": 1261,
+  "Kelime (EN)": "Patron",
+  "Okunuş": "Petrın",
+  "Anlam (TR)": "Destekleyici Kişi, Devamlı Müşteri"
+ },
+ {
+  "S.No": 1262,
+  "Kelime (EN)": "Pause",
+  "Okunuş": "Poz",
+  "Anlam (TR)": "Mola, Ara"
+ },
+ {
+  "S.No": 1263,
+  "Kelime (EN)": "Paw",
+  "Okunuş": "Poo",
+  "Anlam (TR)": "Hayvan Pençesi"
+ },
+ {
+  "S.No": 1264,
+  "Kelime (EN)": "Pea",
+  "Okunuş": "Pii",
+  "Anlam (TR)": "Bezelye"
+ },
+ {
+  "S.No": 1265,
+  "Kelime (EN)": "Peach",
+  "Okunuş": "Piiç",
+  "Anlam (TR)": "Şeftali"
+ },
+ {
+  "S.No": 1266,
+  "Kelime (EN)": "Peak",
+  "Okunuş": "Pik",
+  "Anlam (TR)": "Zirve, Tepe"
+ },
+ {
+  "S.No": 1267,
+  "Kelime (EN)": "Peanut",
+  "Okunuş": "Pinat",
+  "Anlam (TR)": "Yer Fıstığı"
+ },
+ {
+  "S.No": 1268,
+  "Kelime (EN)": "Pearl",
+  "Okunuş": "Pörl",
+  "Anlam (TR)": "İnci"
+ },
+ {
+  "S.No": 1269,
+  "Kelime (EN)": "Peasant",
+  "Okunuş": "Peznt",
+  "Anlam (TR)": "Çiftçi, Köylü Kesim"
+ },
+ {
+  "S.No": 1270,
+  "Kelime (EN)": "Pedal",
+  "Okunuş": "Pedıl",
+  "Anlam (TR)": "Pedal"
+ },
+ {
+  "S.No": 1271,
+  "Kelime (EN)": "Pedestrian",
+  "Okunuş": "Pidestriın",
+  "Anlam (TR)": "Yaya Giden"
+ },
+ {
+  "S.No": 1272,
+  "Kelime (EN)": "Peel",
+  "Okunuş": "Piil",
+  "Anlam (TR)": "Kabuk Soymak (Meyve)"
+ },
+ {
+  "S.No": 1273,
+  "Kelime (EN)": "Penknife",
+  "Okunuş": "Pen",
+  "Anlam (TR)": "Nayf Çakı"
+ },
+ {
+  "S.No": 1274,
+  "Kelime (EN)": "Pension",
+  "Okunuş": "Penşın",
+  "Anlam (TR)": "Emekli Maaşı"
+ },
+ {
+  "S.No": 1275,
+  "Kelime (EN)": "Perfume",
+  "Okunuş": "Pörfyüüm",
+  "Anlam (TR)": "Parfüm"
+ },
+ {
+  "S.No": 1276,
+  "Kelime (EN)": "Peril",
+  "Okunuş": "Peril",
+  "Anlam (TR)": "Büyük Tehlike"
+ },
+ {
+  "S.No": 1277,
+  "Kelime (EN)": "Period",
+  "Okunuş": "Periid",
+  "Anlam (TR)": "Çağ, Devir, Period, Adet (Hali)"
+ },
+ {
+  "S.No": 1278,
+  "Kelime (EN)": "Permanent",
+  "Okunuş": "Pörmınınt",
+  "Anlam (TR)": "Devamlı, Sürekli"
+ },
+ {
+  "S.No": 1279,
+  "Kelime (EN)": "Persist",
+  "Okunuş": "Pesist",
+  "Anlam (TR)": "Devam Etmek"
+ },
+ {
+  "S.No": 1280,
+  "Kelime (EN)": "Pessimist",
+  "Okunuş": "Pesimist",
+  "Anlam (TR)": "Kötümser"
+ },
+ {
+  "S.No": 1281,
+  "Kelime (EN)": "Petrol",
+  "Okunuş": "Station",
+  "Anlam (TR)": "Petrıl Steyşın Benzinci"
+ },
+ {
+  "S.No": 1282,
+  "Kelime (EN)": "Philosophy",
+  "Okunuş": "Fılosıfi",
+  "Anlam (TR)": "Fizolofi"
+ },
+ {
+  "S.No": 1283,
+  "Kelime (EN)": "Physical",
+  "Okunuş": "Fizıkıl",
+  "Anlam (TR)": "Fiziksel"
+ },
+ {
+  "S.No": 1284,
+  "Kelime (EN)": "Picket",
+  "Okunuş": "Pıkıt",
+  "Anlam (TR)": "Grev Gözcüsü, Fabrika Önünde Bekleme"
+ },
+ {
+  "S.No": 1285,
+  "Kelime (EN)": "Pickle",
+  "Okunuş": "Pıkıl",
+  "Anlam (TR)": "Turşu"
+ },
+ {
+  "S.No": 1286,
+  "Kelime (EN)": "Pillow",
+  "Okunuş": "Pilow",
+  "Anlam (TR)": "Yastık"
+ },
+ {
+  "S.No": 1287,
+  "Kelime (EN)": "Pillowcase",
+  "Okunuş": "Pilokeys",
+  "Anlam (TR)": "Yastık Kılıfı"
+ },
+ {
+  "S.No": 1288,
+  "Kelime (EN)": "Pinch",
+  "Okunuş": "Pinç",
+  "Anlam (TR)": "Çimdiklemek, Sıkıştırmak (Kapıya Vb.)"
+ },
+ {
+  "S.No": 1289,
+  "Kelime (EN)": "Pincers",
+  "Okunuş": "Pinçırs",
+  "Anlam (TR)": "Kerpeten, Kıskaç (Yengecin V.B.)"
+ },
+ {
+  "S.No": 1290,
+  "Kelime (EN)": "Pioneer",
+  "Okunuş": "Paynır",
+  "Anlam (TR)": "Öncü"
+ },
+ {
+  "S.No": 1291,
+  "Kelime (EN)": "Pistol",
+  "Okunuş": "Pıstıl",
+  "Anlam (TR)": "Tabanca"
+ },
+ {
+  "S.No": 1292,
+  "Kelime (EN)": "Pity",
+  "Okunuş": "Piti",
+  "Anlam (TR)": "Acımak (What A Pity: Ne Yazık)"
+ },
+ {
+  "S.No": 1293,
+  "Kelime (EN)": "Plastic",
+  "Okunuş": "Plestik",
+  "Anlam (TR)": "Plastik"
+ },
+ {
+  "S.No": 1294,
+  "Kelime (EN)": "Platform",
+  "Okunuş": "Pletform",
+  "Anlam (TR)": "Platform, Yüksekçe Yer, Kürsü, Peron"
+ },
+ {
+  "S.No": 1295,
+  "Kelime (EN)": "Playground",
+  "Okunuş": "Pleygraund",
+  "Anlam (TR)": "Oyun Sahası"
+ },
+ {
+  "S.No": 1296,
+  "Kelime (EN)": "Plum",
+  "Okunuş": "Plam",
+  "Anlam (TR)": "Erik, Bonbon Sekeri"
+ },
+ {
+  "S.No": 1297,
+  "Kelime (EN)": "Plumber",
+  "Okunuş": "Plamır",
+  "Anlam (TR)": "Musluk Tamircisi"
+ },
+ {
+  "S.No": 1298,
+  "Kelime (EN)": "Pole",
+  "Okunuş": "Pol",
+  "Anlam (TR)": "Kutup, Direk, Kazık"
+ },
+ {
+  "S.No": 1299,
+  "Kelime (EN)": "Porcelain",
+  "Okunuş": "Poselın",
+  "Anlam (TR)": "Porselen"
+ },
+ {
+  "S.No": 1300,
+  "Kelime (EN)": "Porter",
+  "Okunuş": "Pootır",
+  "Anlam (TR)": "Hammal, Kapıcı"
+ },
+ {
+  "S.No": 1301,
+  "Kelime (EN)": "Postage",
+  "Okunuş": "Postıç",
+  "Anlam (TR)": "Posta Ücreti"
+ },
+ {
+  "S.No": 1302,
+  "Kelime (EN)": "Poverty",
+  "Okunuş": "Povitı",
+  "Anlam (TR)": "Fakirlik"
+ },
+ {
+  "S.No": 1303,
+  "Kelime (EN)": "Power",
+  "Okunuş": "Of",
+  "Anlam (TR)": "Attorney Pavır Iv Atörnı Vekaletname"
+ },
+ {
+  "S.No": 1304,
+  "Kelime (EN)": "Power-House",
+  "Okunuş": "Pauwırhaus",
+  "Anlam (TR)": "Elektrik Santralı, Olağanüstü Enerjiye Sahip Şey"
+ },
+ {
+  "S.No": 1305,
+  "Kelime (EN)": "Precious",
+  "Okunuş": "Presis",
+  "Anlam (TR)": "Kıymetli, Çok Sevilen"
+ },
+ {
+  "S.No": 1306,
+  "Kelime (EN)": "Precisely",
+  "Okunuş": "Prısayzlı",
+  "Anlam (TR)": "Kesinlikle, Tam Manasıyla"
+ },
+ {
+  "S.No": 1307,
+  "Kelime (EN)": "Prescription",
+  "Okunuş": "Priskrıpşın",
+  "Anlam (TR)": "Reçete"
+ },
+ {
+  "S.No": 1308,
+  "Kelime (EN)": "Preserve",
+  "Okunuş": "Prizörv",
+  "Anlam (TR)": "Korumak, Konserve Yapmak"
+ },
+ {
+  "S.No": 1309,
+  "Kelime (EN)": "Primarily",
+  "Okunuş": "Pramırili",
+  "Anlam (TR)": "Ana Olarak"
+ },
+ {
+  "S.No": 1310,
+  "Kelime (EN)": "Primary",
+  "Okunuş": "Praymeri",
+  "Anlam (TR)": "Önceleri, Eskiden, Ana, Başlangıç (Primary Cause), İlk Okul"
+ },
+ {
+  "S.No": 1311,
+  "Kelime (EN)": "Primitive",
+  "Okunuş": "Primitiv",
+  "Anlam (TR)": "İlkel, Basit, Modası Geçmiş"
+ },
+ {
+  "S.No": 1312,
+  "Kelime (EN)": "Priority",
+  "Okunuş": "Payoriti",
+  "Anlam (TR)": "Öncelik"
+ },
+ {
+  "S.No": 1313,
+  "Kelime (EN)": "Privilege",
+  "Okunuş": "Privılıç",
+  "Anlam (TR)": "İmtiyaz"
+ },
+ {
+  "S.No": 1314,
+  "Kelime (EN)": "Process",
+  "Okunuş": "Proses",
+  "Anlam (TR)": "İşlem"
+ },
+ {
+  "S.No": 1315,
+  "Kelime (EN)": "Prohibit",
+  "Okunuş": "Prıhibit",
+  "Anlam (TR)": "Yasaklamak"
+ },
+ {
+  "S.No": 1316,
+  "Kelime (EN)": "Promote",
+  "Okunuş": "Prımot",
+  "Anlam (TR)": "İlerleme, Terfi Etme, Tanıtım (Ürün Vb. Satış İçin)"
+ },
+ {
+  "S.No": 1317,
+  "Kelime (EN)": "Promotion",
+  "Okunuş": "Primoşın",
+  "Anlam (TR)": "Terfi"
+ },
+ {
+  "S.No": 1318,
+  "Kelime (EN)": "Propeller",
+  "Okunuş": "Prıpelır",
+  "Anlam (TR)": "İleriye Yürüten Şey, Vapur Veya Uçak Pervanesi"
+ },
+ {
+  "S.No": 1319,
+  "Kelime (EN)": "Proportion",
+  "Okunuş": "Propoşın",
+  "Anlam (TR)": "Orantı"
+ },
+ {
+  "S.No": 1320,
+  "Kelime (EN)": "Prosecute",
+  "Okunuş": "Prasıkyut",
+  "Anlam (TR)": "Takip Etmek, Kavuşturmak, Dava Açmak, Suçlamak"
+ },
+ {
+  "S.No": 1321,
+  "Kelime (EN)": "Prostitution",
+  "Okunuş": "Prostıtuşın",
+  "Anlam (TR)": "Fuhuş"
+ },
+ {
+  "S.No": 1322,
+  "Kelime (EN)": "Proverb",
+  "Okunuş": "Provörb",
+  "Anlam (TR)": "Ata Sözü"
+ },
+ {
+  "S.No": 1323,
+  "Kelime (EN)": "Provocation",
+  "Okunuş": "Prıvıkeyşın",
+  "Anlam (TR)": "Kışkırtma"
+ },
+ {
+  "S.No": 1324,
+  "Kelime (EN)": "Provoke",
+  "Okunuş": "Prıvok",
+  "Anlam (TR)": "Kışkırtmak, Kızdırmaya Neden Olmak"
+ },
+ {
+  "S.No": 1325,
+  "Kelime (EN)": "Publicity",
+  "Okunuş": "Pablısiti",
+  "Anlam (TR)": "İlan, Reklam, Yayınlama"
+ },
+ {
+  "S.No": 1326,
+  "Kelime (EN)": "Pull",
+  "Okunuş": "Up",
+  "Anlam (TR)": "Pull Ap Aracı Durdurmak"
+ },
+ {
+  "S.No": 1327,
+  "Kelime (EN)": "Pumpkin",
+  "Okunuş": "Pampkin",
+  "Anlam (TR)": "Kabak"
+ },
+ {
+  "S.No": 1328,
+  "Kelime (EN)": "Punctual",
+  "Okunuş": "Pankçuıl",
+  "Anlam (TR)": "Tam Zamanında"
+ },
+ {
+  "S.No": 1329,
+  "Kelime (EN)": "Pure",
+  "Okunuş": "Püur",
+  "Anlam (TR)": "Saf, Temiz"
+ },
+ {
+  "S.No": 1330,
+  "Kelime (EN)": "Purse",
+  "Okunuş": "Pöös",
+  "Anlam (TR)": "Küçük El Çantası"
+ },
+ {
+  "S.No": 1331,
+  "Kelime (EN)": "Pyramid",
+  "Okunuş": "Piramit",
+  "Anlam (TR)": "Piramit"
+ },
+ {
+  "S.No": 1332,
+  "Kelime (EN)": "Pulse",
+  "Okunuş": "Pals",
+  "Anlam (TR)": "Nabız, Vuruş"
+ },
+ {
+  "S.No": 1333,
+  "Kelime (EN)": "Oar",
+  "Okunuş": "Or",
+  "Anlam (TR)": "Kürek"
+ },
+ {
+  "S.No": 1334,
+  "Kelime (EN)": "Oasis",
+  "Okunuş": "Oesis",
+  "Anlam (TR)": "Vaha"
+ },
+ {
+  "S.No": 1335,
+  "Kelime (EN)": "Oblige",
+  "Okunuş": "Iblayc",
+  "Anlam (TR)": "Zorunlu Kılmak, Minettar Kılmak, Yapmak, Sağlamak"
+ },
+ {
+  "S.No": 1336,
+  "Kelime (EN)": "Occur",
+  "Okunuş": "Ikör",
+  "Anlam (TR)": "Olmak"
+ },
+ {
+  "S.No": 1337,
+  "Kelime (EN)": "Odd",
+  "Okunuş": "Od",
+  "Anlam (TR)": "Tuhaf, Acaip"
+ },
+ {
+  "S.No": 1338,
+  "Kelime (EN)": "Okay",
+  "Okunuş": "(Ok)",
+  "Anlam (TR)": "Okey Peki, Tamam"
+ },
+ {
+  "S.No": 1339,
+  "Kelime (EN)": "Old-Fashioned",
+  "Okunuş": "Old",
+  "Anlam (TR)": "Feyşınd Eski Moda"
+ },
+ {
+  "S.No": 1340,
+  "Kelime (EN)": "Omelette",
+  "Okunuş": "Omlıt",
+  "Anlam (TR)": "Omlet"
+ },
+ {
+  "S.No": 1341,
+  "Kelime (EN)": "Omit",
+  "Okunuş": "Imit",
+  "Anlam (TR)": "Atlamak, Hariç Bırakmak"
+ },
+ {
+  "S.No": 1342,
+  "Kelime (EN)": "Onion",
+  "Okunuş": "Anyın",
+  "Anlam (TR)": "Soğan"
+ },
+ {
+  "S.No": 1343,
+  "Kelime (EN)": "Option",
+  "Okunuş": "Opşın",
+  "Anlam (TR)": "Seçme, Seçenek, Opsiyon"
+ },
+ {
+  "S.No": 1344,
+  "Kelime (EN)": "Oral",
+  "Okunuş": "Orıl",
+  "Anlam (TR)": "Sözlü"
+ },
+ {
+  "S.No": 1345,
+  "Kelime (EN)": "Orbit",
+  "Okunuş": "Orbit",
+  "Anlam (TR)": "Yörünge"
+ },
+ {
+  "S.No": 1346,
+  "Kelime (EN)": "Orchard",
+  "Okunuş": "Orçıd",
+  "Anlam (TR)": "Bostan"
+ },
+ {
+  "S.No": 1347,
+  "Kelime (EN)": "Original",
+  "Okunuş": "Arıcınıl",
+  "Anlam (TR)": "Orjinal, İlk, Yeni"
+ },
+ {
+  "S.No": 1348,
+  "Kelime (EN)": "Oval",
+  "Okunuş": "Ovıl",
+  "Anlam (TR)": "Oval"
+ },
+ {
+  "S.No": 1349,
+  "Kelime (EN)": "Overdo",
+  "Okunuş": "Ovırdu",
+  "Anlam (TR)": "Fazla Pişirmek, Fazla Yapmak"
+ },
+ {
+  "S.No": 1350,
+  "Kelime (EN)": "Overdue",
+  "Okunuş": "Overduu",
+  "Anlam (TR)": "Vadesi Geçmiş"
+ },
+ {
+  "S.No": 1351,
+  "Kelime (EN)": "Overtake",
+  "Okunuş": "Ovırteyk",
+  "Anlam (TR)": "Sollamak"
+ },
+ {
+  "S.No": 1352,
+  "Kelime (EN)": "Overtime",
+  "Okunuş": "Ovırtaym",
+  "Anlam (TR)": "Fazla Mesai, Fazla Çalışmak"
+ },
+ {
+  "S.No": 1353,
+  "Kelime (EN)": "Overwork",
+  "Okunuş": "Ovırvörk",
+  "Anlam (TR)": "Fazla Çalışmak, Aşırı Çalışmak"
+ },
+ {
+  "S.No": 1354,
+  "Kelime (EN)": "Owl",
+  "Okunuş": "Aul",
+  "Anlam (TR)": "Baykuş"
+ },
+ {
+  "S.No": 1355,
+  "Kelime (EN)": "Oxygen",
+  "Okunuş": "Oksıcın",
+  "Anlam (TR)": "Oksijen"
+ },
+ {
+  "S.No": 1356,
+  "Kelime (EN)": "Oyster",
+  "Okunuş": "Oistır",
+  "Anlam (TR)": "İstiridye"
+ },
+ {
+  "S.No": 1357,
+  "Kelime (EN)": "Packed",
+  "Okunuş": "Pekt",
+  "Anlam (TR)": "Kalabalık, Bir Sürü İnsan"
+ },
+ {
+  "S.No": 1358,
+  "Kelime (EN)": "Referendum",
+  "Okunuş": "Refırendum",
+  "Anlam (TR)": "Referandum, Halk Oylaması"
+ },
+ {
+  "S.No": 1359,
+  "Kelime (EN)": "Refill",
+  "Okunuş": "Rifıl",
+  "Anlam (TR)": "Doldurmak"
+ },
+ {
+  "S.No": 1360,
+  "Kelime (EN)": "Refreshments",
+  "Okunuş": "Rıfreşmınts",
+  "Anlam (TR)": "Sandoviç, Tost, İçecek (Gar, İstasyon Gibi Yerlerde)"
+ },
+ {
+  "S.No": 1361,
+  "Kelime (EN)": "Refrigerator",
+  "Okunuş": "Refrıçiretır",
+  "Anlam (TR)": "Buzdolabı"
+ },
+ {
+  "S.No": 1362,
+  "Kelime (EN)": "Region",
+  "Okunuş": "Ricın",
+  "Anlam (TR)": "Bölge"
+ },
+ {
+  "S.No": 1363,
+  "Kelime (EN)": "Register",
+  "Okunuş": "Recıstır",
+  "Anlam (TR)": "Kütük, Sicil, Kayıt, Register Post=Taahütlü Mektup"
+ },
+ {
+  "S.No": 1364,
+  "Kelime (EN)": "Regulation",
+  "Okunuş": "Reguleyşın",
+  "Anlam (TR)": "Yönetmelik, Yasa"
+ },
+ {
+  "S.No": 1365,
+  "Kelime (EN)": "Relate",
+  "Okunuş": "Releyt",
+  "Anlam (TR)": "Anlatmak, Nakletmek (Formal Tell)"
+ },
+ {
+  "S.No": 1366,
+  "Kelime (EN)": "Relevant",
+  "Okunuş": "Relıvınt",
+  "Anlam (TR)": "Bağıntılı, Konuyla İlişkili"
+ },
+ {
+  "S.No": 1367,
+  "Kelime (EN)": "Reliable",
+  "Okunuş": "Rilaybıl",
+  "Anlam (TR)": "Güvenilir"
+ },
+ {
+  "S.No": 1368,
+  "Kelime (EN)": "Reluctant",
+  "Okunuş": "Rilanktınt",
+  "Anlam (TR)": "İsteksiz"
+ },
+ {
+  "S.No": 1369,
+  "Kelime (EN)": "Remedy",
+  "Okunuş": "Remidi",
+  "Anlam (TR)": "Çare"
+ },
+ {
+  "S.No": 1370,
+  "Kelime (EN)": "Remit",
+  "Okunuş": "Rimit",
+  "Anlam (TR)": "Affetmek, Bağışlamak, Postayla Para Yollama-Havale"
+ },
+ {
+  "S.No": 1371,
+  "Kelime (EN)": "Remittance",
+  "Okunuş": "Rimitıns",
+  "Anlam (TR)": "Havele (Para)"
+ },
+ {
+  "S.No": 1372,
+  "Kelime (EN)": "Reputation",
+  "Okunuş": "Reputeyşın",
+  "Anlam (TR)": "İtibar, Ün"
+ },
+ {
+  "S.No": 1373,
+  "Kelime (EN)": "Research",
+  "Okunuş": "Risörç",
+  "Anlam (TR)": "Araştırma"
+ },
+ {
+  "S.No": 1374,
+  "Kelime (EN)": "Resent",
+  "Okunuş": "Rizent",
+  "Anlam (TR)": "Hoşlanmamak, Kızmak"
+ },
+ {
+  "S.No": 1375,
+  "Kelime (EN)": "Reside",
+  "Okunuş": "Rizaıd",
+  "Anlam (TR)": "Oturmak, İkamet Etmek"
+ },
+ {
+  "S.No": 1376,
+  "Kelime (EN)": "Resident",
+  "Okunuş": "Rezıdıns",
+  "Anlam (TR)": "Bölgede Yaşayan, Oturan"
+ },
+ {
+  "S.No": 1377,
+  "Kelime (EN)": "Respond",
+  "Okunuş": "Rispond",
+  "Anlam (TR)": "Cevap Vermek"
+ },
+ {
+  "S.No": 1378,
+  "Kelime (EN)": "Restore",
+  "Okunuş": "Ristor",
+  "Anlam (TR)": "Geri Verme, Yeniden Zaman Vb. Kullanıma Açma"
+ },
+ {
+  "S.No": 1379,
+  "Kelime (EN)": "Restrict",
+  "Okunuş": "Rıstrikt",
+  "Anlam (TR)": "Sınırlamak"
+ },
+ {
+  "S.No": 1380,
+  "Kelime (EN)": "Resume",
+  "Okunuş": "Rızuum",
+  "Anlam (TR)": "Yeniden Başlamak"
+ },
+ {
+  "S.No": 1381,
+  "Kelime (EN)": "Retail",
+  "Okunuş": "Riteil",
+  "Anlam (TR)": "Parekende, Parekende Satış"
+ },
+ {
+  "S.No": 1382,
+  "Kelime (EN)": "Retaliation",
+  "Okunuş": "Ritalieyşın",
+  "Anlam (TR)": "İntikam, Tepki, Misilleme"
+ },
+ {
+  "S.No": 1383,
+  "Kelime (EN)": "Revenue",
+  "Okunuş": "Revenüü",
+  "Anlam (TR)": "Gelir"
+ },
+ {
+  "S.No": 1384,
+  "Kelime (EN)": "Reverse",
+  "Okunuş": "Rivörs",
+  "Anlam (TR)": "Ters, Arka (Reverse Gear = Geri Vites)"
+ },
+ {
+  "S.No": 1385,
+  "Kelime (EN)": "Revise",
+  "Okunuş": "Rıvayz",
+  "Anlam (TR)": "Tekrar Gözden Geçirip Düzeltmek"
+ },
+ {
+  "S.No": 1386,
+  "Kelime (EN)": "Revolution",
+  "Okunuş": "Revolışın",
+  "Anlam (TR)": "Devrim"
+ },
+ {
+  "S.No": 1387,
+  "Kelime (EN)": "Rid",
+  "Okunuş": "Rid",
+  "Anlam (TR)": "Atmak, Fırlatmak (To)"
+ },
+ {
+  "S.No": 1388,
+  "Kelime (EN)": "Rifle",
+  "Okunuş": "Rayfıl",
+  "Anlam (TR)": "Tüfek"
+ },
+ {
+  "S.No": 1389,
+  "Kelime (EN)": "Rocket",
+  "Okunuş": "Rokıt",
+  "Anlam (TR)": "Roket"
+ },
+ {
+  "S.No": 1390,
+  "Kelime (EN)": "Roundabout",
+  "Okunuş": "Raundıbaut",
+  "Anlam (TR)": "Dolambaçlı, Dolaylı, Ada-Trafikte, Yaklaşık Olarak"
+ },
+ {
+  "S.No": 1391,
+  "Kelime (EN)": "Route",
+  "Okunuş": "Ruut",
+  "Anlam (TR)": "Rota"
+ },
+ {
+  "S.No": 1392,
+  "Kelime (EN)": "Rubber",
+  "Okunuş": "Rabır",
+  "Anlam (TR)": "Lastik, Kauçuk, Silgi"
+ },
+ {
+  "S.No": 1393,
+  "Kelime (EN)": "Rug",
+  "Okunuş": "Rag",
+  "Anlam (TR)": "Küçük Halı, Kilim"
+ },
+ {
+  "S.No": 1394,
+  "Kelime (EN)": "Ruin",
+  "Okunuş": "Ruin",
+  "Anlam (TR)": "Harabe, Yıkım, Mahvetme"
+ },
+ {
+  "S.No": 1395,
+  "Kelime (EN)": "Rust",
+  "Okunuş": "Rast",
+  "Anlam (TR)": "Pas"
+ },
+ {
+  "S.No": 1396,
+  "Kelime (EN)": "Sacrifice",
+  "Okunuş": "Sekrıfays",
+  "Anlam (TR)": "Kurban, Fedakarlık"
+ },
+ {
+  "S.No": 1397,
+  "Kelime (EN)": "Safari",
+  "Okunuş": "Sifaari",
+  "Anlam (TR)": "Safari, Hayvan Avlama Yolculuğu"
+ },
+ {
+  "S.No": 1398,
+  "Kelime (EN)": "Safety-Belt",
+  "Okunuş": "Seyftibelt",
+  "Anlam (TR)": "Emniyet Kemeri"
+ },
+ {
+  "S.No": 1399,
+  "Kelime (EN)": "Safety-Pin",
+  "Okunuş": "Seyftipin",
+  "Anlam (TR)": "Çengelli İğne"
+ },
+ {
+  "S.No": 1400,
+  "Kelime (EN)": "Salmon",
+  "Okunuş": "Semın",
+  "Anlam (TR)": "Som Balığı, Sarımsı, Pembe Renk"
+ },
+ {
+  "S.No": 1401,
+  "Kelime (EN)": "Saloon",
+  "Okunuş": "Sıluun",
+  "Anlam (TR)": "Saloon Car=Normal Araba, Salon, Gemi Salonu"
+ },
+ {
+  "S.No": 1402,
+  "Kelime (EN)": "Salute",
+  "Okunuş": "Selüut",
+  "Anlam (TR)": "Selam Vermek (Askeri)"
+ },
+ {
+  "S.No": 1403,
+  "Kelime (EN)": "Sample",
+  "Okunuş": "Sempıl",
+  "Anlam (TR)": "Örnek, Numune"
+ },
+ {
+  "S.No": 1404,
+  "Kelime (EN)": "Sandpaper",
+  "Okunuş": "Sendpeypır",
+  "Anlam (TR)": "Zımpara Kağıdı, Zımparalamak"
+ },
+ {
+  "S.No": 1405,
+  "Kelime (EN)": "Sardine",
+  "Okunuş": "Saadin",
+  "Anlam (TR)": "Sardalya"
+ },
+ {
+  "S.No": 1406,
+  "Kelime (EN)": "Satellite",
+  "Okunuş": "Setilayt",
+  "Anlam (TR)": "Uydu"
+ },
+ {
+  "S.No": 1407,
+  "Kelime (EN)": "Satin",
+  "Okunuş": "Setin",
+  "Anlam (TR)": "Saten, Atlas"
+ },
+ {
+  "S.No": 1408,
+  "Kelime (EN)": "Sauce",
+  "Okunuş": "Soıs",
+  "Anlam (TR)": "Salça, Sos"
+ },
+ {
+  "S.No": 1409,
+  "Kelime (EN)": "Saucepan",
+  "Okunuş": "Soospen",
+  "Anlam (TR)": "Tava"
+ },
+ {
+  "S.No": 1410,
+  "Kelime (EN)": "Saucer",
+  "Okunuş": "Soosır",
+  "Anlam (TR)": "Bardak Altlığı"
+ },
+ {
+  "S.No": 1411,
+  "Kelime (EN)": "Sausage",
+  "Okunuş": "Sosıç",
+  "Anlam (TR)": "Sosis"
+ },
+ {
+  "S.No": 1412,
+  "Kelime (EN)": "Savage",
+  "Okunuş": "Seviç",
+  "Anlam (TR)": "Vahşi, Yabani, Yırtıcı"
+ },
+ {
+  "S.No": 1413,
+  "Kelime (EN)": "Savour",
+  "Okunuş": "Seyvır",
+  "Anlam (TR)": "Tat, Lezzet, Çeşni"
+ },
+ {
+  "S.No": 1414,
+  "Kelime (EN)": "Saw",
+  "Okunuş": "Soo",
+  "Anlam (TR)": "Testere, Görmek (See'nin Past Tens'i)"
+ },
+ {
+  "S.No": 1415,
+  "Kelime (EN)": "Saxophone",
+  "Okunuş": "Seksifon",
+  "Anlam (TR)": "Saksafon"
+ },
+ {
+  "S.No": 1416,
+  "Kelime (EN)": "Scandal",
+  "Okunuş": "Skendıl",
+  "Anlam (TR)": "Skandal"
+ },
+ {
+  "S.No": 1417,
+  "Kelime (EN)": "Scare",
+  "Okunuş": "Skeir",
+  "Anlam (TR)": "Korkutmak"
+ },
+ {
+  "S.No": 1418,
+  "Kelime (EN)": "Scarf",
+  "Okunuş": "Skaaf",
+  "Anlam (TR)": "Atkı"
+ },
+ {
+  "S.No": 1419,
+  "Kelime (EN)": "Scene",
+  "Okunuş": "Siin",
+  "Anlam (TR)": "Manzara, Olayın Geçtiği Yer, Tiyatronun Bir Sahnesi"
+ },
+ {
+  "S.No": 1420,
+  "Kelime (EN)": "Scheme",
+  "Okunuş": "Skiim",
+  "Anlam (TR)": "Plan, Proje"
+ },
+ {
+  "S.No": 1421,
+  "Kelime (EN)": "Scholarship",
+  "Okunuş": "Skılırşip",
+  "Anlam (TR)": "Burs"
+ },
+ {
+  "S.No": 1422,
+  "Kelime (EN)": "Scone",
+  "Okunuş": "Skon",
+  "Anlam (TR)": "Bir Çeşit Üzümlü Ekmek Ve Tereyağ"
+ },
+ {
+  "S.No": 1423,
+  "Kelime (EN)": "Scorpion",
+  "Okunuş": "Skorpion",
+  "Anlam (TR)": "Akrep"
+ },
+ {
+  "S.No": 1424,
+  "Kelime (EN)": "Scramble",
+  "Okunuş": "Skrımbıl",
+  "Anlam (TR)": "Çırpmak, Hızlı Hareket Veya Tırmanış"
+ },
+ {
+  "S.No": 1425,
+  "Kelime (EN)": "Scruff",
+  "Okunuş": "Skraf",
+  "Anlam (TR)": "Ense, Kirli, Pasaklı İnsan"
+ },
+ {
+  "S.No": 1426,
+  "Kelime (EN)": "Seal",
+  "Okunuş": "Siil",
+  "Anlam (TR)": "Mühürlemek (Kutu, Mektup, Kapı Vb.), Fok Balığı"
+ },
+ {
+  "S.No": 1427,
+  "Kelime (EN)": "Seaside",
+  "Okunuş": "Sisayd",
+  "Anlam (TR)": "Deniz Kenarı"
+ },
+ {
+  "S.No": 1428,
+  "Kelime (EN)": "Seat-Belt",
+  "Okunuş": "Sit",
+  "Anlam (TR)": "Belt Emniyet Kemeri"
+ },
+ {
+  "S.No": 1429,
+  "Kelime (EN)": "Second-Rate",
+  "Okunuş": "Sekınd",
+  "Anlam (TR)": "Reyt İkinci Derece, Kalite"
+ },
+ {
+  "S.No": 1430,
+  "Kelime (EN)": "Secure",
+  "Okunuş": "Seküür",
+  "Anlam (TR)": "Emniyetli, Sağlam"
+ },
+ {
+  "S.No": 1431,
+  "Kelime (EN)": "See",
+  "Okunuş": "Over",
+  "Anlam (TR)": "Siovır İmtihan Etmek, Çek Etmek"
+ },
+ {
+  "S.No": 1432,
+  "Kelime (EN)": "Segment",
+  "Okunuş": "Segmınt",
+  "Anlam (TR)": "Dilim (Pasta, Portakal), Dilimlemek, Bölmek"
+ },
+ {
+  "S.No": 1433,
+  "Kelime (EN)": "Senate",
+  "Okunuş": "Senit",
+  "Anlam (TR)": "Senato"
+ },
+ {
+  "S.No": 1434,
+  "Kelime (EN)": "Senior",
+  "Okunuş": "Sinyır",
+  "Anlam (TR)": "Yaşça veya Kıdemce Büyük"
+ },
+ {
+  "S.No": 1435,
+  "Kelime (EN)": "Sergeant",
+  "Okunuş": "Sarcınt",
+  "Anlam (TR)": "Çavuş"
+ },
+ {
+  "S.No": 1436,
+  "Kelime (EN)": "Serviette",
+  "Okunuş": "Sörviyet",
+  "Anlam (TR)": "Peçete"
+ },
+ {
+  "S.No": 1437,
+  "Kelime (EN)": "Set",
+  "Okunuş": "Off,",
+  "Anlam (TR)": "Out Set Of, Set Aut Seyahate Başlamak, Yola Çıkmak"
+ },
+ {
+  "S.No": 1438,
+  "Kelime (EN)": "Set",
+  "Okunuş": "On",
+  "Anlam (TR)": "Set On Atak"
+ },
+ {
+  "S.No": 1439,
+  "Kelime (EN)": "Sex",
+  "Okunuş": "Seks",
+  "Anlam (TR)": "Cinsiyet, Cins"
+ },
+ {
+  "S.No": 1440,
+  "Kelime (EN)": "Shallow",
+  "Okunuş": "Şelow",
+  "Anlam (TR)": "Sığ"
+ },
+ {
+  "S.No": 1441,
+  "Kelime (EN)": "Shampoo",
+  "Okunuş": "Şempuu",
+  "Anlam (TR)": "Şampuan, Baş Yıkamak"
+ },
+ {
+  "S.No": 1442,
+  "Kelime (EN)": "Shark",
+  "Okunuş": "Şark",
+  "Anlam (TR)": "Köpek Balığı"
+ },
+ {
+  "S.No": 1443,
+  "Kelime (EN)": "Sharp",
+  "Okunuş": "Shooter",
+  "Anlam (TR)": "Şarpşutır Keskin Nişancı"
+ },
+ {
+  "S.No": 1444,
+  "Kelime (EN)": "Shave",
+  "Okunuş": "Şeyv",
+  "Anlam (TR)": "Tıraş"
+ },
+ {
+  "S.No": 1445,
+  "Kelime (EN)": "Shelf",
+  "Okunuş": "Şelf",
+  "Anlam (TR)": "Raf"
+ },
+ {
+  "S.No": 1446,
+  "Kelime (EN)": "Shield",
+  "Okunuş": "Şiild",
+  "Anlam (TR)": "Kalkan, Kılıf"
+ },
+ {
+  "S.No": 1447,
+  "Kelime (EN)": "Shift",
+  "Okunuş": "Şift",
+  "Anlam (TR)": "Değiştirme, Vardiye"
+ },
+ {
+  "S.No": 1448,
+  "Kelime (EN)": "Shoelace",
+  "Okunuş": "Şuu",
+  "Anlam (TR)": "Leys Ayakkabı Bağı"
+ },
+ {
+  "S.No": 1449,
+  "Kelime (EN)": "Shoot",
+  "Okunuş": "Down",
+  "Anlam (TR)": "Şut Daun İmha Etmek, Hayır Cevabı, Olumsuz"
+ },
+ {
+  "S.No": 1450,
+  "Kelime (EN)": "Short",
+  "Okunuş": "Cut",
+  "Anlam (TR)": "Şortkat Kestirme"
+ },
+ {
+  "S.No": 1451,
+  "Kelime (EN)": "Shortage",
+  "Okunuş": "Sortıç",
+  "Anlam (TR)": "Yokluk, Kıtlık"
+ },
+ {
+  "S.No": 1452,
+  "Kelime (EN)": "Shrink",
+  "Okunuş": "Şringk",
+  "Anlam (TR)": "Çekmek, Küçülmek"
+ },
+ {
+  "S.No": 1453,
+  "Kelime (EN)": "Significant",
+  "Okunuş": "Sinifıkınt",
+  "Anlam (TR)": "Manalı, Önemli"
+ },
+ {
+  "S.No": 1454,
+  "Kelime (EN)": "Signpost",
+  "Okunuş": "Saynpost",
+  "Anlam (TR)": "İşaret Direği"
+ },
+ {
+  "S.No": 1455,
+  "Kelime (EN)": "Silly",
+  "Okunuş": "Sili",
+  "Anlam (TR)": "Budala, Aptal"
+ },
+ {
+  "S.No": 1456,
+  "Kelime (EN)": "Silo",
+  "Okunuş": "Saylo",
+  "Anlam (TR)": "Silo, Depo"
+ },
+ {
+  "S.No": 1457,
+  "Kelime (EN)": "Sincere",
+  "Okunuş": "Sinsiır",
+  "Anlam (TR)": "Samimi, Sahte Olmayan"
+ },
+ {
+  "S.No": 1458,
+  "Kelime (EN)": "Temple",
+  "Okunuş": "Tempıl",
+  "Anlam (TR)": "Tapınak"
+ },
+ {
+  "S.No": 1459,
+  "Kelime (EN)": "Temporary",
+  "Okunuş": "Temprıri",
+  "Anlam (TR)": "Geçici"
+ },
+ {
+  "S.No": 1460,
+  "Kelime (EN)": "Tempt",
+  "Okunuş": "Tempt",
+  "Anlam (TR)": "Cezbetmek, Şeytana Uydurmak"
+ },
+ {
+  "S.No": 1461,
+  "Kelime (EN)": "Tenant",
+  "Okunuş": "Tenınt",
+  "Anlam (TR)": "Kiracı"
+ },
+ {
+  "S.No": 1462,
+  "Kelime (EN)": "Tend",
+  "Okunuş": "Tend",
+  "Anlam (TR)": "Meyilli Olmak"
+ },
+ {
+  "S.No": 1463,
+  "Kelime (EN)": "Tent",
+  "Okunuş": "Tent",
+  "Anlam (TR)": "Tente, Çadır"
+ },
+ {
+  "S.No": 1464,
+  "Kelime (EN)": "Terminal",
+  "Okunuş": "Termınıl",
+  "Anlam (TR)": "Terminal"
+ },
+ {
+  "S.No": 1465,
+  "Kelime (EN)": "Terrace",
+  "Okunuş": "Terıs",
+  "Anlam (TR)": "Bitişik Evler"
+ },
+ {
+  "S.No": 1466,
+  "Kelime (EN)": "Terrify",
+  "Okunuş": "Terifay",
+  "Anlam (TR)": "Korkutmak"
+ },
+ {
+  "S.No": 1467,
+  "Kelime (EN)": "Territory",
+  "Okunuş": "Teritri",
+  "Anlam (TR)": "Toprak Parçası"
+ },
+ {
+  "S.No": 1468,
+  "Kelime (EN)": "Theme",
+  "Okunuş": "Thiim",
+  "Anlam (TR)": "Tema, Konu"
+ },
+ {
+  "S.No": 1469,
+  "Kelime (EN)": "Theory",
+  "Okunuş": "Thiori",
+  "Anlam (TR)": "Teori"
+ },
+ {
+  "S.No": 1470,
+  "Kelime (EN)": "Thermometer",
+  "Okunuş": "Themomitır",
+  "Anlam (TR)": "Termometre"
+ },
+ {
+  "S.No": 1471,
+  "Kelime (EN)": "Third",
+  "Okunuş": "Thöd",
+  "Anlam (TR)": "Üçüncü"
+ },
+ {
+  "S.No": 1472,
+  "Kelime (EN)": "Thirteenth",
+  "Okunuş": "Thötiith",
+  "Anlam (TR)": "Onüçüncü"
+ },
+ {
+  "S.No": 1473,
+  "Kelime (EN)": "Thirtieth",
+  "Okunuş": "Thötith",
+  "Anlam (TR)": "Otuzuncu"
+ },
+ {
+  "S.No": 1474,
+  "Kelime (EN)": "Thoroughly",
+  "Okunuş": "Thruili",
+  "Anlam (TR)": "Tamamıyla, Bütün, İnce Detaylarıyla, Düşünceli"
+ },
+ {
+  "S.No": 1475,
+  "Kelime (EN)": "Thoughtful",
+  "Okunuş": "Thootful",
+  "Anlam (TR)": "Öbürlerini Düşünen, Düşünceli"
+ },
+ {
+  "S.No": 1476,
+  "Kelime (EN)": "Thoughtless",
+  "Okunuş": "Thootlıs",
+  "Anlam (TR)": "Düşüncesiz"
+ },
+ {
+  "S.No": 1477,
+  "Kelime (EN)": "Thumb",
+  "Okunuş": "Tham",
+  "Anlam (TR)": "El, Baş Parmağı"
+ },
+ {
+  "S.No": 1478,
+  "Kelime (EN)": "Tick",
+  "Okunuş": "Tik",
+  "Anlam (TR)": "Saat Sesi, Okey İşareti"
+ },
+ {
+  "S.No": 1479,
+  "Kelime (EN)": "Tide",
+  "Okunuş": "Tayd",
+  "Anlam (TR)": "Gel-Git Olayı"
+ },
+ {
+  "S.No": 1480,
+  "Kelime (EN)": "Tiger",
+  "Okunuş": "Taygır",
+  "Anlam (TR)": "Kaplan"
+ },
+ {
+  "S.No": 1481,
+  "Kelime (EN)": "Tiny",
+  "Okunuş": "Tayni",
+  "Anlam (TR)": "Çok Küçük"
+ },
+ {
+  "S.No": 1482,
+  "Kelime (EN)": "Toilet",
+  "Okunuş": "Toilıt",
+  "Anlam (TR)": "Tuvalet"
+ },
+ {
+  "S.No": 1483,
+  "Kelime (EN)": "Token",
+  "Okunuş": "Tokın",
+  "Anlam (TR)": "İşaret, Jeton"
+ },
+ {
+  "S.No": 1484,
+  "Kelime (EN)": "Tomato",
+  "Okunuş": "Tımaato",
+  "Anlam (TR)": "Domates"
+ },
+ {
+  "S.No": 1485,
+  "Kelime (EN)": "Ton",
+  "Okunuş": "Tan",
+  "Anlam (TR)": "Ton (1000 Kg.)"
+ },
+ {
+  "S.No": 1486,
+  "Kelime (EN)": "Tone",
+  "Okunuş": "Ton",
+  "Anlam (TR)": "Ton (Ses, Işık Vs.)"
+ },
+ {
+  "S.No": 1487,
+  "Kelime (EN)": "Tool",
+  "Okunuş": "Tuul",
+  "Anlam (TR)": "Alet (Çekiç, Balta Vb.)"
+ },
+ {
+  "S.No": 1488,
+  "Kelime (EN)": "Tooth",
+  "Okunuş": "Pick",
+  "Anlam (TR)": "Tuuth Pik Kürdan"
+ },
+ {
+  "S.No": 1489,
+  "Kelime (EN)": "Torch",
+  "Okunuş": "Torç",
+  "Anlam (TR)": "Meşale, El Feneri"
+ },
+ {
+  "S.No": 1490,
+  "Kelime (EN)": "Torpedo",
+  "Okunuş": "Torpiido",
+  "Anlam (TR)": "Torpil"
+ },
+ {
+  "S.No": 1491,
+  "Kelime (EN)": "Tortoise",
+  "Okunuş": "Tootıs",
+  "Anlam (TR)": "Kaplumbağa"
+ },
+ {
+  "S.No": 1492,
+  "Kelime (EN)": "Torture",
+  "Okunuş": "Torçır",
+  "Anlam (TR)": "İşkence, İşkence Etmek"
+ },
+ {
+  "S.No": 1493,
+  "Kelime (EN)": "Tough",
+  "Okunuş": "Taf",
+  "Anlam (TR)": "Zor, Güç, Sert"
+ },
+ {
+  "S.No": 1494,
+  "Kelime (EN)": "Tournament",
+  "Okunuş": "Turnımınt",
+  "Anlam (TR)": "Turnuva"
+ },
+ {
+  "S.No": 1495,
+  "Kelime (EN)": "Tradition",
+  "Okunuş": "Tredişin",
+  "Anlam (TR)": "Gelenek"
+ },
+ {
+  "S.No": 1496,
+  "Kelime (EN)": "Tragedy",
+  "Okunuş": "Trejedi",
+  "Anlam (TR)": "Trajedi"
+ },
+ {
+  "S.No": 1497,
+  "Kelime (EN)": "Transform",
+  "Okunuş": "Trensform",
+  "Anlam (TR)": "Bir Şeyin Şeklini Değiştirmek"
+ },
+ {
+  "S.No": 1498,
+  "Kelime (EN)": "Transparent",
+  "Okunuş": "Tresperint",
+  "Anlam (TR)": "Saydam"
+ },
+ {
+  "S.No": 1499,
+  "Kelime (EN)": "Trap",
+  "Okunuş": "Trep",
+  "Anlam (TR)": "Tuzak, Kapan, Yakalamak"
+ },
+ {
+  "S.No": 1500,
+  "Kelime (EN)": "Tremendous",
+  "Okunuş": "Trimendıs",
+  "Anlam (TR)": "Çok Büyük, Harika"
+ }
+]
